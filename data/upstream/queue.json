@@ -2803,27 +2803,6 @@
       ]
     },
     {
-      "company": "Apply.deloitte.com",
-      "role": "Software Engineer",
-      "link": "https://apply.deloitte.com/en_US/careers/JobDetail/Internal-Services-Associate-Software-Engineering-Summer-Fall-2027/376512",
-      "location": "Nashville, TN",
-      "country": "USA",
-      "waitedSince": "2026-11-25T17:46:19.677Z",
-      "waitedSinceSource": "confirmed",
-      "status": "waiting",
-      "attempts": [
-        {
-          "id": "self:3e3f643b-6a2d-4547-91c3-8bd67d251592",
-          "at": "2026-11-28T21:01:10.761Z",
-          "round": 0,
-          "failure": {
-            "stage": "ai",
-            "reason": "invalid"
-          }
-        }
-      ]
-    },
-    {
       "company": "Trinzic",
       "role": "Systems Engineer - Program Liaison",
       "link": "https://trinzic.wd115.myworkdayjobs.com/Trinzic_Careers/job/Colorado-Springs-Colorado/Systems-Engineer---Program-Liaison_R3001844-1",
@@ -2831,7 +2810,21 @@
       "country": "USA",
       "waitedSince": "2026-11-25T18:39:43.652Z",
       "waitedSinceSource": "confirmed",
-      "status": "waiting"
+      "status": "waiting",
+      "attempts": [
+        {
+          "id": "self:1045278f-5192-40fd-b5bc-aed35d0a5d7b",
+          "at": "2026-11-28T21:28:32.924Z",
+          "round": 0,
+          "failure": {
+            "stage": "fetch",
+            "error": {
+              "code": 429,
+              "desc": "Too Many Requests"
+            }
+          }
+        }
+      ]
     },
     {
       "company": "Trinzic",
@@ -2841,7 +2834,21 @@
       "country": "USA",
       "waitedSince": "2026-11-25T18:39:43.652Z",
       "waitedSinceSource": "confirmed",
-      "status": "waiting"
+      "status": "waiting",
+      "attempts": [
+        {
+          "id": "self:f36150c0-d28c-4d66-a291-ed200cf5c19a",
+          "at": "2026-11-28T21:28:32.924Z",
+          "round": 0,
+          "failure": {
+            "stage": "fetch",
+            "error": {
+              "code": 429,
+              "desc": "Too Many Requests"
+            }
+          }
+        }
+      ]
     },
     {
       "company": "Trinzic",
@@ -2851,7 +2858,21 @@
       "country": "USA",
       "waitedSince": "2026-11-25T18:39:43.652Z",
       "waitedSinceSource": "confirmed",
-      "status": "waiting"
+      "status": "waiting",
+      "attempts": [
+        {
+          "id": "self:230b9797-4e46-4c84-8c29-ec3eeb64493e",
+          "at": "2026-11-28T21:28:32.924Z",
+          "round": 0,
+          "failure": {
+            "stage": "fetch",
+            "error": {
+              "code": 429,
+              "desc": "Too Many Requests"
+            }
+          }
+        }
+      ]
     },
     {
       "company": "Mantech.avature.net",
