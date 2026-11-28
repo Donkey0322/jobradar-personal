@@ -2810,47 +2810,18 @@
       "country": "USA",
       "waitedSince": "2026-11-25T17:46:19.677Z",
       "waitedSinceSource": "confirmed",
-      "status": "waiting"
-    },
-    {
-      "company": "Chamberlain",
-      "role": "Contact Center AI Analyst",
-      "link": "https://chamberlain.wd1.myworkdayjobs.com/chamberlain_group/job/Tucson-AZ/Contact-Center-AI-Analyst_JR31905",
-      "location": "7 Locations",
-      "country": "Unsure",
-      "waitedSince": "2026-11-25T18:39:43.636Z",
-      "waitedSinceSource": "confirmed",
-      "status": "waiting"
-    },
-    {
-      "company": "Cliftonlarsonallen",
-      "role": "Software Development Engineer in Test (SDET)",
-      "link": "https://cliftonlarsonallen.wd115.myworkdayjobs.com/CLA/job/Atlanta-GA/Software-Development-Engineer_R18494",
-      "location": "5 Locations",
-      "country": "Unsure",
-      "waitedSince": "2026-11-25T18:39:43.637Z",
-      "waitedSinceSource": "confirmed",
-      "status": "waiting"
-    },
-    {
-      "company": "Microsoft",
-      "role": "Software Engineer",
-      "link": "https://apply.careers.microsoft.com/careers/job/1970393557078545?domain=microsoft.com&8fold_id=1970393557078545",
-      "location": "United States, Washington, Redmond",
-      "country": "USA",
-      "waitedSince": "2026-11-25T18:39:43.649Z",
-      "waitedSinceSource": "confirmed",
-      "status": "waiting"
-    },
-    {
-      "company": "Microsoft",
-      "role": "Solution Engineer - AI Workforce",
-      "link": "https://apply.careers.microsoft.com/careers/job/1970393557000177?domain=microsoft.com&8fold_id=1970393557000177",
-      "location": "United States, Multiple Locations, Multiple Locations",
-      "country": "USA",
-      "waitedSince": "2026-11-25T18:39:43.649Z",
-      "waitedSinceSource": "confirmed",
-      "status": "waiting"
+      "status": "waiting",
+      "attempts": [
+        {
+          "id": "self:3e3f643b-6a2d-4547-91c3-8bd67d251592",
+          "at": "2026-11-28T21:01:10.761Z",
+          "round": 0,
+          "failure": {
+            "stage": "ai",
+            "reason": "invalid"
+          }
+        }
+      ]
     },
     {
       "company": "Trinzic",
