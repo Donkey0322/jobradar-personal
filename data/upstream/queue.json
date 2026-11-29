@@ -2810,7 +2810,22 @@
       "country": "USA",
       "waitedSince": "2026-11-26T04:38:13.784Z",
       "waitedSinceSource": "confirmed",
-      "status": "waiting"
+      "status": "failed",
+      "attempts": [
+        {
+          "id": "self:cb398862-4cad-4fa7-8469-167f680227ad",
+          "at": "2026-11-29T06:52:38.255Z",
+          "round": 0,
+          "failure": {
+            "stage": "fetch",
+            "error": {
+              "code": 404,
+              "desc": "No data in response",
+              "failure": "closed"
+            }
+          }
+        }
+      ]
     },
     {
       "company": "Verizon",
