@@ -1,5 +1,5 @@
 {
-  "commit": "1f615a6240ea882c8780a0ed9b53899c2eb5f309",
+  "commit": "b00de8a69b647a9b23fc62b2fe76d2b6f78acb42",
   "jobs": [
     {
       "company": "Corebridgefinancial",
@@ -2797,78 +2797,6 @@
               "code": 404,
               "desc": "No data in response",
               "failure": "closed"
-            }
-          }
-        }
-      ]
-    },
-    {
-      "company": "Trinzic",
-      "role": "Systems Engineer - Program Liaison",
-      "link": "https://trinzic.wd115.myworkdayjobs.com/Trinzic_Careers/job/Colorado-Springs-Colorado/Systems-Engineer---Program-Liaison_R3001844-1",
-      "location": "Colorado Springs, Colorado",
-      "country": "USA",
-      "waitedSince": "2026-11-25T18:39:43.652Z",
-      "waitedSinceSource": "confirmed",
-      "status": "waiting",
-      "attempts": [
-        {
-          "id": "self:1045278f-5192-40fd-b5bc-aed35d0a5d7b",
-          "at": "2026-11-28T21:28:32.924Z",
-          "round": 0,
-          "failure": {
-            "stage": "fetch",
-            "error": {
-              "code": 429,
-              "desc": "Too Many Requests"
-            }
-          }
-        }
-      ]
-    },
-    {
-      "company": "Trinzic",
-      "role": "Associate Data Analyst",
-      "link": "https://trinzic.wd115.myworkdayjobs.com/Trinzic_Careers/job/Arlington-Virginia/Associate-Data-Analyst_R3001837",
-      "location": "Arlington, Virginia",
-      "country": "USA",
-      "waitedSince": "2026-11-25T18:39:43.652Z",
-      "waitedSinceSource": "confirmed",
-      "status": "waiting",
-      "attempts": [
-        {
-          "id": "self:f36150c0-d28c-4d66-a291-ed200cf5c19a",
-          "at": "2026-11-28T21:28:32.924Z",
-          "round": 0,
-          "failure": {
-            "stage": "fetch",
-            "error": {
-              "code": 429,
-              "desc": "Too Many Requests"
-            }
-          }
-        }
-      ]
-    },
-    {
-      "company": "Trinzic",
-      "role": "Radar Systems Engineer",
-      "link": "https://trinzic.wd115.myworkdayjobs.com/Trinzic_Careers/job/Lexington-Park-Maryland/Radar-Systems-Engineer_R3001820-1",
-      "location": "Lexington Park, Maryland",
-      "country": "USA",
-      "waitedSince": "2026-11-25T18:39:43.652Z",
-      "waitedSinceSource": "confirmed",
-      "status": "waiting",
-      "attempts": [
-        {
-          "id": "self:230b9797-4e46-4c84-8c29-ec3eeb64493e",
-          "at": "2026-11-28T21:28:32.924Z",
-          "round": 0,
-          "failure": {
-            "stage": "fetch",
-            "error": {
-              "code": 429,
-              "desc": "Too Many Requests"
             }
           }
         }
