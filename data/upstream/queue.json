@@ -1,5 +1,5 @@
 {
-  "commit": "b00de8a69b647a9b23fc62b2fe76d2b6f78acb42",
+  "commit": null,
   "jobs": [
     {
       "company": "Corebridgefinancial",
@@ -2835,7 +2835,22 @@
       "country": "UK",
       "waitedSince": "2026-11-27T16:58:09.054Z",
       "waitedSinceSource": "confirmed",
-      "status": "waiting"
+      "status": "failed",
+      "attempts": [
+        {
+          "id": "self:84eb7509-d76e-433d-b3bb-a74dfb2d2fd6",
+          "at": "2026-11-30T18:11:04.825Z",
+          "round": 0,
+          "failure": {
+            "stage": "fetch",
+            "error": {
+              "code": 404,
+              "desc": "No data in response",
+              "failure": "closed"
+            }
+          }
+        }
+      ]
     },
     {
       "company": "CHEP",
@@ -2844,6 +2859,16 @@
       "location": "Santa Clara, CA",
       "country": "USA",
       "waitedSince": "2026-11-28T04:12:23.964Z",
+      "waitedSinceSource": "confirmed",
+      "status": "waiting"
+    },
+    {
+      "company": "Fifth Third Bank",
+      "role": "Data Scientist New Grad - Decision Sciences Group",
+      "link": "https://fifththird.wd5.myworkdayjobs.com/en-US/53careers/job/Cincinnati-OH/Data-Scientist--Decision-Sciences-Group--Graduate-Program-_R75599",
+      "location": "Cincinnati, OH",
+      "country": "USA",
+      "waitedSince": "2026-11-30T18:11:10.577Z",
       "waitedSinceSource": "confirmed",
       "status": "waiting"
     }
