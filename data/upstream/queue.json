@@ -2848,6 +2848,18 @@
               "desc": "Too Many Requests"
             }
           }
+        },
+        {
+          "id": "self:b51b26b5-5cb0-499c-a3cb-37652970795a",
+          "at": "2026-11-30T05:52:49.513Z",
+          "round": 0,
+          "failure": {
+            "stage": "fetch",
+            "error": {
+              "code": 429,
+              "desc": "Too Many Requests"
+            }
+          }
         }
       ]
     },
@@ -2872,6 +2884,18 @@
               "desc": "Too Many Requests"
             }
           }
+        },
+        {
+          "id": "self:1e56b5ee-d5eb-4dbb-ac63-acbb964ad06a",
+          "at": "2026-11-30T05:52:49.513Z",
+          "round": 0,
+          "failure": {
+            "stage": "fetch",
+            "error": {
+              "code": 429,
+              "desc": "Too Many Requests"
+            }
+          }
         }
       ]
     },
@@ -2888,6 +2912,18 @@
         {
           "id": "self:73a6335d-6140-4f55-be7e-a705b027b7ee",
           "at": "2026-11-30T02:55:56.224Z",
+          "round": 0,
+          "failure": {
+            "stage": "fetch",
+            "error": {
+              "code": 429,
+              "desc": "Too Many Requests"
+            }
+          }
+        },
+        {
+          "id": "self:582ccff7-f1a4-42f8-b265-62b825bfd51f",
+          "at": "2026-11-30T05:52:49.513Z",
           "round": 0,
           "failure": {
             "stage": "fetch",
