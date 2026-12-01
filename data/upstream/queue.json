@@ -2860,7 +2860,7 @@
       "country": "USA",
       "waitedSince": "2026-11-28T04:12:23.964Z",
       "waitedSinceSource": "confirmed",
-      "status": "waiting",
+      "status": "failed",
       "attempts": [
         {
           "id": "self:41a0652a-a964-44fc-b40a-43bc79c9aab4",
@@ -2877,6 +2877,18 @@
         {
           "id": "self:8b4441f5-949c-48a6-81d1-4ca669674686",
           "at": "2026-12-01T09:56:02.154Z",
+          "round": 0,
+          "failure": {
+            "stage": "fetch",
+            "error": {
+              "code": 429,
+              "desc": "Too Many Requests"
+            }
+          }
+        },
+        {
+          "id": "self:0fcfdc46-8b96-4a47-a236-953202a69368",
+          "at": "2026-12-01T15:24:48.336Z",
           "round": 0,
           "failure": {
             "stage": "fetch",
@@ -3055,6 +3067,16 @@
       "location": "San Diego, California, United States of America",
       "country": "USA",
       "waitedSince": "2026-12-01T09:57:33.102Z",
+      "waitedSinceSource": "confirmed",
+      "status": "waiting"
+    },
+    {
+      "company": "Sparksoftcorporation",
+      "role": "Junior Software Engineer",
+      "link": "https://job-boards.greenhouse.io/sparksoftcorporation/jobs/5310840007",
+      "location": "Columbia, MD",
+      "country": "USA",
+      "waitedSince": "2026-12-01T15:24:54.989Z",
       "waitedSinceSource": "confirmed",
       "status": "waiting"
     }
