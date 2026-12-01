@@ -1,5 +1,5 @@
 {
-  "commit": "5beec6cfe4c05196199f4b2b9f52351c164428fb",
+  "commit": null,
   "jobs": [
     {
       "company": "Corebridgefinancial",
@@ -2860,7 +2860,21 @@
       "country": "USA",
       "waitedSince": "2026-11-28T04:12:23.964Z",
       "waitedSinceSource": "confirmed",
-      "status": "waiting"
+      "status": "waiting",
+      "attempts": [
+        {
+          "id": "self:41a0652a-a964-44fc-b40a-43bc79c9aab4",
+          "at": "2026-12-01T04:21:56.143Z",
+          "round": 0,
+          "failure": {
+            "stage": "fetch",
+            "error": {
+              "code": 429,
+              "desc": "Too Many Requests"
+            }
+          }
+        }
+      ]
     },
     {
       "company": "Fifth Third Bank",
@@ -2959,6 +2973,56 @@
       "location": "Colorado Springs, Colorado",
       "country": "USA",
       "waitedSince": "2026-11-30T20:14:02.336Z",
+      "waitedSinceSource": "confirmed",
+      "status": "waiting"
+    },
+    {
+      "company": "Ngc",
+      "role": "Associate Embedded Software Engineer 🇺🇸",
+      "link": "https://ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site/job/United-States-Utah-Roy/XMLNAME-2027-Associate-Embedded-Software-Engineer---Roy-UT_R10262293-1",
+      "location": "Roy, UT",
+      "country": "USA",
+      "waitedSince": "2026-12-01T04:22:00.197Z",
+      "waitedSinceSource": "confirmed",
+      "status": "waiting"
+    },
+    {
+      "company": "Drivetime",
+      "role": "Data Scientist",
+      "link": "https://drivetime.wd1.myworkdayjobs.com/DriveTime/job/1720-W-Rio-Salado-Pkwy-Tempe-AZ-85281/Data-Scientist_R16755-1",
+      "location": "Tempe, AZ",
+      "country": "USA",
+      "waitedSince": "2026-12-01T04:22:00.197Z",
+      "waitedSinceSource": "confirmed",
+      "status": "waiting"
+    },
+    {
+      "company": "Bah",
+      "role": "New Grad 2027: Software Engineer 🇺🇸",
+      "link": "https://bah.wd1.myworkdayjobs.com/bah_jobs/job/Rome-NY/Software-Engineer_R0254410",
+      "location": "Rome, NY",
+      "country": "USA",
+      "waitedSince": "2026-12-01T04:22:00.198Z",
+      "waitedSinceSource": "confirmed",
+      "status": "waiting"
+    },
+    {
+      "company": "Meyer Distributing",
+      "role": "Junior Full Stack Developer",
+      "link": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4699129",
+      "location": "Indianapolis, IN",
+      "country": "USA",
+      "waitedSince": "2026-12-01T04:22:00.199Z",
+      "waitedSinceSource": "confirmed",
+      "status": "waiting"
+    },
+    {
+      "company": "VAST Data",
+      "role": "Software Engineer New Grad",
+      "link": "https://www.comeet.com/jobs/vastdata/43.001/top-graduate-software-engineer----v-force---rtp/F1.261",
+      "location": "Raleigh, NC",
+      "country": "USA",
+      "waitedSince": "2026-12-01T04:22:00.199Z",
       "waitedSinceSource": "confirmed",
       "status": "waiting"
     }
