@@ -1,5 +1,5 @@
 {
-  "commit": "1b59f5652b421c8f9091e20e79e5a3b5d9ea6ede",
+  "commit": null,
   "jobs": [
     {
       "company": "Corebridgefinancial",
@@ -3187,6 +3187,16 @@
       "location": "Headquarters - Field Support Center",
       "country": "Unsure",
       "waitedSince": "2026-12-02T05:43:38.571Z",
+      "waitedSinceSource": "confirmed",
+      "status": "waiting"
+    },
+    {
+      "company": "Apply.workable.com",
+      "role": "New Grad: Silicon Design Engineer (AI-Driven)",
+      "link": "https://apply.workable.com/j/36B8626D97",
+      "location": "San Jose, CA",
+      "country": "USA",
+      "waitedSince": "2026-12-02T19:51:36.055Z",
       "waitedSinceSource": "confirmed",
       "status": "waiting"
     }
