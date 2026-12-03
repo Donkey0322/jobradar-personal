@@ -1,5 +1,5 @@
 {
-  "commit": "69b374b62d6e002b5ee9421b97a6404d693b95f5",
+  "commit": null,
   "jobs": [
     {
       "company": "Corebridgefinancial",
@@ -2921,6 +2921,18 @@
               "desc": "Too Many Requests"
             }
           }
+        },
+        {
+          "id": "self:37619023-effc-439e-84a7-6cafd7e4233c",
+          "at": "2026-12-03T23:26:42.116Z",
+          "round": 0,
+          "failure": {
+            "stage": "fetch",
+            "error": {
+              "code": 429,
+              "desc": "Too Many Requests"
+            }
+          }
         }
       ]
     },
@@ -2932,7 +2944,21 @@
       "country": "Unsure",
       "waitedSince": "2026-11-30T20:14:02.262Z",
       "waitedSinceSource": "confirmed",
-      "status": "waiting"
+      "status": "waiting",
+      "attempts": [
+        {
+          "id": "self:13c50e1c-4e6c-4e79-82fe-5e4e2388d9da",
+          "at": "2026-12-03T23:26:42.116Z",
+          "round": 0,
+          "failure": {
+            "stage": "fetch",
+            "error": {
+              "code": 429,
+              "desc": "Too Many Requests"
+            }
+          }
+        }
+      ]
     },
     {
       "company": "Capitalone",
@@ -2942,27 +2968,21 @@
       "country": "USA",
       "waitedSince": "2026-11-30T20:14:02.263Z",
       "waitedSinceSource": "confirmed",
-      "status": "waiting"
-    },
-    {
-      "company": "Capitalone",
-      "role": "Full-stack Engineer 4 (Backend)(Global Payment Network)",
-      "link": "https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/Riverwoods-IL/Full-stack-Engineer-4--Backend--Global-Payment-Network-_R1006518-1",
-      "location": "Riverwoods, IL",
-      "country": "USA",
-      "waitedSince": "2026-11-30T20:14:02.263Z",
-      "waitedSinceSource": "confirmed",
-      "status": "waiting"
-    },
-    {
-      "company": "The MITRE Corporation",
-      "role": "PAE Fires M&S Software Engineer",
-      "link": "https://careers.mitre.org/us/en/job/R118145?ph_id=R118145",
-      "location": "Huntsville, Alabama, United States of America",
-      "country": "USA",
-      "waitedSince": "2026-11-30T20:14:02.268Z",
-      "waitedSinceSource": "confirmed",
-      "status": "waiting"
+      "status": "waiting",
+      "attempts": [
+        {
+          "id": "self:aa7de38f-2c16-4bc6-a90e-01b02a11950e",
+          "at": "2026-12-03T23:26:42.116Z",
+          "round": 0,
+          "failure": {
+            "stage": "fetch",
+            "error": {
+              "code": 429,
+              "desc": "Too Many Requests"
+            }
+          }
+        }
+      ]
     },
     {
       "company": "Ercot",
@@ -3241,6 +3261,16 @@
       "location": "Mountain View, CA",
       "country": "USA",
       "waitedSince": "2026-12-03T16:11:58.961Z",
+      "waitedSinceSource": "confirmed",
+      "status": "waiting"
+    },
+    {
+      "company": "Apply.workable.com",
+      "role": "Data Analyst (Master's)",
+      "link": "https://apply.workable.com/neurohire-dot-a-i/j/EFA503D5EE",
+      "location": "Remote",
+      "country": "Remote",
+      "waitedSince": "2026-12-03T23:26:49.297Z",
       "waitedSinceSource": "confirmed",
       "status": "waiting"
     }
