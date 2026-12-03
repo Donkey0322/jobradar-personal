@@ -3091,16 +3091,6 @@
       "status": "waiting"
     },
     {
-      "company": "IMC",
-      "role": "2027 Launchpad Software Engineer Program",
-      "link": "https://job-boards.eu.greenhouse.io/imc/jobs/5039502101",
-      "location": "Chicago, United States",
-      "country": "USA",
-      "waitedSince": "2026-12-02T05:43:38.527Z",
-      "waitedSinceSource": "confirmed",
-      "status": "waiting"
-    },
-    {
       "company": "Ngc",
       "role": "2027 Associate Systems Engineer/Systems Engineer - Azusa CA",
       "link": "https://ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site/job/United-States-California-Azusa/XMLNAME-2027-Associate-Systems-Engineer-Systems-Engineer---Azusa-CA_R10262656",
@@ -3201,236 +3191,6 @@
       "status": "waiting"
     },
     {
-      "company": "AbbVie",
-      "role": "Analyst, Business Systems",
-      "link": "https://jobs.smartrecruiters.com/AbbVie/3743990017189906",
-      "location": "North Chicago, IL, United States",
-      "country": "USA",
-      "waitedSince": "2026-12-02T21:28:22.557Z",
-      "waitedSinceSource": "confirmed",
-      "status": "waiting"
-    },
-    {
-      "company": "AbbVie",
-      "role": "Agentic AI Security Engineer",
-      "link": "https://jobs.smartrecruiters.com/AbbVie/3743990017184200",
-      "location": "North Chicago, IL, United States",
-      "country": "USA",
-      "waitedSince": "2026-12-02T21:28:22.558Z",
-      "waitedSinceSource": "confirmed",
-      "status": "waiting"
-    },
-    {
-      "company": "Aerospace",
-      "role": "Software Engineer I",
-      "link": "https://icfcjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Aerospace/job/129960",
-      "location": "Minneapolis, MN, United States",
-      "country": "USA",
-      "waitedSince": "2026-12-02T21:28:22.558Z",
-      "waitedSinceSource": "confirmed",
-      "status": "waiting"
-    },
-    {
-      "company": "Aerospace",
-      "role": "Advanced Systems Engineer",
-      "link": "https://icfcjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Aerospace/job/130216",
-      "location": "Clearwater, FL, United States",
-      "country": "USA",
-      "waitedSince": "2026-12-02T21:28:22.559Z",
-      "waitedSinceSource": "confirmed",
-      "status": "waiting"
-    },
-    {
-      "company": "Amazon",
-      "role": "Software Development Engineer, Amazon Leo Network Services",
-      "link": "https://amazon.jobs/en/jobs/10619400",
-      "location": "US, WA, Redmond",
-      "country": "USA",
-      "waitedSince": "2026-12-02T21:28:22.559Z",
-      "waitedSinceSource": "confirmed",
-      "status": "waiting"
-    },
-    {
-      "company": "Amazon",
-      "role": "Sr Software Engineer - Test, Alexa Shopping, Core",
-      "link": "https://amazon.jobs/en/jobs/10617925",
-      "location": "US, WA, Seattle",
-      "country": "USA",
-      "waitedSince": "2026-12-02T21:28:22.560Z",
-      "waitedSinceSource": "confirmed",
-      "status": "waiting"
-    },
-    {
-      "company": "Amazon",
-      "role": "Software Engineer, AWS Applied AI Solutions",
-      "link": "https://amazon.jobs/en/jobs/10599520",
-      "location": "US, WA, Seattle",
-      "country": "USA",
-      "waitedSince": "2026-12-02T21:28:22.560Z",
-      "waitedSinceSource": "confirmed",
-      "status": "waiting"
-    },
-    {
-      "company": "Amazon",
-      "role": "Software Development Engineer, AWS Border Network Engineering (L5)",
-      "link": "https://amazon.jobs/en/jobs/10515636",
-      "location": "US, WA, Seattle",
-      "country": "USA",
-      "waitedSince": "2026-12-02T21:28:22.561Z",
-      "waitedSinceSource": "confirmed",
-      "status": "waiting"
-    },
-    {
-      "company": "Amazon",
-      "role": "Software Development Engineer, Vendor Funding Applications,  Vendor Funding",
-      "link": "https://amazon.jobs/en/jobs/10619114",
-      "location": "US, WA, Seattle",
-      "country": "USA",
-      "waitedSince": "2026-12-02T21:28:22.561Z",
-      "waitedSinceSource": "confirmed",
-      "status": "waiting"
-    },
-    {
-      "company": "Amazon",
-      "role": "System Development Engineer, STRADA",
-      "link": "https://amazon.jobs/en/jobs/10491453",
-      "location": "US, MN, Minneapolis",
-      "country": "USA",
-      "waitedSince": "2026-12-02T21:28:22.562Z",
-      "waitedSinceSource": "confirmed",
-      "status": "waiting"
-    },
-    {
-      "company": "Amazon",
-      "role": "Software Development Engineer, ML Symphony, ML-Symphony",
-      "link": "https://amazon.jobs/en/jobs/10600478",
-      "location": "US, CA, Santa Clara",
-      "country": "USA",
-      "waitedSince": "2026-12-02T21:28:22.562Z",
-      "waitedSinceSource": "confirmed",
-      "status": "waiting"
-    },
-    {
-      "company": "Amazon",
-      "role": "Software Development Engineer, AWS",
-      "link": "https://amazon.jobs/en/jobs/10607584",
-      "location": "US, MN, Minneapolis",
-      "country": "USA",
-      "waitedSince": "2026-12-02T21:28:22.563Z",
-      "waitedSinceSource": "confirmed",
-      "status": "waiting"
-    },
-    {
-      "company": "Amazon",
-      "role": "Data Center Chief Engineer",
-      "link": "https://amazon.jobs/en/jobs/10619164",
-      "location": "US, TX, Wharton",
-      "country": "USA",
-      "waitedSince": "2026-12-02T21:28:22.563Z",
-      "waitedSinceSource": "confirmed",
-      "status": "waiting"
-    },
-    {
-      "company": "Amazon",
-      "role": "Software Development Engineer, AWS Networks",
-      "link": "https://amazon.jobs/en/jobs/10556153",
-      "location": "US, WA, Seattle",
-      "country": "USA",
-      "waitedSince": "2026-12-02T21:28:22.564Z",
-      "waitedSinceSource": "confirmed",
-      "status": "waiting"
-    },
-    {
-      "company": "Amazon",
-      "role": "Software Development Engineer, STRADA",
-      "link": "https://amazon.jobs/en/jobs/10588739",
-      "location": "US, MN, Minneapolis",
-      "country": "USA",
-      "waitedSince": "2026-12-02T21:28:22.564Z",
-      "waitedSinceSource": "confirmed",
-      "status": "waiting"
-    },
-    {
-      "company": "Amazon",
-      "role": "Software Development Engineer, Software Automation Team",
-      "link": "https://amazon.jobs/en/jobs/10536442",
-      "location": "US, WA, Seattle",
-      "country": "USA",
-      "waitedSince": "2026-12-02T21:28:22.565Z",
-      "waitedSinceSource": "confirmed",
-      "status": "waiting"
-    },
-    {
-      "company": "Amazon",
-      "role": "System Development Engineer, Leo Network Services",
-      "link": "https://amazon.jobs/en/jobs/10596878",
-      "location": "US, CA, Sunnyvale",
-      "country": "USA",
-      "waitedSince": "2026-12-02T21:28:22.565Z",
-      "waitedSinceSource": "confirmed",
-      "status": "waiting"
-    },
-    {
-      "company": "Amazon",
-      "role": "System Development Engineer, Amazon Leo",
-      "link": "https://amazon.jobs/en/jobs/10421826",
-      "location": "US, WA, Redmond",
-      "country": "USA",
-      "waitedSince": "2026-12-02T21:28:22.570Z",
-      "waitedSinceSource": "confirmed",
-      "status": "waiting"
-    },
-    {
-      "company": "Amazon",
-      "role": "System Development Engineer, Leo Network Services",
-      "link": "https://amazon.jobs/en/jobs/10595778",
-      "location": "US, WA, Redmond",
-      "country": "USA",
-      "waitedSince": "2026-12-02T21:28:22.570Z",
-      "waitedSinceSource": "confirmed",
-      "status": "waiting"
-    },
-    {
-      "company": "Amazon",
-      "role": "Software Development Engineer, Intent Driven Network",
-      "link": "https://amazon.jobs/en/jobs/10510467",
-      "location": "US, CA, Santa Clara",
-      "country": "USA",
-      "waitedSince": "2026-12-02T21:28:22.571Z",
-      "waitedSinceSource": "confirmed",
-      "status": "waiting"
-    },
-    {
-      "company": "Amazon",
-      "role": "Software Development Engineer, Amazon Fulfillment Technologies",
-      "link": "https://amazon.jobs/en/jobs/10619102",
-      "location": "US, WA, Bellevue",
-      "country": "USA",
-      "waitedSince": "2026-12-02T21:28:22.571Z",
-      "waitedSinceSource": "confirmed",
-      "status": "waiting"
-    },
-    {
-      "company": "Amazon",
-      "role": "Device Software Engineer, Amazon Leo Government",
-      "link": "https://amazon.jobs/en/jobs/10606691",
-      "location": "US, VA, Arlington",
-      "country": "USA",
-      "waitedSince": "2026-12-02T21:28:22.572Z",
-      "waitedSinceSource": "confirmed",
-      "status": "waiting"
-    },
-    {
-      "company": "American Express",
-      "role": "Sr Data Engineer - Financial Data Engineering",
-      "link": "https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26015167",
-      "location": "Phoenix, AZ, United States",
-      "country": "USA",
-      "waitedSince": "2026-12-02T21:28:22.573Z",
-      "waitedSinceSource": "confirmed",
-      "status": "waiting"
-    },
-    {
       "company": "Anduril Industries",
       "role": "Mission Software Engineer",
       "link": "https://boards.greenhouse.io/andurilindustries/jobs/5314337007?gh_jid=5314337007",
@@ -3461,106 +3221,6 @@
       "status": "waiting"
     },
     {
-      "company": "Apple",
-      "role": "Systems Software Engineer",
-      "link": "https://jobs.apple.com/en-us/details/200697244-0836/systems-software-engineer?team=SFTWR",
-      "location": "Cupertino",
-      "country": "USA",
-      "waitedSince": "2026-12-02T21:28:22.575Z",
-      "waitedSinceSource": "confirmed",
-      "status": "waiting"
-    },
-    {
-      "company": "Apple",
-      "role": "Data Scientist - Software Engineering",
-      "link": "https://jobs.apple.com/en-us/details/200697459-0836/data-scientist-software-engineering?team=SFTWR",
-      "location": "Cupertino",
-      "country": "USA",
-      "waitedSince": "2026-12-02T21:28:22.576Z",
-      "waitedSinceSource": "confirmed",
-      "status": "waiting"
-    },
-    {
-      "company": "Apple",
-      "role": "WW Consulting Engineer – AI/ML",
-      "link": "https://jobs.apple.com/en-us/details/200697403-0157/ww-consulting-engineer-ai-ml?team=SLDEV",
-      "location": "Austin",
-      "country": "USA",
-      "waitedSince": "2026-12-02T21:28:22.576Z",
-      "waitedSinceSource": "confirmed",
-      "status": "waiting"
-    },
-    {
-      "company": "Apple",
-      "role": "WW Consulting Engineer – AI/ML",
-      "link": "https://jobs.apple.com/en-us/details/200697403-0456/ww-consulting-engineer-ai-ml?team=SLDEV",
-      "location": "Boston",
-      "country": "USA",
-      "waitedSince": "2026-12-02T21:28:22.577Z",
-      "waitedSinceSource": "confirmed",
-      "status": "waiting"
-    },
-    {
-      "company": "Apple",
-      "role": "WW Consulting Engineer – AI/ML",
-      "link": "https://jobs.apple.com/en-us/details/200697403-1292/ww-consulting-engineer-ai-ml?team=SLDEV",
-      "location": "Chicago",
-      "country": "USA",
-      "waitedSince": "2026-12-02T21:28:22.578Z",
-      "waitedSinceSource": "confirmed",
-      "status": "waiting"
-    },
-    {
-      "company": "Apple",
-      "role": "WW Consulting Engineer – AI/ML",
-      "link": "https://jobs.apple.com/en-us/details/200697403-2459/ww-consulting-engineer-ai-ml?team=SLDEV",
-      "location": "New York City",
-      "country": "USA",
-      "waitedSince": "2026-12-02T21:28:22.578Z",
-      "waitedSinceSource": "confirmed",
-      "status": "waiting"
-    },
-    {
-      "company": "Apple",
-      "role": "WW Consulting Engineer – AI/ML",
-      "link": "https://jobs.apple.com/en-us/details/200697403-3577/ww-consulting-engineer-ai-ml?team=SLDEV",
-      "location": "San Francisco",
-      "country": "USA",
-      "waitedSince": "2026-12-02T21:28:22.579Z",
-      "waitedSinceSource": "confirmed",
-      "status": "waiting"
-    },
-    {
-      "company": "Apple",
-      "role": "Software Engineer, Applied Networking Security",
-      "link": "https://jobs.apple.com/en-us/details/200635416-3543/software-engineer-applied-networking-security?team=SFTWR",
-      "location": "San Diego",
-      "country": "USA",
-      "waitedSince": "2026-12-02T21:28:22.580Z",
-      "waitedSinceSource": "confirmed",
-      "status": "waiting"
-    },
-    {
-      "company": "Astrion",
-      "role": "Systems Integration Engineer, F-15",
-      "link": "https://careers.astrion.us/jobs/26277?icims=1",
-      "location": "St. Louis, Missouri",
-      "country": "USA",
-      "waitedSince": "2026-12-02T21:28:22.580Z",
-      "waitedSinceSource": "confirmed",
-      "status": "waiting"
-    },
-    {
-      "company": "Bedrock-robotics",
-      "role": "Data Scientist, Safety",
-      "link": "https://jobs.ashbyhq.com/bedrock-robotics/6bdf1631-35c1-429c-939a-a72757c5ff7a",
-      "location": "New York, NY",
-      "country": "USA",
-      "waitedSince": "2026-12-02T21:28:22.581Z",
-      "waitedSinceSource": "confirmed",
-      "status": "waiting"
-    },
-    {
       "company": "Caci",
       "role": "Software Engineer",
       "link": "https://searchcareers.caci.com/careers/job/1443154885376?domain=caci.com&8fold_id=1443154885376",
@@ -3581,686 +3241,6 @@
       "status": "waiting"
     },
     {
-      "company": "Caci",
-      "role": "UI/UX Designer/Engineer, Cloud Products",
-      "link": "https://searchcareers.caci.com/careers/job/1443154883409?domain=caci.com&8fold_id=1443154883409",
-      "location": "Hanover, MD, US, San Antonio, TX, US, Reston, VA, US",
-      "country": "USA",
-      "waitedSince": "2026-12-02T21:28:22.583Z",
-      "waitedSinceSource": "confirmed",
-      "status": "waiting"
-    },
-    {
-      "company": "Capitalone",
-      "role": "Full-stack Engineer 4 (Java, Python, AWS)",
-      "link": "https://www.capitalonecareers.com/job/plano/full-stack-engineer-4-java-python-aws/1732/104090363712",
-      "location": "Plano, TX",
-      "country": "USA",
-      "waitedSince": "2026-12-02T21:28:22.583Z",
-      "waitedSinceSource": "confirmed",
-      "status": "waiting"
-    },
-    {
-      "company": "Capitalone",
-      "role": "Full-stack Engineer 4",
-      "link": "https://www.capitalonecareers.com/job/wilmington/full-stack-engineer-4/1732/104090363456",
-      "location": "Wilmington, DE",
-      "country": "USA",
-      "waitedSince": "2026-12-02T21:28:22.584Z",
-      "waitedSinceSource": "confirmed",
-      "status": "waiting"
-    },
-    {
-      "company": "Capitalone",
-      "role": "Full-stack Engineer 4",
-      "link": "https://www.capitalonecareers.com/job/mclean/full-stack-engineer-4/1732/104090363312",
-      "location": "McLean, VA",
-      "country": "USA",
-      "waitedSince": "2026-12-02T21:28:22.585Z",
-      "waitedSinceSource": "confirmed",
-      "status": "waiting"
-    },
-    {
-      "company": "Capitalone",
-      "role": "Full-stack Engineer 4",
-      "link": "https://www.capitalonecareers.com/job/richmond/full-stack-engineer-4/1732/104090362880",
-      "location": "Richmond, VA",
-      "country": "USA",
-      "waitedSince": "2026-12-02T21:28:22.585Z",
-      "waitedSinceSource": "confirmed",
-      "status": "waiting"
-    },
-    {
-      "company": "Careers.docusign.com",
-      "role": "Software Engineer",
-      "link": "https://careers.docusign.com/jobs/32871?icims=1",
-      "location": "San Francisco, California; Seattle, Washington",
-      "country": "USA",
-      "waitedSince": "2026-12-02T21:28:22.585Z",
-      "waitedSinceSource": "confirmed",
-      "status": "waiting"
-    },
-    {
-      "company": "Serco NA",
-      "role": "Missile System Production Engineer - Arlington, VA",
-      "link": "https://careers.serco-na.com/us/en/job/35578?ph_id=35578",
-      "location": "Arlington, Virginia, US, 22202",
-      "country": "USA",
-      "waitedSince": "2026-12-02T21:28:22.586Z",
-      "waitedSinceSource": "confirmed",
-      "status": "waiting"
-    },
-    {
-      "company": "Cirrus",
-      "role": "Full‑Stack Software Developer (FC-50024371)",
-      "link": "https://jobs.eu.lever.co/cirrus/35c7c8a9-384e-48b7-acb4-a73f45774bcb",
-      "location": "Austin, Texas",
-      "country": "USA",
-      "waitedSince": "2026-12-02T21:28:22.586Z",
-      "waitedSinceSource": "confirmed",
-      "status": "waiting"
-    },
-    {
-      "company": "Citi",
-      "role": ".NET Developer Full Stack (Angular, Microservices)",
-      "link": "https://jobs.citi.com/job/irving/net-developer-full-stack-angular-microservices/287/104097348208",
-      "location": "Multiple Locations",
-      "country": "Unsure",
-      "waitedSince": "2026-12-02T21:28:22.586Z",
-      "waitedSinceSource": "confirmed",
-      "status": "waiting"
-    },
-    {
-      "company": "Citi",
-      "role": ".NET Developer Full Stack (Angular, Microservices)",
-      "link": "https://jobs.citi.com/job/irving/net-developer-full-stack-angular-microservices/287/104097347840",
-      "location": "Multiple Locations",
-      "country": "Unsure",
-      "waitedSince": "2026-12-02T21:28:22.587Z",
-      "waitedSinceSource": "confirmed",
-      "status": "waiting"
-    },
-    {
-      "company": "Clera",
-      "role": "Forward Deployed Engineer (Robotics)",
-      "link": "https://jobs.ashbyhq.com/Clera/96a480d3-b5e9-4b35-8553-719ee8f05f97",
-      "location": "New Jersey",
-      "country": "USA",
-      "waitedSince": "2026-12-02T21:28:22.587Z",
-      "waitedSinceSource": "confirmed",
-      "status": "waiting"
-    },
-    {
-      "company": "Clera",
-      "role": "Founding Data Engineer",
-      "link": "https://jobs.ashbyhq.com/Clera/58b861a4-8f04-4a6a-9fb5-e41a405c3dc7",
-      "location": "San Francisco",
-      "country": "USA",
-      "waitedSince": "2026-12-02T21:28:22.588Z",
-      "waitedSinceSource": "confirmed",
-      "status": "waiting"
-    },
-    {
-      "company": "Clera",
-      "role": "Founding Engineer (AI/Agents)",
-      "link": "https://jobs.ashbyhq.com/Clera/5c59d634-22d3-4454-8ad9-c8f93e04f5a9",
-      "location": "San Francisco",
-      "country": "USA",
-      "waitedSince": "2026-12-02T21:28:22.588Z",
-      "waitedSinceSource": "confirmed",
-      "status": "waiting"
-    },
-    {
-      "company": "Clipboard",
-      "role": "Technical Systems Developer",
-      "link": "https://jobs.ashbyhq.com/clipboard/3f7a9d77-c8c9-4499-a026-478de0646360",
-      "location": "Remote (APAC)",
-      "country": "Unsure",
-      "waitedSince": "2026-12-02T21:28:22.588Z",
-      "waitedSinceSource": "confirmed",
-      "status": "waiting"
-    },
-    {
-      "company": "Constellation Energy Generation",
-      "role": "Software Engineer, AI",
-      "link": "https://jobs.constellationenergy.com/jobs/143645?icims=1",
-      "location": "Chicago, Illinois; Baltimore, Maryland; Houston, Texas; De Pere, Wisconsin; Kennett Square, Pennsylvania; Hurstbourne Acres, Kentucky",
-      "country": "USA",
-      "waitedSince": "2026-12-02T21:28:22.589Z",
-      "waitedSinceSource": "confirmed",
-      "status": "waiting"
-    },
-    {
-      "company": "Cotiviti",
-      "role": "Software Engineer-Compliance Engineering",
-      "link": "https://careers-cotiviti.icims.com/jobs/23820/software-engineer-compliance-engineering/job",
-      "location": "Unsure",
-      "country": "Unsure",
-      "waitedSince": "2026-12-02T21:28:22.589Z",
-      "waitedSinceSource": "confirmed",
-      "status": "waiting"
-    },
-    {
-      "company": "Cotiviti",
-      "role": "Associate Software Engineer",
-      "link": "https://careers-cotiviti.icims.com/jobs/20757/associate-software-engineer/job",
-      "location": "Unsure",
-      "country": "Unsure",
-      "waitedSince": "2026-12-02T21:28:22.589Z",
-      "waitedSinceSource": "confirmed",
-      "status": "waiting"
-    },
-    {
-      "company": "Desjardins",
-      "role": "Denodo Data Engineering Advisor",
-      "link": "https://desjardins.wd10.myworkdayjobs.com/Desjardins/job/Montral/Conseiller-ou-conseillre--Ingnierie-de-donnes--Spcialiste-Denodo_R2614211-1",
-      "location": "2 Locations",
-      "country": "Unsure",
-      "waitedSince": "2026-12-02T21:28:22.590Z",
-      "waitedSinceSource": "confirmed",
-      "status": "waiting"
-    },
-    {
-      "company": "Disney",
-      "role": "Sr Mgr, Software Engineering",
-      "link": "https://www.disneycareers.com/en/job/orlando/sr-mgr-software-engineering/391/104082096560",
-      "location": "Orlando, Florida",
-      "country": "USA",
-      "waitedSince": "2026-12-02T21:28:22.590Z",
-      "waitedSinceSource": "confirmed",
-      "status": "waiting"
-    },
-    {
-      "company": "DLH",
-      "role": "Battlespace Awareness CM/ILS Computer Systems Analyst - Microsoft Power Apps Developer (Job 1537)",
-      "link": "https://job-boards.greenhouse.io/dlhcorporation/jobs/5303496007",
-      "location": "North Charleston, South Carolina",
-      "country": "USA",
-      "waitedSince": "2026-12-02T21:28:22.590Z",
-      "waitedSinceSource": "confirmed",
-      "status": "waiting"
-    },
-    {
-      "company": "DLH",
-      "role": "DCGS-N Doc-as-Code Software Engineer  (Job 1536)",
-      "link": "https://job-boards.greenhouse.io/dlhcorporation/jobs/5303453007",
-      "location": "Charleston, South Carolina",
-      "country": "USA",
-      "waitedSince": "2026-12-02T21:28:22.591Z",
-      "waitedSinceSource": "confirmed",
-      "status": "waiting"
-    },
-    {
-      "company": "Eaton",
-      "role": "Full Stack Engineering - Ignition IT Specialist",
-      "link": "https://eaton.eightfold.ai/careers/job/687240527358?domain=eaton.com&8fold_id=687240527358",
-      "location": "Beachwood, Ohio, USA, 44122",
-      "country": "USA",
-      "waitedSince": "2026-12-02T21:28:22.591Z",
-      "waitedSinceSource": "confirmed",
-      "status": "waiting"
-    },
-    {
-      "company": "Ford Global",
-      "role": "Thermal Systems Engineer",
-      "link": "https://efds.fa.em5.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/67650",
-      "location": "Dearborn, MI, United States",
-      "country": "USA",
-      "waitedSince": "2026-12-02T21:28:22.591Z",
-      "waitedSinceSource": "confirmed",
-      "status": "waiting"
-    },
-    {
-      "company": "Ford Global",
-      "role": "Mechatronics Systems Engineer",
-      "link": "https://efds.fa.em5.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/71048",
-      "location": "Dearborn, MI, United States",
-      "country": "USA",
-      "waitedSince": "2026-12-02T21:28:22.592Z",
-      "waitedSinceSource": "confirmed",
-      "status": "waiting"
-    },
-    {
-      "company": "Ford Global",
-      "role": "Feature Systems Engineer - Partner Programs",
-      "link": "https://efds.fa.em5.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/72799",
-      "location": "Dearborn, MI, United States",
-      "country": "USA",
-      "waitedSince": "2026-12-02T21:28:22.592Z",
-      "waitedSinceSource": "confirmed",
-      "status": "waiting"
-    },
-    {
-      "company": "Ford Global",
-      "role": "Software Engineer, Real-Time Data and Streaming",
-      "link": "https://efds.fa.em5.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/73967",
-      "location": "Redford, MI, United States",
-      "country": "USA",
-      "waitedSince": "2026-12-02T21:28:22.592Z",
-      "waitedSinceSource": "confirmed",
-      "status": "waiting"
-    },
-    {
-      "company": "Ford Global",
-      "role": "Forward Deployed Engineer",
-      "link": "https://efds.fa.em5.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/74420",
-      "location": "Dearborn, MI, United States",
-      "country": "USA",
-      "waitedSince": "2026-12-02T21:28:22.593Z",
-      "waitedSinceSource": "confirmed",
-      "status": "waiting"
-    },
-    {
-      "company": "Ford Global",
-      "role": "Data Engineer",
-      "link": "https://efds.fa.em5.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/74639",
-      "location": "Dearborn, MI, United States",
-      "country": "USA",
-      "waitedSince": "2026-12-02T21:28:22.593Z",
-      "waitedSinceSource": "confirmed",
-      "status": "waiting"
-    },
-    {
-      "company": "Ford Global",
-      "role": "Security Platform Engineer",
-      "link": "https://efds.fa.em5.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/74662",
-      "location": "United States",
-      "country": "USA",
-      "waitedSince": "2026-12-02T21:28:22.595Z",
-      "waitedSinceSource": "confirmed",
-      "status": "waiting"
-    },
-    {
-      "company": "Ford Global",
-      "role": "HiL System Engineer",
-      "link": "https://efds.fa.em5.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/74670",
-      "location": "Dearborn, MI, United States",
-      "country": "USA",
-      "waitedSince": "2026-12-02T21:28:22.596Z",
-      "waitedSinceSource": "confirmed",
-      "status": "waiting"
-    },
-    {
-      "company": "Garmin International",
-      "role": "Software Engineer 1",
-      "link": "https://careers.garmin.com/jobs/23237?icims=1",
-      "location": "Olathe, Kansas",
-      "country": "USA",
-      "waitedSince": "2026-12-02T21:28:22.596Z",
-      "waitedSinceSource": "confirmed",
-      "status": "waiting"
-    },
-    {
-      "company": "Gdms",
-      "role": "Advanced Engineer - Secure Mobile Communications System Integration Engineer",
-      "link": "https://careers-gdms.icims.com/jobs/86687/advanced-engineer---secure-mobile-communications-system-integration-engineer/job",
-      "location": "Unsure",
-      "country": "Unsure",
-      "waitedSince": "2026-12-02T21:28:22.597Z",
-      "waitedSinceSource": "confirmed",
-      "status": "waiting"
-    },
-    {
-      "company": "Google",
-      "role": "Security Software Engineer, Emerging On-prem AI infrastructure",
-      "link": "https://www.google.com/about/careers/applications/jobs/results/138293601820910278-security-software-engineer-emerging-onprem-ai-infrastructure?sort_by=date&page=1",
-      "location": "Reston, VA, USA",
-      "country": "USA",
-      "waitedSince": "2026-12-02T21:28:22.597Z",
-      "waitedSinceSource": "confirmed",
-      "status": "waiting"
-    },
-    {
-      "company": "Google",
-      "role": "Security Engineer, Data Center Network Device Security",
-      "link": "https://www.google.com/about/careers/applications/jobs/results/86633047989854918-security-engineer-data-center-network-device-security?sort_by=date&page=1",
-      "location": "Sunnyvale, CA, USA",
-      "country": "USA",
-      "waitedSince": "2026-12-02T21:28:22.597Z",
-      "waitedSinceSource": "confirmed",
-      "status": "waiting"
-    },
-    {
-      "company": "Google",
-      "role": "Technical Solutions Engineer, Infrastructure, Google Cloud (English)",
-      "link": "https://www.google.com/about/careers/applications/jobs/results/90409595553358534-technical-solutions-engineer-infrastructure-google-cloud-english?sort_by=date&page=3",
-      "location": "Singapore; Taipei, Taiwan",
-      "country": "Unsure",
-      "waitedSince": "2026-12-02T21:28:22.598Z",
-      "waitedSinceSource": "confirmed",
-      "status": "waiting"
-    },
-    {
-      "company": "Google",
-      "role": "Technical Solutions Engineer, Data",
-      "link": "https://www.google.com/about/careers/applications/jobs/results/138308720105792198-technical-solutions-engineer-data?sort_by=date&page=3",
-      "location": "Dublin, Ireland; Warsaw, Poland",
-      "country": "Unsure",
-      "waitedSince": "2026-12-02T21:28:22.598Z",
-      "waitedSinceSource": "confirmed",
-      "status": "waiting"
-    },
-    {
-      "company": "Google",
-      "role": "Customer Engineer, Cloud AI, Google Cloud",
-      "link": "https://www.google.com/about/careers/applications/jobs/results/137295142183674566-customer-engineer-cloud-ai-google-cloud?sort_by=date&page=7",
-      "location": "New York, NY, USA; Cambridge, MA, USA; +3 more; +2 more",
-      "country": "USA",
-      "waitedSince": "2026-12-02T21:28:22.599Z",
-      "waitedSinceSource": "confirmed",
-      "status": "waiting"
-    },
-    {
-      "company": "Google",
-      "role": "Customer Engineer, Cloud AI, Startups, Google Cloud",
-      "link": "https://www.google.com/about/careers/applications/jobs/results/138209935857984198-customer-engineer-cloud-ai-startups-google-cloud?sort_by=date&page=8",
-      "location": "San Francisco, CA, USA; Sunnyvale, CA, USA",
-      "country": "USA",
-      "waitedSince": "2026-12-02T21:28:22.599Z",
-      "waitedSinceSource": "confirmed",
-      "status": "waiting"
-    },
-    {
-      "company": "Google",
-      "role": "ATE Test Engineer, Google Cloud",
-      "link": "https://www.google.com/about/careers/applications/jobs/results/124242427333485254-ate-test-engineer-google-cloud?sort_by=date&page=9",
-      "location": "Sunnyvale, CA, USA",
-      "country": "USA",
-      "waitedSince": "2026-12-02T21:28:22.599Z",
-      "waitedSinceSource": "confirmed",
-      "status": "waiting"
-    },
-    {
-      "company": "Google",
-      "role": "Partner Solutions Engineer, Chrome and Web Ecosystems",
-      "link": "https://www.google.com/about/careers/applications/jobs/results/74491725199876806-partner-solutions-engineer-chrome-and-web-ecosystems?sort_by=date&page=9",
-      "location": "New York, NY, USA; Boulder, CO, USA; +2 more; +1 more",
-      "country": "USA",
-      "waitedSince": "2026-12-02T21:28:22.600Z",
-      "waitedSinceSource": "confirmed",
-      "status": "waiting"
-    },
-    {
-      "company": "YouTube",
-      "role": "Web Solutions Engineer, Technology and Insights, Consumer and Creator GTM Engineering",
-      "link": "https://www.google.com/about/careers/applications/jobs/results/133630469928297158-web-solutions-engineer-technology-and-insights-consumer-and-creator-gtm-engineering?sort_by=date&page=9",
-      "location": "Mountain View, CA, USA",
-      "country": "USA",
-      "waitedSince": "2026-12-02T21:28:22.600Z",
-      "waitedSinceSource": "confirmed",
-      "status": "waiting"
-    },
-    {
-      "company": "Hearst",
-      "role": "AI Defense Engineer",
-      "link": "https://job-boards.greenhouse.io/hearst/jobs/4528910009",
-      "location": "New York, NY, United States",
-      "country": "USA",
-      "waitedSince": "2026-12-02T21:28:22.601Z",
-      "waitedSinceSource": "confirmed",
-      "status": "waiting"
-    },
-    {
-      "company": "Hippocratic%20AI",
-      "role": "Forward Deployed Engineer (Charolotte, NC)",
-      "link": "https://jobs.ashbyhq.com/Hippocratic%20AI/9b5f6c02-2e3a-4b74-9416-2a59a598b84b",
-      "location": "Charlotte, NC",
-      "country": "USA",
-      "waitedSince": "2026-12-02T21:28:22.601Z",
-      "waitedSinceSource": "confirmed",
-      "status": "waiting"
-    },
-    {
-      "company": "Iaziqy.fa.ocs.oraclecloud.com",
-      "role": "Sr Software Engineer - Backend - AMD Team",
-      "link": "https://iaziqy.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/UberCareers/job/305363",
-      "location": "Seattle, WA, United States",
-      "country": "USA",
-      "waitedSince": "2026-12-02T21:28:22.601Z",
-      "waitedSinceSource": "confirmed",
-      "status": "waiting"
-    },
-    {
-      "company": "Intercontinental Exchange",
-      "role": "Developer, Corporate Systems",
-      "link": "https://careers.ice.com/jobs/13750?icims=1",
-      "location": "Atlanta, Georgia",
-      "country": "USA",
-      "waitedSince": "2026-12-02T21:28:22.602Z",
-      "waitedSinceSource": "confirmed",
-      "status": "waiting"
-    },
-    {
-      "company": "Jobgether",
-      "role": "Cloud Landing Zone Engineer",
-      "link": "https://jobs.lever.co/jobgether/838f99c2-9a44-4b2d-8133-01231d509d09",
-      "location": "US",
-      "country": "USA",
-      "waitedSince": "2026-12-02T21:28:22.602Z",
-      "waitedSinceSource": "confirmed",
-      "status": "waiting"
-    },
-    {
-      "company": "Jobgether",
-      "role": "Cloud Landing Zone Engineer - Remote (Atlanta)",
-      "link": "https://jobs.lever.co/jobgether/2b112a6f-6ddb-44f0-ada9-7d59543739a5",
-      "location": "Atlanta",
-      "country": "USA",
-      "waitedSince": "2026-12-02T21:28:22.603Z",
-      "waitedSinceSource": "confirmed",
-      "status": "waiting"
-    },
-    {
-      "company": "Jobgether",
-      "role": "Cloud Landing Zone Engineer - Remote (Los Angeles)",
-      "link": "https://jobs.lever.co/jobgether/751a8109-f4f5-4e49-b0f5-503d38529966",
-      "location": "Los Angeles, CA",
-      "country": "USA",
-      "waitedSince": "2026-12-02T21:28:22.603Z",
-      "waitedSinceSource": "confirmed",
-      "status": "waiting"
-    },
-    {
-      "company": "Jobgether",
-      "role": "Cloud Landing Zone Engineer - Remote (New York)",
-      "link": "https://jobs.lever.co/jobgether/a6c8d4ee-70c2-4f59-9e41-63c6c0ba1d87",
-      "location": "New York, NY",
-      "country": "USA",
-      "waitedSince": "2026-12-02T21:28:22.603Z",
-      "waitedSinceSource": "confirmed",
-      "status": "waiting"
-    },
-    {
-      "company": "Jobgether",
-      "role": "Cloud Landing Zone Engineer - Remote (San Diego)",
-      "link": "https://jobs.lever.co/jobgether/518ef0e9-25da-4e6a-bf32-feb0df79cdbf",
-      "location": "San Diego",
-      "country": "USA",
-      "waitedSince": "2026-12-02T21:28:22.604Z",
-      "waitedSinceSource": "confirmed",
-      "status": "waiting"
-    },
-    {
-      "company": "Jobgether",
-      "role": "Cloud Landing Zone Engineer - Remote (San Francisco Bay Area)",
-      "link": "https://jobs.lever.co/jobgether/31b62f9b-9abd-4464-b02a-e89305f70be3",
-      "location": "San Francisco Bay Area",
-      "country": "USA",
-      "waitedSince": "2026-12-02T21:28:22.604Z",
-      "waitedSinceSource": "confirmed",
-      "status": "waiting"
-    },
-    {
-      "company": "Jobgether",
-      "role": "Cloud Landing Zone Engineer - Remote (Seattle)",
-      "link": "https://jobs.lever.co/jobgether/feacb899-734d-45be-bd66-ddaba39da91a",
-      "location": "Seattle, WA",
-      "country": "USA",
-      "waitedSince": "2026-12-02T21:28:22.605Z",
-      "waitedSinceSource": "confirmed",
-      "status": "waiting"
-    },
-    {
-      "company": "Jobgether",
-      "role": "Front-End Developer – Microsoft Power Platform",
-      "link": "https://jobs.lever.co/jobgether/84e637b5-f670-4cb9-84de-8e79e0ce97d8",
-      "location": "US",
-      "country": "USA",
-      "waitedSince": "2026-12-02T21:28:22.605Z",
-      "waitedSinceSource": "confirmed",
-      "status": "waiting"
-    },
-    {
-      "company": "Jobgether",
-      "role": "Full Stack Engineer, Data Platform",
-      "link": "https://jobs.lever.co/jobgether/bc3ccc67-5ba8-4ebb-8ee6-daab5c28cedc",
-      "location": "US",
-      "country": "USA",
-      "waitedSince": "2026-12-02T21:28:22.605Z",
-      "waitedSinceSource": "confirmed",
-      "status": "waiting"
-    },
-    {
-      "company": "Jobgether",
-      "role": "OpenShift Platform Engineer",
-      "link": "https://jobs.lever.co/jobgether/8d37ac42-0d72-492a-a34a-0e2b4764b0b5",
-      "location": "US",
-      "country": "USA",
-      "waitedSince": "2026-12-02T21:28:22.606Z",
-      "waitedSinceSource": "confirmed",
-      "status": "waiting"
-    },
-    {
-      "company": "Jobgether",
-      "role": "Software Quality Assurance Engineer Remote (Boston)",
-      "link": "https://jobs.lever.co/jobgether/8676bae5-aa98-4f94-acba-06bf1c483920",
-      "location": "Boston, MA",
-      "country": "USA",
-      "waitedSince": "2026-12-02T21:28:22.606Z",
-      "waitedSinceSource": "confirmed",
-      "status": "waiting"
-    },
-    {
-      "company": "Jobgether",
-      "role": "Software Quality Assurance Engineer Remote (Chicago)",
-      "link": "https://jobs.lever.co/jobgether/eb8043ae-9cfe-4939-987e-4d4434c2d6a4",
-      "location": "Chicago",
-      "country": "USA",
-      "waitedSince": "2026-12-02T21:28:22.607Z",
-      "waitedSinceSource": "confirmed",
-      "status": "waiting"
-    },
-    {
-      "company": "Jobgether",
-      "role": "Software Quality Assurance Engineer Remote (New York)",
-      "link": "https://jobs.lever.co/jobgether/85be73f0-5d54-49d5-b918-ded6d7bf5815",
-      "location": "New York, NY",
-      "country": "USA",
-      "waitedSince": "2026-12-02T21:28:22.607Z",
-      "waitedSinceSource": "confirmed",
-      "status": "waiting"
-    },
-    {
-      "company": "Jobgether",
-      "role": "Software Quality Assurance Engineer Remote (Phoenix)",
-      "link": "https://jobs.lever.co/jobgether/bbb68b6f-2f8b-4edd-adda-6f2a9956bfb3",
-      "location": "Phoenix",
-      "country": "USA",
-      "waitedSince": "2026-12-02T21:28:22.607Z",
-      "waitedSinceSource": "confirmed",
-      "status": "waiting"
-    },
-    {
-      "company": "Jobgether",
-      "role": "Software Quality Assurance Engineer Remote (San Francisco Bay Area)",
-      "link": "https://jobs.lever.co/jobgether/be4fae76-f3fb-4d81-b885-0d0fb7005d95",
-      "location": "San Francisco Bay Area",
-      "country": "USA",
-      "waitedSince": "2026-12-02T21:28:22.608Z",
-      "waitedSinceSource": "confirmed",
-      "status": "waiting"
-    },
-    {
-      "company": "Jobs-bylight",
-      "role": "Software Engineer",
-      "link": "https://jobs-vincir.icims.com/jobs/12570/software-engineer/job",
-      "location": "Unsure",
-      "country": "Unsure",
-      "waitedSince": "2026-12-02T21:28:22.608Z",
-      "waitedSinceSource": "confirmed",
-      "status": "waiting"
-    },
-    {
-      "company": "BAE Systems",
-      "role": "Electronic Warfare Systems Engineer",
-      "link": "https://jobs.baesystems.com/global/en/job/133114BR?ph_id=133114BR",
-      "location": "Totowa, New Jersey, United States",
-      "country": "USA",
-      "waitedSince": "2026-12-02T21:28:22.609Z",
-      "waitedSinceSource": "confirmed",
-      "status": "waiting"
-    },
-    {
-      "company": "BAE Systems",
-      "role": "Embedded Software Engineer - All Levels",
-      "link": "https://jobs.baesystems.com/global/en/job/133530BR?ph_id=133530BR",
-      "location": "Austin, Texas, United States",
-      "country": "USA",
-      "waitedSince": "2026-12-02T21:28:22.609Z",
-      "waitedSinceSource": "confirmed",
-      "status": "waiting"
-    },
-    {
-      "company": "BAE Systems",
-      "role": "Product Orchestrator / System Engineer",
-      "link": "https://jobs.baesystems.com/global/en/job/133287BR?ph_id=133287BR",
-      "location": "Durham, North Carolina, United States",
-      "country": "USA",
-      "waitedSince": "2026-12-02T21:28:22.609Z",
-      "waitedSinceSource": "confirmed",
-      "status": "waiting"
-    },
-    {
-      "company": "BAE Systems",
-      "role": "Data Analyst & BI Developer",
-      "link": "https://jobs.baesystems.com/global/en/job/133388BR?ph_id=133388BR",
-      "location": "Nashua, New Hampshire, United States",
-      "country": "USA",
-      "waitedSince": "2026-12-02T21:28:22.610Z",
-      "waitedSinceSource": "confirmed",
-      "status": "waiting"
-    },
-    {
-      "company": "Johns Hopkins Applied Physics Laboratory",
-      "role": "Data Driven Autonomy Engineer",
-      "link": "https://careers.jhuapl.edu/jobs/61273?icims=1",
-      "location": "Laurel, Maryland",
-      "country": "USA",
-      "waitedSince": "2026-12-02T21:28:22.610Z",
-      "waitedSinceSource": "confirmed",
-      "status": "waiting"
-    },
-    {
-      "company": "Kairos Power",
-      "role": "Platform Automation and Infrastructure Engineer",
-      "link": "https://job-boards.greenhouse.io/kairospower/jobs/6240939004",
-      "location": "Alameda, CA or Remote",
-      "country": "USA",
-      "waitedSince": "2026-12-02T21:28:22.611Z",
-      "waitedSinceSource": "confirmed",
-      "status": "waiting"
-    },
-    {
-      "company": "Kairos Power",
-      "role": "Software Engineer, Modeling and Simulation",
-      "link": "https://job-boards.greenhouse.io/kairospower/jobs/6240950004",
-      "location": "Alameda, CA or Remote",
-      "country": "USA",
-      "waitedSince": "2026-12-02T21:28:22.611Z",
-      "waitedSinceSource": "confirmed",
-      "status": "waiting"
-    },
-    {
       "company": "Kla",
       "role": "Software Engineer",
       "link": "https://kla.wd1.myworkdayjobs.com/ur/job/Milpitas-CA/Software-Engineer_2643837",
@@ -4271,592 +3251,12 @@
       "status": "waiting"
     },
     {
-      "company": "L3Harris",
-      "role": "Associate, Software Engineering",
-      "link": "https://jobs.l3harris.com/job/Melbourne-Associate%2C-Software-Engineering-FL-32904/1410865700/",
-      "location": "Melbourne, FL, US, 32904",
-      "country": "USA",
-      "waitedSince": "2026-12-02T21:28:22.612Z",
-      "waitedSinceSource": "confirmed",
-      "status": "waiting"
-    },
-    {
-      "company": "LLNL",
-      "role": "Control Systems Engineer",
-      "link": "https://jobs.smartrecruiters.com/LLNL/3743990017201306",
-      "location": "Livermore, CA, United States",
-      "country": "USA",
-      "waitedSince": "2026-12-02T21:28:22.612Z",
-      "waitedSinceSource": "confirmed",
-      "status": "waiting"
-    },
-    {
-      "company": "Lockheedmartin",
-      "role": "Systems Engineer Prin - E6",
-      "link": "https://lockheedmartin.eightfold.ai/careers/job/996477760281?domain=lockheedmartin.com&8fold_id=996477760281",
-      "location": "Marietta, GA",
-      "country": "USA",
-      "waitedSince": "2026-12-02T21:28:22.613Z",
-      "waitedSinceSource": "confirmed",
-      "status": "waiting"
-    },
-    {
-      "company": "Lockheedmartin",
-      "role": "Systems Engineer Sr Stf - Level 5 (TS/SCI)",
-      "link": "https://lockheedmartin.eightfold.ai/careers/job/996478279135?domain=lockheedmartin.com&8fold_id=996478279135",
-      "location": "King of Prussia, PA",
-      "country": "USA",
-      "waitedSince": "2026-12-02T21:28:22.614Z",
-      "waitedSinceSource": "confirmed",
-      "status": "waiting"
-    },
-    {
-      "company": "Lockheedmartin",
-      "role": "Systems Engineering Mgr - L5",
-      "link": "https://lockheedmartin.eightfold.ai/careers/job/996478265256?domain=lockheedmartin.com&8fold_id=996478265256",
-      "location": "Fort Worth, TX",
-      "country": "USA",
-      "waitedSince": "2026-12-02T21:28:22.615Z",
-      "waitedSinceSource": "confirmed",
-      "status": "waiting"
-    },
-    {
-      "company": "Lockheedmartin",
-      "role": "Software Engineer - E2",
-      "link": "https://lockheedmartin.eightfold.ai/careers/job/996477760439?domain=lockheedmartin.com&8fold_id=996477760439",
-      "location": "Fort Worth, TX, Marietta, GA",
-      "country": "USA",
-      "waitedSince": "2026-12-02T21:28:22.615Z",
-      "waitedSinceSource": "confirmed",
-      "status": "waiting"
-    },
-    {
-      "company": "Lockheedmartin",
-      "role": "Software Engineer - Early Career",
-      "link": "https://lockheedmartin.eightfold.ai/careers/job/996476941037?domain=lockheedmartin.com&8fold_id=996476941037",
-      "location": "King of Prussia, PA",
-      "country": "USA",
-      "waitedSince": "2026-12-02T21:28:22.615Z",
-      "waitedSinceSource": "confirmed",
-      "status": "waiting"
-    },
-    {
-      "company": "Lockheedmartin",
-      "role": "Systems Engineer - E2",
-      "link": "https://lockheedmartin.eightfold.ai/careers/job/996478246333?domain=lockheedmartin.com&8fold_id=996478246333",
-      "location": "Hill AFB, UT",
-      "country": "USA",
-      "waitedSince": "2026-12-02T21:28:22.616Z",
-      "waitedSinceSource": "confirmed",
-      "status": "waiting"
-    },
-    {
-      "company": "Lockheedmartin",
-      "role": "Software Engineer Asc - Early Career",
-      "link": "https://lockheedmartin.eightfold.ai/careers/job/996478257782?domain=lockheedmartin.com&8fold_id=996478257782",
-      "location": "Manassas, VA",
-      "country": "USA",
-      "waitedSince": "2026-12-02T21:28:22.616Z",
-      "waitedSinceSource": "confirmed",
-      "status": "waiting"
-    },
-    {
-      "company": "Lockheedmartin",
-      "role": "Systems Engineer Stf - E4",
-      "link": "https://lockheedmartin.eightfold.ai/careers/job/996478263339?domain=lockheedmartin.com&8fold_id=996478263339",
-      "location": "St Louis, MO",
-      "country": "USA",
-      "waitedSince": "2026-12-02T21:28:22.617Z",
-      "waitedSinceSource": "confirmed",
-      "status": "waiting"
-    },
-    {
-      "company": "Lockheedmartin",
-      "role": "Systems Engineer - E2",
-      "link": "https://lockheedmartin.eightfold.ai/careers/job/996477189192?domain=lockheedmartin.com&8fold_id=996477189192",
-      "location": "Fort Worth, TX",
-      "country": "USA",
-      "waitedSince": "2026-12-02T21:28:22.617Z",
-      "waitedSinceSource": "confirmed",
-      "status": "waiting"
-    },
-    {
-      "company": "Lockheedmartin",
-      "role": "Software Test Engineer",
-      "link": "https://lockheedmartin.eightfold.ai/careers/job/996478269590?domain=lockheedmartin.com&8fold_id=996478269590",
-      "location": "King of Prussia, PA",
-      "country": "USA",
-      "waitedSince": "2026-12-02T21:28:22.618Z",
-      "waitedSinceSource": "confirmed",
-      "status": "waiting"
-    },
-    {
-      "company": "Lockheedmartin",
-      "role": "Systems Engineer Asc - Early Career",
-      "link": "https://lockheedmartin.eightfold.ai/careers/job/996477265167?domain=lockheedmartin.com&8fold_id=996477265167",
-      "location": "Fort Worth, TX",
-      "country": "USA",
-      "waitedSince": "2026-12-02T21:28:22.618Z",
-      "waitedSinceSource": "confirmed",
-      "status": "waiting"
-    },
-    {
-      "company": "Lockheedmartin",
-      "role": "Systems Engineer Sr - E3",
-      "link": "https://lockheedmartin.eightfold.ai/careers/job/996477221834?domain=lockheedmartin.com&8fold_id=996477221834",
-      "location": "Fort Worth, TX",
-      "country": "USA",
-      "waitedSince": "2026-12-02T21:28:22.619Z",
-      "waitedSinceSource": "confirmed",
-      "status": "waiting"
-    },
-    {
-      "company": "Lockheedmartin",
-      "role": "Systems Engineer Asc - Early Career",
-      "link": "https://lockheedmartin.eightfold.ai/careers/job/996478265493?domain=lockheedmartin.com&8fold_id=996478265493",
-      "location": "Owego, NY",
-      "country": "USA",
-      "waitedSince": "2026-12-02T21:28:22.619Z",
-      "waitedSinceSource": "confirmed",
-      "status": "waiting"
-    },
-    {
-      "company": "Lockheedmartin",
-      "role": "Systems Engineer - E2",
-      "link": "https://lockheedmartin.eightfold.ai/careers/job/996478248914?domain=lockheedmartin.com&8fold_id=996478248914",
-      "location": "Fort Worth, TX",
-      "country": "USA",
-      "waitedSince": "2026-12-02T21:28:22.619Z",
-      "waitedSinceSource": "confirmed",
-      "status": "waiting"
-    },
-    {
-      "company": "Lockheedmartin",
-      "role": "Cyber Systems Security Engineering Stf - E4",
-      "link": "https://lockheedmartin.eightfold.ai/careers/job/996477955141?domain=lockheedmartin.com&8fold_id=996477955141",
-      "location": "Littleton, CO",
-      "country": "USA",
-      "waitedSince": "2026-12-02T21:28:22.620Z",
-      "waitedSinceSource": "confirmed",
-      "status": "waiting"
-    },
-    {
-      "company": "Lockheedmartin",
-      "role": "Cyber Systems Security Engineering Stf - E4",
-      "link": "https://lockheedmartin.eightfold.ai/careers/job/996477955128?domain=lockheedmartin.com&8fold_id=996477955128",
-      "location": "Littleton, CO",
-      "country": "USA",
-      "waitedSince": "2026-12-02T21:28:22.620Z",
-      "waitedSinceSource": "confirmed",
-      "status": "waiting"
-    },
-    {
-      "company": "Lockheedmartin",
-      "role": "Systems Engineer Stf - E4",
-      "link": "https://lockheedmartin.eightfold.ai/careers/job/996478279820?domain=lockheedmartin.com&8fold_id=996478279820",
-      "location": "Virtual Three, FL, Orlando, FL, Stratford, CT, Fort Worth, TX",
-      "country": "USA",
-      "waitedSince": "2026-12-02T21:28:22.621Z",
-      "waitedSinceSource": "confirmed",
-      "status": "waiting"
-    },
-    {
-      "company": "Lockheedmartin",
-      "role": "Systems Engineer Sr Stf - E5",
-      "link": "https://lockheedmartin.eightfold.ai/careers/job/996478268256?domain=lockheedmartin.com&8fold_id=996478268256",
-      "location": "Eglin AFB, FL",
-      "country": "USA",
-      "waitedSince": "2026-12-02T21:28:22.621Z",
-      "waitedSinceSource": "confirmed",
-      "status": "waiting"
-    },
-    {
-      "company": "Lockheedmartin",
-      "role": "Systems Engineer Sr - E3",
-      "link": "https://lockheedmartin.eightfold.ai/careers/job/996478280321?domain=lockheedmartin.com&8fold_id=996478280321",
-      "location": "Virtual Three, TX, Orlando, FL, Stratford, CT, Fort Worth, TX",
-      "country": "USA",
-      "waitedSince": "2026-12-02T21:28:22.622Z",
-      "waitedSinceSource": "confirmed",
-      "status": "waiting"
-    },
-    {
-      "company": "Lockheedmartin",
-      "role": "Acoustics Systems Engineer Stf - E4",
-      "link": "https://lockheedmartin.eightfold.ai/careers/job/996477984586?domain=lockheedmartin.com&8fold_id=996477984586",
-      "location": "Riviera Beach, FL",
-      "country": "USA",
-      "waitedSince": "2026-12-02T21:28:22.622Z",
-      "waitedSinceSource": "confirmed",
-      "status": "waiting"
-    },
-    {
-      "company": "Lockheedmartin",
-      "role": "Systems Engineer Sr - E3",
-      "link": "https://lockheedmartin.eightfold.ai/careers/job/996478173331?domain=lockheedmartin.com&8fold_id=996478173331",
-      "location": "Hill AFB, UT",
-      "country": "USA",
-      "waitedSince": "2026-12-02T21:28:22.623Z",
-      "waitedSinceSource": "confirmed",
-      "status": "waiting"
-    },
-    {
-      "company": "Lockheedmartin",
-      "role": "Systems Integration/Test Engineer - E2",
-      "link": "https://lockheedmartin.eightfold.ai/careers/job/996476860199?domain=lockheedmartin.com&8fold_id=996476860199",
-      "location": "Goleta, CA",
-      "country": "USA",
-      "waitedSince": "2026-12-02T21:28:22.623Z",
-      "waitedSinceSource": "confirmed",
-      "status": "waiting"
-    },
-    {
-      "company": "Lockheedmartin",
-      "role": "Systems Engineer Sr - E3",
-      "link": "https://lockheedmartin.eightfold.ai/careers/job/996478173028?domain=lockheedmartin.com&8fold_id=996478173028",
-      "location": "Hill AFB, UT",
-      "country": "USA",
-      "waitedSince": "2026-12-02T21:28:22.624Z",
-      "waitedSinceSource": "confirmed",
-      "status": "waiting"
-    },
-    {
-      "company": "Lockheedmartin",
-      "role": "Software Engineer - E2",
-      "link": "https://lockheedmartin.eightfold.ai/careers/job/996478267758?domain=lockheedmartin.com&8fold_id=996478267758",
-      "location": "Orlando, FL",
-      "country": "USA",
-      "waitedSince": "2026-12-02T21:28:22.624Z",
-      "waitedSinceSource": "confirmed",
-      "status": "waiting"
-    },
-    {
-      "company": "Lockheedmartin",
-      "role": "Systems Engineer - Clearance Required",
-      "link": "https://lockheedmartin.eightfold.ai/careers/job/996478268359?domain=lockheedmartin.com&8fold_id=996478268359",
-      "location": "Huntsville, AL",
-      "country": "USA",
-      "waitedSince": "2026-12-02T21:28:22.625Z",
-      "waitedSinceSource": "confirmed",
-      "status": "waiting"
-    },
-    {
-      "company": "Meta",
-      "role": "Software Engineer, Product",
-      "link": "https://www.metacareers.com/profile/job_details/1363855972571235",
-      "location": "Bellevue, WA",
-      "country": "USA",
-      "waitedSince": "2026-12-02T21:28:22.625Z",
-      "waitedSinceSource": "confirmed",
-      "status": "waiting"
-    },
-    {
-      "company": "Meta",
-      "role": "Software Engineer, Systems",
-      "link": "https://www.metacareers.com/profile/job_details/1515325607094247",
-      "location": "Bellevue, WA",
-      "country": "USA",
-      "waitedSince": "2026-12-02T21:28:22.625Z",
-      "waitedSinceSource": "confirmed",
-      "status": "waiting"
-    },
-    {
-      "company": "Meta",
-      "role": "Software Engineer, Product",
-      "link": "https://www.metacareers.com/profile/job_details/1763059401583227",
-      "location": "Bellevue, WA",
-      "country": "USA",
-      "waitedSince": "2026-12-02T21:28:22.626Z",
-      "waitedSinceSource": "confirmed",
-      "status": "waiting"
-    },
-    {
-      "company": "Meta",
-      "role": "Software Engineer, Product",
-      "link": "https://www.metacareers.com/profile/job_details/2536089640240663",
-      "location": "Menlo Park, CA",
-      "country": "USA",
-      "waitedSince": "2026-12-02T21:28:22.626Z",
-      "waitedSinceSource": "confirmed",
-      "status": "waiting"
-    },
-    {
-      "company": "Mintive",
-      "role": "Software Engineer",
-      "link": "https://jobs.ashbyhq.com/Mintive/a5305404-c72f-4fd5-98c4-a38f264b0a19",
-      "location": "San Mateo, CA",
-      "country": "USA",
-      "waitedSince": "2026-12-02T21:28:22.627Z",
-      "waitedSinceSource": "confirmed",
-      "status": "waiting"
-    },
-    {
       "company": "Netflix",
       "role": "Software Engineer 5 - Ads Signals & Targeting",
       "link": "https://explore.jobs.netflix.net/careers/job/790319856035",
       "location": "Los Gatos,California,United States of America",
       "country": "USA",
       "waitedSince": "2026-12-02T21:28:22.627Z",
-      "waitedSinceSource": "confirmed",
-      "status": "waiting"
-    },
-    {
-      "company": "NextEra Energy",
-      "role": "Sr Data Scientist",
-      "link": "https://jobs.nexteraenergy.com/job/Juno-Beach-Sr-Data-Scientist-FL-33408/1455202600/",
-      "location": "Juno Beach, FL, US, 33408",
-      "country": "USA",
-      "waitedSince": "2026-12-02T21:28:22.628Z",
-      "waitedSinceSource": "confirmed",
-      "status": "waiting"
-    },
-    {
-      "company": "Noblis",
-      "role": "AI/ML Engineer",
-      "link": "https://careers.noblis.org/jobs/29105?icims=1",
-      "location": "Chantilly, Virginia",
-      "country": "USA",
-      "waitedSince": "2026-12-02T21:28:22.628Z",
-      "waitedSinceSource": "confirmed",
-      "status": "waiting"
-    },
-    {
-      "company": "Openai",
-      "role": "Software Engineer, Workload Validation",
-      "link": "https://jobs.ashbyhq.com/openai/e9cf36bb-7663-4dd7-a3a4-f18628bb4703",
-      "location": "San Francisco",
-      "country": "USA",
-      "waitedSince": "2026-12-02T21:28:22.629Z",
-      "waitedSinceSource": "confirmed",
-      "status": "waiting"
-    },
-    {
-      "company": "Pattern",
-      "role": "Software Engineer",
-      "link": "https://jobs.lever.co/pattern/d279e13a-8afd-4a49-a865-62d729a85f78",
-      "location": "Lehi, UT, US",
-      "country": "USA",
-      "waitedSince": "2026-12-02T21:28:22.629Z",
-      "waitedSinceSource": "confirmed",
-      "status": "waiting"
-    },
-    {
-      "company": "Paypal",
-      "role": "Sr Data Scientist",
-      "link": "https://paypal.eightfold.ai/careers/job/274923781152?domain=paypal.com&8fold_id=274923781152",
-      "location": "San Jose, California, United States of America",
-      "country": "USA",
-      "waitedSince": "2026-12-02T21:28:22.630Z",
-      "waitedSinceSource": "confirmed",
-      "status": "waiting"
-    },
-    {
-      "company": "Paypal",
-      "role": "Sr Data Scientist",
-      "link": "https://paypal.eightfold.ai/careers/job/274923781153?domain=paypal.com&8fold_id=274923781153",
-      "location": "San Jose, California, United States of America",
-      "country": "USA",
-      "waitedSince": "2026-12-02T21:28:22.630Z",
-      "waitedSinceSource": "confirmed",
-      "status": "waiting"
-    },
-    {
-      "company": "Paypal",
-      "role": "Sr Data Scientist",
-      "link": "https://paypal.eightfold.ai/careers/job/274923665649?domain=paypal.com&8fold_id=274923665649",
-      "location": "Chicago, Illinois, United States of America, Austin, Texas, United States of America, Omaha, Nebraska, United States of America",
-      "country": "USA",
-      "waitedSince": "2026-12-02T21:28:22.631Z",
-      "waitedSinceSource": "confirmed",
-      "status": "waiting"
-    },
-    {
-      "company": "Peraton",
-      "role": "AI Engineer - Agentic Modeling & Observability",
-      "link": "https://careers-peraton.icims.com/jobs/179391/ai-engineer---agentic-modeling-%26-observability/job",
-      "location": "Unsure",
-      "country": "Unsure",
-      "waitedSince": "2026-12-02T21:28:22.631Z",
-      "waitedSinceSource": "confirmed",
-      "status": "waiting"
-    },
-    {
-      "company": "Peraton",
-      "role": "Cloud Engineer",
-      "link": "https://careers-peraton.icims.com/jobs/179192/cloud-engineer/job",
-      "location": "Unsure",
-      "country": "Unsure",
-      "waitedSince": "2026-12-02T21:28:22.632Z",
-      "waitedSinceSource": "confirmed",
-      "status": "waiting"
-    },
-    {
-      "company": "QuEra Computing, Inc.",
-      "role": "Scientific Software Engineer - Developer Experience",
-      "link": "https://job-boards.greenhouse.io/queracomputinginc/jobs/5369462008",
-      "location": "Boston, MA, USA",
-      "country": "USA",
-      "waitedSince": "2026-12-02T21:28:22.633Z",
-      "waitedSinceSource": "confirmed",
-      "status": "waiting"
-    },
-    {
-      "company": "Riversideresearch",
-      "role": "Scientific Programmer/Software Engineer",
-      "link": "https://careers-riversideresearch.icims.com/jobs/4443/scientific-programmer-software-engineer/job",
-      "location": "Unsure",
-      "country": "Unsure",
-      "waitedSince": "2026-12-02T21:28:22.634Z",
-      "waitedSinceSource": "confirmed",
-      "status": "waiting"
-    },
-    {
-      "company": "Riversideresearch",
-      "role": "Expert Exploitation Scientist / Data Scientist",
-      "link": "https://careers-riversideresearch.icims.com/jobs/4404/expert-exploitation-scientist---data-scientist/job",
-      "location": "Unsure",
-      "country": "Unsure",
-      "waitedSince": "2026-12-02T21:28:22.634Z",
-      "waitedSinceSource": "confirmed",
-      "status": "waiting"
-    },
-    {
-      "company": "Robinhood",
-      "role": "Software Engineer, Agentic Trading",
-      "link": "https://boards.greenhouse.io/robinhood/jobs/8406591?t=gh_src=&gh_jid=8406591",
-      "location": "Menlo Park, CA; New York, NY",
-      "country": "USA",
-      "waitedSince": "2026-12-02T21:28:22.635Z",
-      "waitedSinceSource": "confirmed",
-      "status": "waiting"
-    },
-    {
-      "company": "SAIC",
-      "role": "Data Scientist",
-      "link": "https://eihu.fa.us8.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/2617967",
-      "location": "Camp Smith, HI, United States",
-      "country": "USA",
-      "waitedSince": "2026-12-02T21:28:22.635Z",
-      "waitedSinceSource": "confirmed",
-      "status": "waiting"
-    },
-    {
-      "company": "SAIC",
-      "role": "Ground Systems Platform Engineer",
-      "link": "https://eihu.fa.us8.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/2619490",
-      "location": "Kirtland AFB, NM, United States",
-      "country": "USA",
-      "waitedSince": "2026-12-02T21:28:22.636Z",
-      "waitedSinceSource": "confirmed",
-      "status": "waiting"
-    },
-    {
-      "company": "SAIC",
-      "role": "Model Based Systems Engineer",
-      "link": "https://eihu.fa.us8.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/2619610",
-      "location": "El Segundo, CA, United States",
-      "country": "USA",
-      "waitedSince": "2026-12-02T21:28:22.636Z",
-      "waitedSinceSource": "confirmed",
-      "status": "waiting"
-    },
-    {
-      "company": "Set of X",
-      "role": "Embedded Software Engineer",
-      "link": "https://setofx.applytojob.com/apply/XNexAxZbm1",
-      "location": "Ft Meade, MD",
-      "country": "USA",
-      "waitedSince": "2026-12-02T21:28:22.637Z",
-      "waitedSinceSource": "confirmed",
-      "status": "waiting"
-    },
-    {
-      "company": "Set of X",
-      "role": "Full Stack Software Engineer",
-      "link": "https://setofx.applytojob.com/apply/dVTsiCx2YE",
-      "location": "Ft Meade, MD",
-      "country": "USA",
-      "waitedSince": "2026-12-02T21:28:22.637Z",
-      "waitedSinceSource": "confirmed",
-      "status": "waiting"
-    },
-    {
-      "company": "Set of X",
-      "role": "Java Software Engineer with Python experience",
-      "link": "https://setofx.applytojob.com/apply/69wc5MhGtR",
-      "location": "Ft Meade; Hanover, MD",
-      "country": "USA",
-      "waitedSince": "2026-12-02T21:28:22.638Z",
-      "waitedSinceSource": "confirmed",
-      "status": "waiting"
-    },
-    {
-      "company": "Set of X",
-      "role": "Software Engineer",
-      "link": "https://setofx.applytojob.com/apply/D7HcoZCI7R",
-      "location": "Annapolis Junction, MD",
-      "country": "USA",
-      "waitedSince": "2026-12-02T21:28:22.638Z",
-      "waitedSinceSource": "confirmed",
-      "status": "waiting"
-    },
-    {
-      "company": "Set of X",
-      "role": "Software Engineer (Backend Focus)",
-      "link": "https://setofx.applytojob.com/apply/HFOgckJMru",
-      "location": "Annapolis Junction, MD",
-      "country": "USA",
-      "waitedSince": "2026-12-02T21:28:22.639Z",
-      "waitedSinceSource": "confirmed",
-      "status": "waiting"
-    },
-    {
-      "company": "Set of X",
-      "role": "Software Engineer (DevOps Focused)",
-      "link": "https://setofx.applytojob.com/apply/A7queK65RF",
-      "location": "Ft Meade; Hanover, MD",
-      "country": "USA",
-      "waitedSince": "2026-12-02T21:28:22.639Z",
-      "waitedSinceSource": "confirmed",
-      "status": "waiting"
-    },
-    {
-      "company": "Set of X",
-      "role": "Software Integration Engineer",
-      "link": "https://setofx.applytojob.com/apply/KWuBA6fL8u",
-      "location": "Annapolis Junction, MD",
-      "country": "USA",
-      "waitedSince": "2026-12-02T21:28:22.640Z",
-      "waitedSinceSource": "confirmed",
-      "status": "waiting"
-    },
-    {
-      "company": "Set of X",
-      "role": "Systems Engineer",
-      "link": "https://setofx.applytojob.com/apply/MOVBQBF5gr",
-      "location": "Annapolis Junction, MD",
-      "country": "USA",
-      "waitedSince": "2026-12-02T21:28:22.640Z",
-      "waitedSinceSource": "confirmed",
-      "status": "waiting"
-    },
-    {
-      "company": "SMX",
-      "role": "Software Engineer (5840)",
-      "link": "https://www.smxtech.com/careers/?gh_jid=8201150003",
-      "location": "Patuxent River, MD",
-      "country": "USA",
-      "waitedSince": "2026-12-02T21:28:22.641Z",
-      "waitedSinceSource": "confirmed",
-      "status": "waiting"
-    },
-    {
-      "company": "Space Dynamics Laboratory",
-      "role": "Software Engineer",
-      "link": "https://spacedynamicslaboratory.applytojob.com/apply/lyGLfHnIwb",
-      "location": "North Logan, UT",
-      "country": "USA",
-      "waitedSince": "2026-12-02T21:28:22.641Z",
       "waitedSinceSource": "confirmed",
       "status": "waiting"
     },
@@ -4901,92 +3301,1172 @@
       "status": "waiting"
     },
     {
-      "company": "Sparksoft Corporation",
-      "role": "Data Analyst",
-      "link": "https://job-boards.greenhouse.io/sparksoftcorporation/jobs/5314272007",
-      "location": "Remote/Hybrid if local to Maryland",
-      "country": "USA",
-      "waitedSince": "2026-12-02T21:28:22.644Z",
-      "waitedSinceSource": "confirmed",
-      "status": "waiting"
-    },
-    {
-      "company": "State Farm",
+      "company": "Adyen",
       "role": "Software Engineer",
-      "link": "https://jobs.statefarm.com/jobs/53916?icims=1",
-      "location": "Bloomington, Illinois; Richardson, Texas",
+      "link": "https://job-boards.greenhouse.io/adyen/jobs/8090235",
+      "location": "Chicago",
       "country": "USA",
-      "waitedSince": "2026-12-02T21:28:22.644Z",
+      "waitedSince": "2026-12-03T10:10:55.011Z",
       "waitedSinceSource": "confirmed",
       "status": "waiting"
     },
     {
-      "company": "State Farm",
-      "role": "Software Engineer (SDET – Quality Engineering & Automation)",
-      "link": "https://jobs.statefarm.com/jobs/53784?icims=1",
-      "location": "Bloomington, Illinois; Dunwoody, Georgia; Richardson, Texas; Tempe, Arizona",
+      "company": "Amazon",
+      "role": "System Development Engineer, Battery Test Systems, Amazon Leo",
+      "link": "https://amazon.jobs/en/jobs/10619660",
+      "location": "US, WA, Redmond",
       "country": "USA",
-      "waitedSince": "2026-12-02T21:28:22.645Z",
+      "waitedSince": "2026-12-03T10:10:55.011Z",
       "waitedSinceSource": "confirmed",
       "status": "waiting"
     },
     {
-      "company": "Stratolaunch",
-      "role": "Data Systems / Network Engineer",
-      "link": "https://job-boards.greenhouse.io/stratolaunch/jobs/5419048008",
-      "location": "Mojave, California, United States",
+      "company": "Amazon",
+      "role": "Software Development Engineer, Network Observability, Leo Networking Software",
+      "link": "https://amazon.jobs/en/jobs/10619591",
+      "location": "US, WA, Redmond",
       "country": "USA",
-      "waitedSince": "2026-12-02T21:28:22.646Z",
+      "waitedSince": "2026-12-03T10:10:55.011Z",
+      "waitedSinceSource": "confirmed",
+      "status": "waiting"
+    },
+    {
+      "company": "Amazon",
+      "role": "Windows Systems Engineer, RSCI Collaborative Services",
+      "link": "https://amazon.jobs/en/jobs/10594676",
+      "location": "US, WA, Bellevue",
+      "country": "USA",
+      "waitedSince": "2026-12-03T10:10:55.012Z",
+      "waitedSinceSource": "confirmed",
+      "status": "waiting"
+    },
+    {
+      "company": "Amazon",
+      "role": "Systems Development Engineer, Region Services Corporate Infrastructure (Vector) Team",
+      "link": "https://amazon.jobs/en/jobs/10596537",
+      "location": "US, WA, Bellevue",
+      "country": "USA",
+      "waitedSince": "2026-12-03T10:10:55.012Z",
+      "waitedSinceSource": "confirmed",
+      "status": "waiting"
+    },
+    {
+      "company": "Amazon",
+      "role": "Systems Development Engineer, Region Services Corporate Infrastructure (Vector) Team",
+      "link": "https://amazon.jobs/en/jobs/10596008",
+      "location": "US, WA, Bellevue",
+      "country": "USA",
+      "waitedSince": "2026-12-03T10:10:55.013Z",
+      "waitedSinceSource": "confirmed",
+      "status": "waiting"
+    },
+    {
+      "company": "Amazon",
+      "role": "Software Development Engineer, Networking, Amazon Leo",
+      "link": "https://amazon.jobs/en/jobs/10619541",
+      "location": "US, WA, Redmond",
+      "country": "USA",
+      "waitedSince": "2026-12-03T10:10:55.013Z",
+      "waitedSinceSource": "confirmed",
+      "status": "waiting"
+    },
+    {
+      "company": "Anduril Industries",
+      "role": "Mission Systems Radar Engineer, Clearance Eligible",
+      "link": "https://boards.greenhouse.io/andurilindustries/jobs/5315176007?gh_jid=5315176007",
+      "location": "Costa Mesa, California, United States",
+      "country": "USA",
+      "waitedSince": "2026-12-03T10:10:55.014Z",
+      "waitedSinceSource": "confirmed",
+      "status": "waiting"
+    },
+    {
+      "company": "Apple",
+      "role": "Camera Embedded Software Engineer",
+      "link": "https://jobs.apple.com/en-us/details/200697542-0836/camera-embedded-software-engineer?team=HRDWR",
+      "location": "Cupertino",
+      "country": "USA",
+      "waitedSince": "2026-12-03T10:10:55.015Z",
+      "waitedSinceSource": "confirmed",
+      "status": "waiting"
+    },
+    {
+      "company": "Apple",
+      "role": "RealityKit OS Integration Platform Rendering Software Engineer, Vision Products Software",
+      "link": "https://jobs.apple.com/en-us/details/200697461-3956/realitykit-os-integration-platform-rendering-software-engineer-vision-products-software?team=SFTWR",
+      "location": "Sunnyvale",
+      "country": "USA",
+      "waitedSince": "2026-12-03T10:10:55.015Z",
+      "waitedSinceSource": "confirmed",
+      "status": "waiting"
+    },
+    {
+      "company": "Apple",
+      "role": "Embedded Software Infrastructure Engineer",
+      "link": "https://jobs.apple.com/en-us/details/200697616-0836/embedded-software-infrastructure-engineer?team=HRDWR",
+      "location": "Cupertino",
+      "country": "USA",
+      "waitedSince": "2026-12-03T10:10:55.016Z",
+      "waitedSinceSource": "confirmed",
+      "status": "waiting"
+    },
+    {
+      "company": "Biohub",
+      "role": "Machine Learning Engineer, AI",
+      "link": "https://job-boards.greenhouse.io/biohub/jobs/7747522",
+      "location": "New York, NY (Hybrid)",
+      "country": "USA",
+      "waitedSince": "2026-12-03T10:10:55.017Z",
+      "waitedSinceSource": "confirmed",
+      "status": "waiting"
+    },
+    {
+      "company": "Biohub",
+      "role": "Machine Learning Engineer, AI",
+      "link": "https://job-boards.greenhouse.io/biohub/jobs/7793658",
+      "location": "Redwood City, CA (Hybrid)",
+      "country": "USA",
+      "waitedSince": "2026-12-03T10:10:55.018Z",
+      "waitedSinceSource": "confirmed",
+      "status": "waiting"
+    },
+    {
+      "company": "ByteDance",
+      "role": "Software Engineer (Data), AI Platform (Multiple Positions)",
+      "link": "https://joinbytedance.com/search/7714833604392225077",
+      "location": "San Jose",
+      "country": "USA",
+      "waitedSince": "2026-12-03T10:10:55.019Z",
+      "waitedSinceSource": "confirmed",
+      "status": "waiting"
+    },
+    {
+      "company": "ByteDance",
+      "role": "Frontend Software Engineer, Content E-commerce (Multiple Positions)",
+      "link": "https://joinbytedance.com/search/7714827078482348341",
+      "location": "Seattle",
+      "country": "USA",
+      "waitedSince": "2026-12-03T10:10:55.019Z",
+      "waitedSinceSource": "confirmed",
+      "status": "waiting"
+    },
+    {
+      "company": "ByteDance",
+      "role": "Frontend Software Engineer (Multiple Positions)",
+      "link": "https://joinbytedance.com/search/7714820162596309301",
+      "location": "Seattle",
+      "country": "USA",
+      "waitedSince": "2026-12-03T10:10:55.020Z",
+      "waitedSinceSource": "confirmed",
+      "status": "waiting"
+    },
+    {
+      "company": "ByteDance",
+      "role": "Backend Software Engineer (Multiple Positions)",
+      "link": "https://joinbytedance.com/search/7714817212071233845",
+      "location": "Seattle",
+      "country": "USA",
+      "waitedSince": "2026-12-03T10:10:55.021Z",
+      "waitedSinceSource": "confirmed",
+      "status": "waiting"
+    },
+    {
+      "company": "ByteDance",
+      "role": "Software Engineer (Multiple Positions)",
+      "link": "https://joinbytedance.com/search/7714804755531155717",
+      "location": "San Jose",
+      "country": "USA",
+      "waitedSince": "2026-12-03T10:10:55.022Z",
+      "waitedSinceSource": "confirmed",
+      "status": "waiting"
+    },
+    {
+      "company": "Capgemini",
+      "role": "Full Stack Engineer/Developer",
+      "link": "https://careers.capgemini.com/job/New-York%2C-NY-Full-Stack-EngineerDeveloper-NY-10001/1454441433/",
+      "location": "New York, NY, US",
+      "country": "USA",
+      "waitedSince": "2026-12-03T10:10:55.022Z",
+      "waitedSinceSource": "confirmed",
+      "status": "waiting"
+    },
+    {
+      "company": "Capitalone",
+      "role": "Full Stack Engineer 5",
+      "link": "https://www.capitalonecareers.com/job/mclean/full-stack-engineer-5/1732/104107407840",
+      "location": "McLean, VA",
+      "country": "USA",
+      "waitedSince": "2026-12-03T10:10:55.023Z",
+      "waitedSinceSource": "confirmed",
+      "status": "waiting"
+    },
+    {
+      "company": "Capitalone",
+      "role": "Full-stack Engineer 4",
+      "link": "https://www.capitalonecareers.com/job/mclean/full-stack-engineer-4/1732/104101099056",
+      "location": "McLean, VA",
+      "country": "USA",
+      "waitedSince": "2026-12-03T10:10:55.024Z",
+      "waitedSinceSource": "confirmed",
+      "status": "waiting"
+    },
+    {
+      "company": "Career-schwab",
+      "role": "Java Software Engineer",
+      "link": "https://career-schwab.icims.com/jobs/132755/java-software-engineer/job",
+      "location": "Unsure",
+      "country": "Unsure",
+      "waitedSince": "2026-12-03T10:10:55.025Z",
+      "waitedSinceSource": "confirmed",
+      "status": "waiting"
+    },
+    {
+      "company": "Career-schwab",
+      "role": "Junior Full Stack Software Engineer",
+      "link": "https://career-schwab.icims.com/jobs/132753/junior-full-stack-software-engineer/job",
+      "location": "Unsure",
+      "country": "Unsure",
+      "waitedSince": "2026-12-03T10:10:55.025Z",
+      "waitedSinceSource": "confirmed",
+      "status": "waiting"
+    },
+    {
+      "company": "Cisco",
+      "role": "Software Engineering Technical Leader",
+      "link": "https://careers.cisco.com/global/en/job/2028946?ph_id=2028946",
+      "location": "Milpitas, California, United States of America",
+      "country": "USA",
+      "waitedSince": "2026-12-03T10:10:55.026Z",
+      "waitedSinceSource": "confirmed",
+      "status": "waiting"
+    },
+    {
+      "company": "Careers.docusign.com",
+      "role": "Software Engineer",
+      "link": "https://careers.docusign.com/jobs/29498?icims=1",
+      "location": "San Francisco, California; Seattle, Washington",
+      "country": "USA",
+      "waitedSince": "2026-12-03T10:10:55.027Z",
+      "waitedSinceSource": "confirmed",
+      "status": "waiting"
+    },
+    {
+      "company": "HPE",
+      "role": "Software Engineer, Packet Forwarding",
+      "link": "https://careers.hpe.com/us/en/job/1218382?ph_id=1218382",
+      "location": "Sunnyvale, California, 94089",
+      "country": "Unsure",
+      "waitedSince": "2026-12-03T10:10:55.028Z",
+      "waitedSinceSource": "confirmed",
+      "status": "waiting"
+    },
+    {
+      "company": "Zimmer Biomet",
+      "role": "Data Integration Engineer",
+      "link": "https://careers.zimmerbiomet.com/us/en/job/13918?ph_id=13918",
+      "location": "Bangalore, Karnataka, India",
+      "country": "Unsure",
+      "waitedSince": "2026-12-03T10:10:55.029Z",
+      "waitedSinceSource": "confirmed",
+      "status": "waiting"
+    },
+    {
+      "company": "Zimmer Biomet",
+      "role": "Data Integration Sr Engineer",
+      "link": "https://careers.zimmerbiomet.com/us/en/job/13919?ph_id=13919",
+      "location": "Bangalore, Karnataka, India",
+      "country": "Unsure",
+      "waitedSince": "2026-12-03T10:10:55.030Z",
+      "waitedSinceSource": "confirmed",
+      "status": "waiting"
+    },
+    {
+      "company": "Zimmer Biomet",
+      "role": "Full Stack Engineer",
+      "link": "https://careers.zimmerbiomet.com/us/en/job/13914?ph_id=13914",
+      "location": "Bangalore, Karnataka, India",
+      "country": "Unsure",
+      "waitedSince": "2026-12-03T10:10:55.030Z",
+      "waitedSinceSource": "confirmed",
+      "status": "waiting"
+    },
+    {
+      "company": "Zimmer Biomet",
+      "role": "Full Stack Sr Engineer",
+      "link": "https://careers.zimmerbiomet.com/us/en/job/13915?ph_id=13915",
+      "location": "Bangalore, Karnataka, India",
+      "country": "Unsure",
+      "waitedSince": "2026-12-03T10:10:55.031Z",
+      "waitedSinceSource": "confirmed",
+      "status": "waiting"
+    },
+    {
+      "company": "Zimmer Biomet",
+      "role": "Data Integration Sr Engineer",
+      "link": "https://careers.zimmerbiomet.com/us/en/job/13920?ph_id=13920",
+      "location": "Bangalore, Karnataka, India",
+      "country": "Unsure",
+      "waitedSince": "2026-12-03T10:10:55.032Z",
+      "waitedSinceSource": "confirmed",
+      "status": "waiting"
+    },
+    {
+      "company": "Cerebras",
+      "role": "Security Engineer, AI Native Development",
+      "link": "https://jobs.ashbyhq.com/cerebras/7b7a7b6d-13fc-4aa0-b584-f86c6a6a8bdd",
+      "location": "Sunnyvale, CA",
+      "country": "Unsure",
+      "waitedSince": "2026-12-03T10:10:55.033Z",
+      "waitedSinceSource": "confirmed",
+      "status": "waiting"
+    },
+    {
+      "company": "Cerebras",
+      "role": "Cloud & Devops Engineer",
+      "link": "https://jobs.ashbyhq.com/cerebras/9a1770a8-a0e5-4be1-9b4d-bc98e56f012d",
+      "location": "Bengaluru, IND",
+      "country": "Unsure",
+      "waitedSince": "2026-12-03T10:10:55.033Z",
+      "waitedSinceSource": "confirmed",
+      "status": "waiting"
+    },
+    {
+      "company": "CHAOS Industries",
+      "role": "Chief Engineer, Long-Range Missile Systems",
+      "link": "https://job-boards.greenhouse.io/chaosindustries/jobs/5315222007",
+      "location": "El Segundo, California, United States",
+      "country": "Unsure",
+      "waitedSince": "2026-12-03T10:10:55.034Z",
+      "waitedSinceSource": "confirmed",
+      "status": "waiting"
+    },
+    {
+      "company": "Citi",
+      "role": "Reference Data Services Analyst",
+      "link": "https://jobs.citi.com/job/olsztyn/reference-data-services-analyst/287/104115865040",
+      "location": "Olsztyn, Warmia-Masuria, Poland",
+      "country": "Unsure",
+      "waitedSince": "2026-12-03T10:10:55.035Z",
+      "waitedSinceSource": "confirmed",
+      "status": "waiting"
+    },
+    {
+      "company": "Citi",
+      "role": "Reference Data Analyst (Static Set Up)",
+      "link": "https://jobs.citi.com/job/gurgaon/reference-data-analyst-static-set-up/287/104115863008",
+      "location": "Gurgaon, Haryana, India",
+      "country": "Unsure",
+      "waitedSince": "2026-12-03T10:10:55.036Z",
+      "waitedSinceSource": "confirmed",
+      "status": "waiting"
+    },
+    {
+      "company": "Citi",
+      "role": "Digital Software Engineer Intermediate Analyst Officer",
+      "link": "https://jobs.citi.com/job/irving/digital-software-engineer-intermediate-analyst-officer/287/104103560208",
+      "location": "Irving, Texas, United States",
+      "country": "Unsure",
+      "waitedSince": "2026-12-03T10:10:55.037Z",
+      "waitedSinceSource": "confirmed",
+      "status": "waiting"
+    },
+    {
+      "company": "Citi",
+      "role": "BANAMEX 261010973 BANAMEX TECHNOLOGY PROJECT ANALYST- APPS DEV C11",
+      "link": "https://jobs.citi.com/job/ciudad-de-mexico/banamex-261010973-banamex-technology-project-analyst-apps-dev-c11/287/104103556000",
+      "location": "Ciudad De Mexico, Ciudad De Mexico, Mexico",
+      "country": "Unsure",
+      "waitedSince": "2026-12-03T10:10:55.037Z",
+      "waitedSinceSource": "confirmed",
+      "status": "waiting"
+    },
+    {
+      "company": "Clera",
+      "role": "Data Scientist",
+      "link": "https://jobs.ashbyhq.com/Clera/3119549b-869d-4591-bb75-96c55aedb916",
+      "location": "New York",
+      "country": "Unsure",
+      "waitedSince": "2026-12-03T10:10:55.038Z",
+      "waitedSinceSource": "confirmed",
+      "status": "waiting"
+    },
+    {
+      "company": "Disney",
+      "role": "Sr Product Software Engineer I",
+      "link": "https://www.disneycareers.com/en/job/bengaluru/sr-product-software-engineer-i/391/104117036080",
+      "location": "Bengaluru, India",
+      "country": "Unsure",
+      "waitedSince": "2026-12-03T10:10:55.039Z",
+      "waitedSinceSource": "confirmed",
+      "status": "waiting"
+    },
+    {
+      "company": "Disney",
+      "role": "Sr Software Engineer (Python/AWS)",
+      "link": "https://www.disneycareers.com/en/job/santa-monica/sr-software-engineer-python-aws/391/104103860496",
+      "location": "Santa Monica, California",
+      "country": "Unsure",
+      "waitedSince": "2026-12-03T10:10:55.042Z",
+      "waitedSinceSource": "confirmed",
+      "status": "waiting"
+    },
+    {
+      "company": "DNV careers",
+      "role": "Software Developer",
+      "link": "https://ecyq.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/8131",
+      "location": "Loughborough, United Kingdom",
+      "country": "Unsure",
+      "waitedSince": "2026-12-03T10:10:55.043Z",
+      "waitedSinceSource": "confirmed",
+      "status": "waiting"
+    },
+    {
+      "company": "E2",
+      "role": "Oracle Platform Developer / Administrator",
+      "link": "https://careers-e2.icims.com/jobs/6858/oracle-platform-developer---administrator/job",
+      "location": "Unsure",
+      "country": "Unsure",
+      "waitedSince": "2026-12-03T10:10:55.044Z",
+      "waitedSinceSource": "confirmed",
+      "status": "waiting"
+    },
+    {
+      "company": "Eaton",
+      "role": "Power Systems Engineer",
+      "link": "https://eaton.eightfold.ai/careers/job/687240525230?domain=eaton.com&8fold_id=687240525230",
+      "location": "Smyrna, Georgia, USA, 30082",
+      "country": "Unsure",
+      "waitedSince": "2026-12-03T10:10:55.045Z",
+      "waitedSinceSource": "confirmed",
+      "status": "waiting"
+    },
+    {
+      "company": "Ericsson",
+      "role": "Entry Level: Software Developer - Integrated Sensing and Communication (ISAC)",
+      "link": "https://jobs.ericsson.com/careers/job/563121777655061?domain=ericsson.com&8fold_id=563121777655061",
+      "location": "Lund,Skåne,Sweden",
+      "country": "Unsure",
+      "waitedSince": "2026-12-03T10:10:55.046Z",
+      "waitedSinceSource": "confirmed",
+      "status": "waiting"
+    },
+    {
+      "company": "Esri",
+      "role": "C++ Software Developer I - Raster Analysis",
+      "link": "https://www.esri.com/careers/5312170007?gh_jid=5312170007",
+      "location": "Redlands, CA",
+      "country": "Unsure",
+      "waitedSince": "2026-12-03T10:10:55.047Z",
+      "waitedSinceSource": "confirmed",
+      "status": "waiting"
+    },
+    {
+      "company": "DeepMind",
+      "role": "Software Systems Engineer, DeepMind",
+      "link": "https://www.google.com/about/careers/applications/jobs/results/101874890490946246-software-systems-engineer-deepmind?sort_by=date&page=1",
+      "location": "San Francisco, CA, USA",
+      "country": "Unsure",
+      "waitedSince": "2026-12-03T10:10:55.047Z",
+      "waitedSinceSource": "confirmed",
+      "status": "waiting"
+    },
+    {
+      "company": "Google",
+      "role": "Customer Engineer, Applied AI, Google Cloud",
+      "link": "https://www.google.com/about/careers/applications/jobs/results/109373559792378566-customer-engineer-applied-ai-google-cloud?sort_by=date&page=1",
+      "location": "Singapore",
+      "country": "Unsure",
+      "waitedSince": "2026-12-03T10:10:55.048Z",
+      "waitedSinceSource": "confirmed",
+      "status": "waiting"
+    },
+    {
+      "company": "Google",
+      "role": "Software Engineer, XR Platform Automation Infra",
+      "link": "https://www.google.com/about/careers/applications/jobs/results/101001878258492102-software-engineer-xr-platform-automation-infra?sort_by=date&page=2",
+      "location": "New Taipei, Banqiao District, New Taipei City, Taiwan",
+      "country": "Unsure",
+      "waitedSince": "2026-12-03T10:10:55.048Z",
+      "waitedSinceSource": "confirmed",
+      "status": "waiting"
+    },
+    {
+      "company": "Google",
+      "role": "AI Outcome Customer Engineer, GTM AI Tech, Google Cloud",
+      "link": "https://www.google.com/about/careers/applications/jobs/results/122014095221105350-ai-outcome-customer-engineer-gtm-ai-tech-google-cloud?sort_by=date&page=3",
+      "location": "Gurugram, Haryana, India",
+      "country": "Unsure",
+      "waitedSince": "2026-12-03T10:10:55.049Z",
+      "waitedSinceSource": "confirmed",
+      "status": "waiting"
+    },
+    {
+      "company": "I3-corps",
+      "role": "Software Developer – Enterprise Platform Support",
+      "link": "https://careers-i3-corps.icims.com/jobs/5753/software-developer-%e2%80%93-enterprise-platform-support/job",
+      "location": "Unsure",
+      "country": "Unsure",
+      "waitedSince": "2026-12-03T10:10:55.049Z",
+      "waitedSinceSource": "confirmed",
+      "status": "waiting"
+    },
+    {
+      "company": "Integration Innovation, Inc. (i3)",
+      "role": "Software Developer – Enterprise Platform Support",
+      "link": "https://i3-corps.jibeapply.com/jobs/5753?icims=1",
+      "location": "Huntsville, Alabama",
+      "country": "Unsure",
+      "waitedSince": "2026-12-03T10:10:55.050Z",
+      "waitedSinceSource": "confirmed",
+      "status": "waiting"
+    },
+    {
+      "company": "Jobgether",
+      "role": "Full Stack Developer (Snowflake / SPCS)",
+      "link": "https://jobs.lever.co/jobgether/2c05c7fc-4d87-459b-b412-659adfb4a71c",
+      "location": "Spain",
+      "country": "Unsure",
+      "waitedSince": "2026-12-03T10:10:55.050Z",
+      "waitedSinceSource": "confirmed",
+      "status": "waiting"
+    },
+    {
+      "company": "Jobgether",
+      "role": "Full Stack Developer (Snowflake / SPCS)",
+      "link": "https://jobs.lever.co/jobgether/7a8eae7f-83fc-4f6e-a80b-297321347510",
+      "location": "Germany",
+      "country": "Unsure",
+      "waitedSince": "2026-12-03T10:10:55.051Z",
+      "waitedSinceSource": "confirmed",
+      "status": "waiting"
+    },
+    {
+      "company": "Jobgether",
+      "role": "Full Stack Developer (Snowflake / SPCS)",
+      "link": "https://jobs.lever.co/jobgether/7bc59c1a-74f1-48e4-97d6-e110174b8cb5",
+      "location": "France",
+      "country": "Unsure",
+      "waitedSince": "2026-12-03T10:10:55.051Z",
+      "waitedSinceSource": "confirmed",
+      "status": "waiting"
+    },
+    {
+      "company": "Jobgether",
+      "role": "Full Stack Developer (Snowflake / SPCS)",
+      "link": "https://jobs.lever.co/jobgether/84e52ecb-c6fb-4286-90fb-f8799cde2442",
+      "location": "UK",
+      "country": "Unsure",
+      "waitedSince": "2026-12-03T10:10:55.052Z",
+      "waitedSinceSource": "confirmed",
+      "status": "waiting"
+    },
+    {
+      "company": "Jobgether",
+      "role": "Full Stack Developer (Snowflake / SPCS)",
+      "link": "https://jobs.lever.co/jobgether/889285ec-05c8-4c30-b618-b62db759bddc",
+      "location": "Switzerland",
+      "country": "Unsure",
+      "waitedSince": "2026-12-03T10:10:55.052Z",
+      "waitedSinceSource": "confirmed",
+      "status": "waiting"
+    },
+    {
+      "company": "Jobgether",
+      "role": "Full Stack Developer (Snowflake / SPCS)",
+      "link": "https://jobs.lever.co/jobgether/b3ebd5ac-763e-44d6-a622-dc2cfb5c1299",
+      "location": "Ireland",
+      "country": "Unsure",
+      "waitedSince": "2026-12-03T10:10:55.053Z",
+      "waitedSinceSource": "confirmed",
+      "status": "waiting"
+    },
+    {
+      "company": "Jobgether",
+      "role": "Full Stack Developer (Snowflake / SPCS)",
+      "link": "https://jobs.lever.co/jobgether/cef76fbe-be8a-41da-8a07-614960b65897",
+      "location": "Netherlands",
+      "country": "Unsure",
+      "waitedSince": "2026-12-03T10:10:55.053Z",
+      "waitedSinceSource": "confirmed",
+      "status": "waiting"
+    },
+    {
+      "company": "Jobgether",
+      "role": "Physical Security Systems Engineer",
+      "link": "https://jobs.lever.co/jobgether/67e07787-99b3-4e3e-9709-85e2e8e0eb1b",
+      "location": "Australia",
+      "country": "Unsure",
+      "waitedSince": "2026-12-03T10:10:55.053Z",
+      "waitedSinceSource": "confirmed",
+      "status": "waiting"
+    },
+    {
+      "company": "Jobgether",
+      "role": "Physical Security Systems Engineer",
+      "link": "https://jobs.lever.co/jobgether/9f3f44ef-4137-4610-8900-3aa5c82ddec5",
+      "location": "Canada",
+      "country": "Unsure",
+      "waitedSince": "2026-12-03T10:10:55.054Z",
+      "waitedSinceSource": "confirmed",
+      "status": "waiting"
+    },
+    {
+      "company": "Jobgether",
+      "role": "Site Reliability Engineer - SWE",
+      "link": "https://jobs.lever.co/jobgether/011e2144-0d8b-4d70-8d19-8a0c38ad8ca7",
+      "location": "Spain",
+      "country": "Unsure",
+      "waitedSince": "2026-12-03T10:10:55.054Z",
+      "waitedSinceSource": "confirmed",
+      "status": "waiting"
+    },
+    {
+      "company": "Jobgether",
+      "role": "Site Reliability Engineer - SWE",
+      "link": "https://jobs.lever.co/jobgether/03a7891c-51a4-463d-a5b5-ca55a45deafb",
+      "location": "Switzerland",
+      "country": "Unsure",
+      "waitedSince": "2026-12-03T10:10:55.055Z",
+      "waitedSinceSource": "confirmed",
+      "status": "waiting"
+    },
+    {
+      "company": "Jobgether",
+      "role": "Site Reliability Engineer - SWE",
+      "link": "https://jobs.lever.co/jobgether/112b5e05-67c0-4891-96c2-c2b617833cfa",
+      "location": "Netherlands",
+      "country": "Unsure",
+      "waitedSince": "2026-12-03T10:10:55.055Z",
+      "waitedSinceSource": "confirmed",
+      "status": "waiting"
+    },
+    {
+      "company": "Jobgether",
+      "role": "Site Reliability Engineer - SWE",
+      "link": "https://jobs.lever.co/jobgether/1dcf8642-6e27-4e06-81a3-73e257ab3ceb",
+      "location": "Portugal",
+      "country": "Unsure",
+      "waitedSince": "2026-12-03T10:10:55.056Z",
+      "waitedSinceSource": "confirmed",
+      "status": "waiting"
+    },
+    {
+      "company": "Jobgether",
+      "role": "Site Reliability Engineer - SWE",
+      "link": "https://jobs.lever.co/jobgether/3d5cd99f-c4e0-4ec3-8601-6ece53088849",
+      "location": "Germany",
+      "country": "Unsure",
+      "waitedSince": "2026-12-03T10:10:55.056Z",
+      "waitedSinceSource": "confirmed",
+      "status": "waiting"
+    },
+    {
+      "company": "Jobgether",
+      "role": "Site Reliability Engineer - SWE",
+      "link": "https://jobs.lever.co/jobgether/58acf205-db49-4d2d-b8ea-1182658d78f8",
+      "location": "Ireland",
+      "country": "Unsure",
+      "waitedSince": "2026-12-03T10:10:55.057Z",
+      "waitedSinceSource": "confirmed",
+      "status": "waiting"
+    },
+    {
+      "company": "Jobgether",
+      "role": "Site Reliability Engineer - SWE",
+      "link": "https://jobs.lever.co/jobgether/639f9a0a-9a8b-4091-b9bb-35b310b037c5",
+      "location": "France",
+      "country": "Unsure",
+      "waitedSince": "2026-12-03T10:10:55.057Z",
+      "waitedSinceSource": "confirmed",
+      "status": "waiting"
+    },
+    {
+      "company": "Jobgether",
+      "role": "Site Reliability Engineer - SWE",
+      "link": "https://jobs.lever.co/jobgether/6834de47-e049-45d4-9e40-51255d1d9933",
+      "location": "South Africa",
+      "country": "Unsure",
+      "waitedSince": "2026-12-03T10:10:55.058Z",
+      "waitedSinceSource": "confirmed",
+      "status": "waiting"
+    },
+    {
+      "company": "Jobgether",
+      "role": "Site Reliability Engineer - SWE",
+      "link": "https://jobs.lever.co/jobgether/6e925dc3-c836-4b69-9adf-ff3489749550",
+      "location": "UK",
+      "country": "Unsure",
+      "waitedSince": "2026-12-03T10:10:55.058Z",
+      "waitedSinceSource": "confirmed",
+      "status": "waiting"
+    },
+    {
+      "company": "Jobgether",
+      "role": "Site Reliability Engineer - SWE",
+      "link": "https://jobs.lever.co/jobgether/ac1eeffc-4e71-473a-97a6-fa0ffe34a73b",
+      "location": "Romania",
+      "country": "Unsure",
+      "waitedSince": "2026-12-03T10:10:55.059Z",
+      "waitedSinceSource": "confirmed",
+      "status": "waiting"
+    },
+    {
+      "company": "Jobgether",
+      "role": "Site Reliability Engineer - SWE",
+      "link": "https://jobs.lever.co/jobgether/f2b248c4-2b84-4f98-9275-37ec0845abc1",
+      "location": "Italy",
+      "country": "Unsure",
+      "waitedSince": "2026-12-03T10:10:55.059Z",
+      "waitedSinceSource": "confirmed",
+      "status": "waiting"
+    },
+    {
+      "company": "Jobgether",
+      "role": "Software Developer, Applications/AI Automation Engineer",
+      "link": "https://jobs.lever.co/jobgether/6300547b-b25c-414b-abaa-bfde1d9838a8",
+      "location": "US",
+      "country": "Unsure",
+      "waitedSince": "2026-12-03T10:10:55.060Z",
+      "waitedSinceSource": "confirmed",
+      "status": "waiting"
+    },
+    {
+      "company": "Jobgether",
+      "role": "Software Engineer IV",
+      "link": "https://jobs.lever.co/jobgether/852c60b7-ad62-4240-abfd-019913ac5a75",
+      "location": "US",
+      "country": "USA",
+      "waitedSince": "2026-12-03T10:10:55.060Z",
+      "waitedSinceSource": "confirmed",
+      "status": "waiting"
+    },
+    {
+      "company": "Jobgether",
+      "role": "Specialized Front-End UI Developer / Accessibility Expert",
+      "link": "https://jobs.lever.co/jobgether/1391614a-6401-4c70-a872-b1bcc7a0a733",
+      "location": "US",
+      "country": "USA",
+      "waitedSince": "2026-12-03T10:10:55.061Z",
+      "waitedSinceSource": "confirmed",
+      "status": "waiting"
+    },
+    {
+      "company": "Jobgether",
+      "role": "Sr Software Engineer",
+      "link": "https://jobs.lever.co/jobgether/e36890ea-1dc3-4127-b051-094da0329047",
+      "location": "US",
+      "country": "USA",
+      "waitedSince": "2026-12-03T10:10:55.062Z",
+      "waitedSinceSource": "confirmed",
+      "status": "waiting"
+    },
+    {
+      "company": "BAE Systems",
+      "role": "Systems Software Engineer",
+      "link": "https://jobs.baesystems.com/global/en/job/133558BR?ph_id=133558BR",
+      "location": "Clearfield, Utah, United States",
+      "country": "USA",
+      "waitedSince": "2026-12-03T10:10:55.062Z",
+      "waitedSinceSource": "confirmed",
+      "status": "waiting"
+    },
+    {
+      "company": "Johns Hopkins Applied Physics Laboratory",
+      "role": "2027 Graduate - Space Systems Scientist/Engineer - Space Algorithms and Technologies",
+      "link": "https://careers.jhuapl.edu/jobs/60856?icims=1",
+      "location": "Laurel, Maryland",
+      "country": "USA",
+      "waitedSince": "2026-12-03T10:10:55.063Z",
+      "waitedSinceSource": "confirmed",
+      "status": "waiting"
+    },
+    {
+      "company": "Jump Trading",
+      "role": "Python Software Engineer",
+      "link": "https://www.jumptrading.com/hr/job?gh_jid=8377367",
+      "location": "Singapore, Hong Kong",
+      "country": "Unsure",
+      "waitedSince": "2026-12-03T10:10:55.063Z",
+      "waitedSinceSource": "confirmed",
+      "status": "waiting"
+    },
+    {
+      "company": "Lockheedmartin",
+      "role": "Systems Integration/Test Engineer - E2",
+      "link": "https://lockheedmartin.eightfold.ai/careers/job/996477569171?domain=lockheedmartin.com&8fold_id=996477569171",
+      "location": "Orlando, FL",
+      "country": "USA",
+      "waitedSince": "2026-12-03T10:10:55.064Z",
+      "waitedSinceSource": "confirmed",
+      "status": "waiting"
+    },
+    {
+      "company": "Lockheedmartin",
+      "role": "Systems Engineer - E2",
+      "link": "https://lockheedmartin.eightfold.ai/careers/job/996478172737?domain=lockheedmartin.com&8fold_id=996478172737",
+      "location": "Orlando, FL",
+      "country": "USA",
+      "waitedSince": "2026-12-03T10:10:55.064Z",
+      "waitedSinceSource": "confirmed",
+      "status": "waiting"
+    },
+    {
+      "company": "Lockheedmartin",
+      "role": "Systems Engineer Sr - E3",
+      "link": "https://lockheedmartin.eightfold.ai/careers/job/996476190166?domain=lockheedmartin.com&8fold_id=996476190166",
+      "location": "Fort Worth, TX",
+      "country": "USA",
+      "waitedSince": "2026-12-03T10:10:55.065Z",
+      "waitedSinceSource": "confirmed",
+      "status": "waiting"
+    },
+    {
+      "company": "Lockheedmartin",
+      "role": "Software Engineer Stf - Level 4",
+      "link": "https://lockheedmartin.eightfold.ai/careers/job/996478233205?domain=lockheedmartin.com&8fold_id=996478233205",
+      "location": "King of Prussia, PA",
+      "country": "USA",
+      "waitedSince": "2026-12-03T10:10:55.065Z",
+      "waitedSinceSource": "confirmed",
+      "status": "waiting"
+    },
+    {
+      "company": "Lockheedmartin",
+      "role": "Systems Engineering Sr Mgr - L6",
+      "link": "https://lockheedmartin.eightfold.ai/careers/job/996478267303?domain=lockheedmartin.com&8fold_id=996478267303",
+      "location": "Fort Worth, TX",
+      "country": "USA",
+      "waitedSince": "2026-12-03T10:10:55.066Z",
+      "waitedSinceSource": "confirmed",
+      "status": "waiting"
+    },
+    {
+      "company": "Lockheedmartin",
+      "role": "Systems Engineering Sr Mgr - L6",
+      "link": "https://lockheedmartin.eightfold.ai/careers/job/996478279589?domain=lockheedmartin.com&8fold_id=996478279589",
+      "location": "Fort Worth, TX",
+      "country": "USA",
+      "waitedSince": "2026-12-03T10:10:55.066Z",
+      "waitedSinceSource": "confirmed",
+      "status": "waiting"
+    },
+    {
+      "company": "Lockheedmartin",
+      "role": "Systems Engineer Sr",
+      "link": "https://lockheedmartin.eightfold.ai/careers/job/996478265490?domain=lockheedmartin.com&8fold_id=996478265490",
+      "location": "Huntsville, AL",
+      "country": "USA",
+      "waitedSince": "2026-12-03T10:10:55.067Z",
+      "waitedSinceSource": "confirmed",
+      "status": "waiting"
+    },
+    {
+      "company": "Lockheedmartin",
+      "role": "Systems Engineer",
+      "link": "https://lockheedmartin.eightfold.ai/careers/job/996478148364?domain=lockheedmartin.com&8fold_id=996478148364",
+      "location": "King of Prussia, PA",
+      "country": "USA",
+      "waitedSince": "2026-12-03T10:10:55.068Z",
+      "waitedSinceSource": "confirmed",
+      "status": "waiting"
+    },
+    {
+      "company": "Lockheedmartin",
+      "role": "Systems Integration/Test Engineer",
+      "link": "https://lockheedmartin.eightfold.ai/careers/job/996478287111?domain=lockheedmartin.com&8fold_id=996478287111",
+      "location": "Littleton, CO",
+      "country": "USA",
+      "waitedSince": "2026-12-03T10:10:55.068Z",
+      "waitedSinceSource": "confirmed",
+      "status": "waiting"
+    },
+    {
+      "company": "Lockheedmartin",
+      "role": "Systems Engineer Stf - System Integration and Test - E4",
+      "link": "https://lockheedmartin.eightfold.ai/careers/job/996477039747?domain=lockheedmartin.com&8fold_id=996477039747",
+      "location": "Fort Worth, TX",
+      "country": "USA",
+      "waitedSince": "2026-12-03T10:10:55.069Z",
+      "waitedSinceSource": "confirmed",
+      "status": "waiting"
+    },
+    {
+      "company": "Lockheedmartin",
+      "role": "Systems Engineer Sr - E3",
+      "link": "https://lockheedmartin.eightfold.ai/careers/job/996476658073?domain=lockheedmartin.com&8fold_id=996476658073",
+      "location": "Littleton, CO",
+      "country": "USA",
+      "waitedSince": "2026-12-03T10:10:55.069Z",
+      "waitedSinceSource": "confirmed",
+      "status": "waiting"
+    },
+    {
+      "company": "Lockheedmartin",
+      "role": "Software Engineer - Early Career",
+      "link": "https://lockheedmartin.eightfold.ai/careers/job/996478285876?domain=lockheedmartin.com&8fold_id=996478285876",
+      "location": "Liverpool, NY",
+      "country": "USA",
+      "waitedSince": "2026-12-03T10:10:55.071Z",
+      "waitedSinceSource": "confirmed",
+      "status": "waiting"
+    },
+    {
+      "company": "Lockheedmartin",
+      "role": "Systems Engineering Field Tech Support Sr - E3",
+      "link": "https://lockheedmartin.eightfold.ai/careers/job/996478244942?domain=lockheedmartin.com&8fold_id=996478244942",
+      "location": "Fallon, NV",
+      "country": "USA",
+      "waitedSince": "2026-12-03T10:10:55.071Z",
+      "waitedSinceSource": "confirmed",
+      "status": "waiting"
+    },
+    {
+      "company": "Lunon",
+      "role": "Forward Deployed Engineer",
+      "link": "https://jobs.ashbyhq.com/Lunon/200419ec-eb12-463a-beef-49e0175b3fee",
+      "location": "Remote (US)",
+      "country": "USA",
+      "waitedSince": "2026-12-03T10:10:55.072Z",
+      "waitedSinceSource": "confirmed",
+      "status": "waiting"
+    },
+    {
+      "company": "Meta",
+      "role": "Data Engineer, Analytics",
+      "link": "https://www.metacareers.com/profile/job_details/1483189480405544",
+      "location": "Menlo Park, CA",
+      "country": "USA",
+      "waitedSince": "2026-12-03T10:10:55.072Z",
+      "waitedSinceSource": "confirmed",
+      "status": "waiting"
+    },
+    {
+      "company": "Meta",
+      "role": "Software Engineer, Systems",
+      "link": "https://www.metacareers.com/profile/job_details/1037179879398665",
+      "location": "Menlo Park, CA",
+      "country": "USA",
+      "waitedSince": "2026-12-03T10:10:55.073Z",
+      "waitedSinceSource": "confirmed",
+      "status": "waiting"
+    },
+    {
+      "company": "Meta",
+      "role": "Data Scientist, Analytics",
+      "link": "https://www.metacareers.com/profile/job_details/1784443709546878",
+      "location": "Menlo Park, CA",
+      "country": "USA",
+      "waitedSince": "2026-12-03T10:10:55.073Z",
+      "waitedSinceSource": "confirmed",
+      "status": "waiting"
+    },
+    {
+      "company": "Meta",
+      "role": "Software Engineer (Android)",
+      "link": "https://www.metacareers.com/profile/job_details/1598332891844375",
+      "location": "Menlo Park, CA",
+      "country": "USA",
+      "waitedSince": "2026-12-03T10:10:55.074Z",
+      "waitedSinceSource": "confirmed",
+      "status": "waiting"
+    },
+    {
+      "company": "Microsoft",
+      "role": "Cloud Network Engineer - CTJ - Poly",
+      "link": "https://apply.careers.microsoft.com/careers/job/1970393557078459?domain=microsoft.com&8fold_id=1970393557078459",
+      "location": "United States, Maryland, Annapolis Junction, United States, Virginia, Reston",
+      "country": "USA",
+      "waitedSince": "2026-12-03T10:10:55.074Z",
+      "waitedSinceSource": "confirmed",
+      "status": "waiting"
+    },
+    {
+      "company": "Microsoft",
+      "role": "Software Engineer - Red Team",
+      "link": "https://apply.careers.microsoft.com/careers/job/1970393557045558?domain=microsoft.com&8fold_id=1970393557045558",
+      "location": "United States, Washington, Redmond",
+      "country": "USA",
+      "waitedSince": "2026-12-03T10:10:55.075Z",
+      "waitedSinceSource": "confirmed",
+      "status": "waiting"
+    },
+    {
+      "company": "Microsoft",
+      "role": "Software Engineer IDNA",
+      "link": "https://apply.careers.microsoft.com/careers/job/1970393556932425?domain=microsoft.com&8fold_id=1970393556932425",
+      "location": "United States, Washington, Redmond",
+      "country": "USA",
+      "waitedSince": "2026-12-03T10:10:55.076Z",
+      "waitedSinceSource": "confirmed",
+      "status": "waiting"
+    },
+    {
+      "company": "Microsoft",
+      "role": "Software Engineer",
+      "link": "https://apply.careers.microsoft.com/careers/job/1970393557113257?domain=microsoft.com&8fold_id=1970393557113257",
+      "location": "United States, Washington, Redmond",
+      "country": "USA",
+      "waitedSince": "2026-12-03T10:10:55.076Z",
+      "waitedSinceSource": "confirmed",
+      "status": "waiting"
+    },
+    {
+      "company": "MIT Lincoln Laboratory",
+      "role": "Physicist/Systems Analyst",
+      "link": "https://careers.ll.mit.edu/job/Lexington-PhysicistSystems-Analyst-MA-02420/1447727700/",
+      "location": "Lexington, MA, US",
+      "country": "USA",
+      "waitedSince": "2026-12-03T10:10:55.077Z",
+      "waitedSinceSource": "confirmed",
+      "status": "waiting"
+    },
+    {
+      "company": "MIT Lincoln Laboratory",
+      "role": "AI and Data Science Solution Engineer",
+      "link": "https://careers.ll.mit.edu/job/Lexington-AI-and-Data-Science-Solution-Engineer-MA-02420/1447777400/",
+      "location": "Lexington, MA, US",
+      "country": "USA",
+      "waitedSince": "2026-12-03T10:10:55.077Z",
+      "waitedSinceSource": "confirmed",
+      "status": "waiting"
+    },
+    {
+      "company": "MIT Lincoln Laboratory",
+      "role": "Systems Analyst",
+      "link": "https://careers.ll.mit.edu/job/Lexington-Systems-Analyst-MA-02420/1447769400/",
+      "location": "Lexington, MA, US",
+      "country": "USA",
+      "waitedSince": "2026-12-03T10:10:55.078Z",
+      "waitedSinceSource": "confirmed",
+      "status": "waiting"
+    },
+    {
+      "company": "NetApp, Inc.",
+      "role": "Software Engineer",
+      "link": "https://jobs.netapp.com/job/San-Jose-Software-Engineer-CA-95128/1447883200/",
+      "location": "San Jose, CA, US, 95128",
+      "country": "USA",
+      "waitedSince": "2026-12-03T10:10:55.078Z",
+      "waitedSinceSource": "confirmed",
+      "status": "waiting"
+    },
+    {
+      "company": "Netflix",
+      "role": "Software Engineer 4 -  Ads Policy Infrastructure",
+      "link": "https://explore.jobs.netflix.net/careers/job/790315764701",
+      "location": "Los Gatos,California,United States of America",
+      "country": "USA",
+      "waitedSince": "2026-12-03T10:10:55.079Z",
+      "waitedSinceSource": "confirmed",
+      "status": "waiting"
+    },
+    {
+      "company": "Openai",
+      "role": "Learning Specialist, Forward-Deployed Engineering",
+      "link": "https://jobs.ashbyhq.com/openai/6a54037b-0a71-497c-b665-a9c35a806a19",
+      "location": "San Francisco",
+      "country": "USA",
+      "waitedSince": "2026-12-03T10:10:55.080Z",
+      "waitedSinceSource": "confirmed",
+      "status": "waiting"
+    },
+    {
+      "company": "Openai",
+      "role": "Software Engineer, Inference Services - Multicloud",
+      "link": "https://jobs.ashbyhq.com/openai/1fcff8ac-eb85-47f9-9206-62937dcb1f3b",
+      "location": "San Francisco",
+      "country": "USA",
+      "waitedSince": "2026-12-03T10:10:55.080Z",
+      "waitedSinceSource": "confirmed",
+      "status": "waiting"
+    },
+    {
+      "company": "PAR%20Technology",
+      "role": "Customer Data Analyst",
+      "link": "https://jobs.ashbyhq.com/PAR%20Technology/a3805a12-50f5-464f-b036-0ab4d34d81fd",
+      "location": "Remote - Illinois",
+      "country": "USA",
+      "waitedSince": "2026-12-03T10:10:55.081Z",
+      "waitedSinceSource": "confirmed",
+      "status": "waiting"
+    },
+    {
+      "company": "Photon",
+      "role": "Forward Deployed Engineer - Agentic AI - Dallas, TX",
+      "link": "https://fa-ertb-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/27664",
+      "location": "United States",
+      "country": "USA",
+      "waitedSince": "2026-12-03T10:10:55.081Z",
+      "waitedSinceSource": "confirmed",
+      "status": "waiting"
+    },
+    {
+      "company": "Redhorsecorp",
+      "role": "Front-End Developer",
+      "link": "https://jobs.lever.co/redhorsecorp/3d17b742-5f9e-4dd7-8816-1935c765a64d",
+      "location": "Alexandria, VA",
+      "country": "USA",
+      "waitedSince": "2026-12-03T10:10:55.082Z",
+      "waitedSinceSource": "confirmed",
+      "status": "waiting"
+    },
+    {
+      "company": "Schwab",
+      "role": "Java Software Engineer",
+      "link": "https://www.schwabjobs.com/job/austin/java-software-engineer/33727/104105064016",
+      "location": "Austin, TX; Southlake, TX",
+      "country": "USA",
+      "waitedSince": "2026-12-03T10:10:55.082Z",
+      "waitedSinceSource": "confirmed",
+      "status": "waiting"
+    },
+    {
+      "company": "Schwab",
+      "role": "Junior Full Stack Software Engineer",
+      "link": "https://www.schwabjobs.com/job/chicago/junior-full-stack-software-engineer/33727/104105063424",
+      "location": "Chicago, IL; Southlake, TX",
+      "country": "USA",
+      "waitedSince": "2026-12-03T10:10:55.083Z",
+      "waitedSinceSource": "confirmed",
+      "status": "waiting"
+    },
+    {
+      "company": "Trace3",
+      "role": "Full Stack Developer",
+      "link": "https://job-boards.greenhouse.io/trace3/jobs/8439954",
+      "location": "Colorado Springs, CO",
+      "country": "USA",
+      "waitedSince": "2026-12-03T10:10:55.084Z",
+      "waitedSinceSource": "confirmed",
+      "status": "waiting"
+    },
+    {
+      "company": "Trace3",
+      "role": "System Engineer",
+      "link": "https://job-boards.greenhouse.io/trace3/jobs/8440022",
+      "location": "Colorado Springs, CO",
+      "country": "USA",
+      "waitedSince": "2026-12-03T10:10:55.084Z",
       "waitedSinceSource": "confirmed",
       "status": "waiting"
     },
     {
       "company": "Unitedhealthgroup",
-      "role": "Associate AI/ML Engineer",
-      "link": "https://careers.unitedhealthgroup.com/job/minnetonka/associate-ai-ml-engineer/34088/102526430176",
-      "location": "Minnetonka, Minnesota",
+      "role": "Software Engineer (Java Fullstack) - Remote",
+      "link": "https://careers.unitedhealthgroup.com/job/raleigh/software-engineer-java-fullstack-remote/34088/101279950880",
+      "location": "Raleigh, North Carolina",
       "country": "USA",
-      "waitedSince": "2026-12-02T21:28:22.646Z",
+      "waitedSince": "2026-12-03T10:10:55.085Z",
       "waitedSinceSource": "confirmed",
       "status": "waiting"
     },
     {
-      "company": "Veolia Environnement SA",
-      "role": "Software Implementation Engineer - Aftermarket",
-      "link": "https://jobs.smartrecruiters.com/VeoliaEnvironnementSA/744000164849220",
-      "location": "Boulder, CO, United States",
+      "company": "Woven-by-toyota",
+      "role": "Embedded Software Engineer, Vehicle Software Platform",
+      "link": "https://jobs.lever.co/woven-by-toyota/0742d839-d0c5-4d77-b42c-bd1aa4c0c051",
+      "location": "Ann Arbor, MI",
       "country": "USA",
-      "waitedSince": "2026-12-02T21:28:22.647Z",
-      "waitedSinceSource": "confirmed",
-      "status": "waiting"
-    },
-    {
-      "company": "Wabtec",
-      "role": "Embedded Software Engineer",
-      "link": "https://jobs.smartrecruiters.com/Wabtec/3743990017195676",
-      "location": "Germantown, MD, United States",
-      "country": "USA",
-      "waitedSince": "2026-12-02T21:28:22.647Z",
-      "waitedSinceSource": "confirmed",
-      "status": "waiting"
-    },
-    {
-      "company": "Wyetech",
-      "role": "SWE2-CIT PowerBI Software Engineer",
-      "link": "https://wyetech.applytojob.com/apply/r66OOiVlJr",
-      "location": "Annapolis Junction, MD",
-      "country": "USA",
-      "waitedSince": "2026-12-02T21:28:22.648Z",
-      "waitedSinceSource": "confirmed",
-      "status": "waiting"
-    },
-    {
-      "company": "Wyetech",
-      "role": "SWE3- CIT - Power Query/PowerBI Software Engineer",
-      "link": "https://wyetech.applytojob.com/apply/Tt5GyPbSP9",
-      "location": "Annapolis Junction, MD",
-      "country": "USA",
-      "waitedSince": "2026-12-02T21:28:22.648Z",
+      "waitedSince": "2026-12-03T10:10:55.086Z",
       "waitedSinceSource": "confirmed",
       "status": "waiting"
     }
