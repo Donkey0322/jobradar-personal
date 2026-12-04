@@ -1,5 +1,5 @@
 {
-  "commit": null,
+  "commit": "7472b144b915d9370aad17e4cad96a889f37aed9",
   "jobs": [
     {
       "company": "Corebridgefinancial",
@@ -2956,7 +2956,7 @@
       "country": "USA",
       "waitedSince": "2026-11-30T20:14:02.282Z",
       "waitedSinceSource": "confirmed",
-      "status": "waiting",
+      "status": "failed",
       "attempts": [
         {
           "id": "self:10d02188-b5b7-4b88-81ed-eee8c4c45647",
@@ -2973,6 +2973,18 @@
         {
           "id": "self:5e91d911-293c-4dea-9b0e-a34ac2b7669d",
           "at": "2026-12-04T07:08:42.083Z",
+          "round": 0,
+          "failure": {
+            "stage": "fetch",
+            "error": {
+              "code": 429,
+              "desc": "Too Many Requests"
+            }
+          }
+        },
+        {
+          "id": "self:bae5c545-9ebf-4483-9a1c-9a99bbc3167b",
+          "at": "2026-12-04T10:18:52.752Z",
           "round": 0,
           "failure": {
             "stage": "fetch",
@@ -3010,26 +3022,6 @@
       ]
     },
     {
-      "company": "Trinzic",
-      "role": "Modeling Software Engineer",
-      "link": "https://trinzic.wd115.myworkdayjobs.com/Trinzic_Careers/job/Beavercreek-Township-Ohio/Modeling-Software-Engineer_R2129895",
-      "location": "Beavercreek Township, Ohio",
-      "country": "USA",
-      "waitedSince": "2026-11-30T20:14:02.335Z",
-      "waitedSinceSource": "confirmed",
-      "status": "waiting"
-    },
-    {
-      "company": "Trinzic",
-      "role": "Jr Software Developer",
-      "link": "https://trinzic.wd115.myworkdayjobs.com/Trinzic_Careers/job/Colorado-Springs-Colorado/Jr-Software-Developer_R2128436",
-      "location": "Colorado Springs, Colorado",
-      "country": "USA",
-      "waitedSince": "2026-11-30T20:14:02.336Z",
-      "waitedSinceSource": "confirmed",
-      "status": "waiting"
-    },
-    {
       "company": "Ngc",
       "role": "Associate Embedded Software Engineer 🇺🇸",
       "link": "https://ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site/job/United-States-Utah-Roy/XMLNAME-2027-Associate-Embedded-Software-Engineer---Roy-UT_R10262293-1",
@@ -3037,7 +3029,21 @@
       "country": "USA",
       "waitedSince": "2026-12-01T04:22:00.197Z",
       "waitedSinceSource": "confirmed",
-      "status": "waiting"
+      "status": "waiting",
+      "attempts": [
+        {
+          "id": "self:49d496d8-3b4d-43f9-9cf8-9dc140b64a05",
+          "at": "2026-12-04T10:18:52.752Z",
+          "round": 0,
+          "failure": {
+            "stage": "fetch",
+            "error": {
+              "code": 429,
+              "desc": "Too Many Requests"
+            }
+          }
+        }
+      ]
     },
     {
       "company": "Drivetime",
@@ -3047,7 +3053,21 @@
       "country": "USA",
       "waitedSince": "2026-12-01T04:22:00.197Z",
       "waitedSinceSource": "confirmed",
-      "status": "waiting"
+      "status": "waiting",
+      "attempts": [
+        {
+          "id": "self:47bfe5d8-922a-4385-aa2a-29178a46498b",
+          "at": "2026-12-04T10:18:52.752Z",
+          "round": 0,
+          "failure": {
+            "stage": "fetch",
+            "error": {
+              "code": 429,
+              "desc": "Too Many Requests"
+            }
+          }
+        }
+      ]
     },
     {
       "company": "Bah",
@@ -3200,46 +3220,6 @@
       "status": "waiting"
     },
     {
-      "company": "Microsoft",
-      "role": "Cloud Network Engineer - CTJ - Poly",
-      "link": "https://apply.careers.microsoft.com/careers/job/1970393557078459?domain=microsoft.com&8fold_id=1970393557078459",
-      "location": "United States, Maryland, Annapolis Junction, United States, Virginia, Reston",
-      "country": "USA",
-      "waitedSince": "2026-12-03T10:10:55.074Z",
-      "waitedSinceSource": "confirmed",
-      "status": "waiting"
-    },
-    {
-      "company": "Microsoft",
-      "role": "Software Engineer - Red Team",
-      "link": "https://apply.careers.microsoft.com/careers/job/1970393557045558?domain=microsoft.com&8fold_id=1970393557045558",
-      "location": "United States, Washington, Redmond",
-      "country": "USA",
-      "waitedSince": "2026-12-03T10:10:55.075Z",
-      "waitedSinceSource": "confirmed",
-      "status": "waiting"
-    },
-    {
-      "company": "Microsoft",
-      "role": "Software Engineer IDNA",
-      "link": "https://apply.careers.microsoft.com/careers/job/1970393556932425?domain=microsoft.com&8fold_id=1970393556932425",
-      "location": "United States, Washington, Redmond",
-      "country": "USA",
-      "waitedSince": "2026-12-03T10:10:55.076Z",
-      "waitedSinceSource": "confirmed",
-      "status": "waiting"
-    },
-    {
-      "company": "Microsoft",
-      "role": "Software Engineer",
-      "link": "https://apply.careers.microsoft.com/careers/job/1970393557113257?domain=microsoft.com&8fold_id=1970393557113257",
-      "location": "United States, Washington, Redmond",
-      "country": "USA",
-      "waitedSince": "2026-12-03T10:10:55.076Z",
-      "waitedSinceSource": "confirmed",
-      "status": "waiting"
-    },
-    {
       "company": "BCBST",
       "role": "Associate Data Engineer 1",
       "link": "https://bcbst.wd1.myworkdayjobs.com/External/job/USA-TN-Chattanooga-Remote/Associate-Data-Engineer-I_R-52187",
@@ -3340,126 +3320,6 @@
       "status": "waiting"
     },
     {
-      "company": "Microsoft",
-      "role": "Software Engineer",
-      "link": "https://apply.careers.microsoft.com/careers/job/1970393557008604?domain=microsoft.com&8fold_id=1970393557008604",
-      "location": "United States, Washington, Redmond",
-      "country": "USA",
-      "waitedSince": "2026-12-04T01:01:27.999Z",
-      "waitedSinceSource": "confirmed",
-      "status": "waiting"
-    },
-    {
-      "company": "AbbVie",
-      "role": "Associate Data Engineer I",
-      "link": "https://jobs.smartrecruiters.com/AbbVie/3743990017239256",
-      "location": "Mettawa, IL, United States",
-      "country": "USA",
-      "waitedSince": "2026-12-04T07:10:16.626Z",
-      "waitedSinceSource": "confirmed",
-      "status": "waiting"
-    },
-    {
-      "company": "Amazon",
-      "role": "Software Development Engineer, Trust CX AI Innovation and Policies",
-      "link": "https://amazon.jobs/en/jobs/10620733",
-      "location": "US, WA, Bellevue",
-      "country": "USA",
-      "waitedSince": "2026-12-04T07:10:16.627Z",
-      "waitedSinceSource": "confirmed",
-      "status": "waiting"
-    },
-    {
-      "company": "Amazon",
-      "role": "Software Development Engineer, Enterprise Productivity",
-      "link": "https://amazon.jobs/en/jobs/10620707",
-      "location": "US, WA, Seattle",
-      "country": "USA",
-      "waitedSince": "2026-12-04T07:10:16.627Z",
-      "waitedSinceSource": "confirmed",
-      "status": "waiting"
-    },
-    {
-      "company": "Amazon",
-      "role": "Systems Development Engineer, Central Tier One Support (CTOS)",
-      "link": "https://amazon.jobs/en/jobs/10620706",
-      "location": "US, TX, Austin",
-      "country": "USA",
-      "waitedSince": "2026-12-04T07:10:16.627Z",
-      "waitedSinceSource": "confirmed",
-      "status": "waiting"
-    },
-    {
-      "company": "Amazon",
-      "role": "Software Development Engineer, Amazon Leo Network Services",
-      "link": "https://amazon.jobs/en/jobs/10620657",
-      "location": "US, WA, Redmond",
-      "country": "USA",
-      "waitedSince": "2026-12-04T07:10:16.628Z",
-      "waitedSinceSource": "confirmed",
-      "status": "waiting"
-    },
-    {
-      "company": "Apple",
-      "role": "Embedded Software Engineer, Vision Products Software",
-      "link": "https://jobs.apple.com/en-us/details/200697861-0365/embedded-software-engineer-vision-products-software?team=SFTWR",
-      "location": "Boulder",
-      "country": "USA",
-      "waitedSince": "2026-12-04T07:10:16.628Z",
-      "waitedSinceSource": "confirmed",
-      "status": "waiting"
-    },
-    {
-      "company": "Apple",
-      "role": "Embedded Software Engineer, Vision Products Software",
-      "link": "https://jobs.apple.com/en-us/details/200697861-3956/embedded-software-engineer-vision-products-software?team=SFTWR",
-      "location": "Sunnyvale",
-      "country": "USA",
-      "waitedSince": "2026-12-04T07:10:16.629Z",
-      "waitedSinceSource": "confirmed",
-      "status": "waiting"
-    },
-    {
-      "company": "Apple",
-      "role": "Software Engineer (Distributed Systems & Reliability), Infrastructure Services",
-      "link": "https://jobs.apple.com/en-us/details/200697834-0157/software-engineer-distributed-systems-reliability-infrastructure-services?team=SFTWR",
-      "location": "Austin",
-      "country": "USA",
-      "waitedSince": "2026-12-04T07:10:16.629Z",
-      "waitedSinceSource": "confirmed",
-      "status": "waiting"
-    },
-    {
-      "company": "Apple",
-      "role": "Software Engineer (Distributed Systems & Reliability), Infrastructure Services",
-      "link": "https://jobs.apple.com/en-us/details/200697834-3337/software-engineer-distributed-systems-reliability-infrastructure-services?team=SFTWR",
-      "location": "Seattle",
-      "country": "USA",
-      "waitedSince": "2026-12-04T07:10:16.629Z",
-      "waitedSinceSource": "confirmed",
-      "status": "waiting"
-    },
-    {
-      "company": "Apple",
-      "role": "Software Engineer (Distributed Systems & Reliability), Infrastructure Services",
-      "link": "https://jobs.apple.com/en-us/details/200697834-0953/software-engineer-distributed-systems-reliability-infrastructure-services?team=SFTWR",
-      "location": "Denver",
-      "country": "USA",
-      "waitedSince": "2026-12-04T07:10:16.630Z",
-      "waitedSinceSource": "confirmed",
-      "status": "waiting"
-    },
-    {
-      "company": "Apple",
-      "role": "Software Engineer (Distributed Systems & Reliability), Infrastructure Services",
-      "link": "https://jobs.apple.com/en-us/details/200697834-0776/software-engineer-distributed-systems-reliability-infrastructure-services?team=SFTWR",
-      "location": "Elk Grove",
-      "country": "USA",
-      "waitedSince": "2026-12-04T07:10:16.630Z",
-      "waitedSinceSource": "confirmed",
-      "status": "waiting"
-    },
-    {
       "company": "Cai",
       "role": "Data Engineer",
       "link": "https://cai.wd5.myworkdayjobs.com/computer_aid/job/PA-CLIENT-STATE/Data-Engineer_R9079",
@@ -3470,112 +3330,12 @@
       "status": "waiting"
     },
     {
-      "company": "HPE",
-      "role": "Network Software Engineer - Driver Firmware",
-      "link": "https://careers.hpe.com/us/en/job/1206736?ph_id=1206736",
-      "location": "Chippewa Falls, Wisconsin, N/A",
-      "country": "USA",
-      "waitedSince": "2026-12-04T07:10:16.631Z",
-      "waitedSinceSource": "confirmed",
-      "status": "waiting"
-    },
-    {
-      "company": "U.S. Bank",
-      "role": "Software Engineer  - (.NET Developer)",
-      "link": "https://careers.usbank.com/global/en/job/2026-0036640?ph_id=2026-0036640",
-      "location": "Cincinnati, OH, United States",
-      "country": "USA",
-      "waitedSince": "2026-12-04T07:10:16.631Z",
-      "waitedSinceSource": "confirmed",
-      "status": "waiting"
-    },
-    {
-      "company": "Citi",
-      "role": "Apps Dev Intmd Programmer Analyst - C11 - TAMPA",
-      "link": "https://jobs.citi.com/job/tampa/apps-dev-intmd-programmer-analyst-c11-tampa/287/104153434480",
-      "location": "Tampa, Florida, United States",
-      "country": "USA",
-      "waitedSince": "2026-12-04T07:10:16.632Z",
-      "waitedSinceSource": "confirmed",
-      "status": "waiting"
-    },
-    {
-      "company": "Citi",
-      "role": "Apps Dev Intmd Programmer Analyst - C11 - TAMPA",
-      "link": "https://jobs.citi.com/job/tampa/apps-dev-intmd-programmer-analyst-c11-tampa/287/104153434256",
-      "location": "Tampa, Florida, United States",
-      "country": "USA",
-      "waitedSince": "2026-12-04T07:10:16.632Z",
-      "waitedSinceSource": "confirmed",
-      "status": "waiting"
-    },
-    {
-      "company": "Jobgether",
-      "role": "Super SWE - AI Factory",
-      "link": "https://jobs.lever.co/jobgether/4e23c244-db0f-4f3a-b818-a7c10aa52570",
-      "location": "US",
-      "country": "USA",
-      "waitedSince": "2026-12-04T07:10:16.632Z",
-      "waitedSinceSource": "confirmed",
-      "status": "waiting"
-    },
-    {
-      "company": "L3harris",
-      "role": "Scientist, Software Engineering",
-      "link": "https://careers.l3harris.com/job/palm-bay/scientist-software-engineering/4832/104152256384",
-      "location": "Palm Bay, Brevard, FL",
-      "country": "USA",
-      "waitedSince": "2026-12-04T07:10:16.633Z",
-      "waitedSinceSource": "confirmed",
-      "status": "waiting"
-    },
-    {
       "company": "Lockheedmartin",
       "role": "Cyber Systems Security Engineering Stf - E4",
       "link": "https://lockheedmartin.eightfold.ai/careers/job/996476209259?domain=lockheedmartin.com&8fold_id=996476209259",
       "location": "Hanover, MD",
       "country": "USA",
       "waitedSince": "2026-12-04T07:10:16.633Z",
-      "waitedSinceSource": "confirmed",
-      "status": "waiting"
-    },
-    {
-      "company": "Lucid Motors",
-      "role": "Software Support Engineer",
-      "link": "https://lucidmotors.com/careers/search/5311682007?gh_jid=5311682007",
-      "location": "Newark, CA",
-      "country": "USA",
-      "waitedSince": "2026-12-04T07:10:16.633Z",
-      "waitedSinceSource": "confirmed",
-      "status": "waiting"
-    },
-    {
-      "company": "NetApp, Inc.",
-      "role": "Software Engineer (US)",
-      "link": "https://jobs.netapp.com/job/Software-Engineer/1437106800/",
-      "location": "",
-      "country": "Unsure",
-      "waitedSince": "2026-12-04T07:10:16.633Z",
-      "waitedSinceSource": "confirmed",
-      "status": "waiting"
-    },
-    {
-      "company": "Netflix",
-      "role": "Software Engineer 5,  Ads Identity & Audiences",
-      "link": "https://explore.jobs.netflix.net/careers/job/790319462718",
-      "location": "New York,New York,United States of America",
-      "country": "USA",
-      "waitedSince": "2026-12-04T07:10:16.634Z",
-      "waitedSinceSource": "confirmed",
-      "status": "waiting"
-    },
-    {
-      "company": "Unitedhealthgroup",
-      "role": "Sr Software Engineer-Remote (Except Hybrid In MN)",
-      "link": "https://careers.unitedhealthgroup.com/job/minnetonka/sr-software-engineer-remote-except-hybrid-in-mn/34088/99477234784",
-      "location": "Minnetonka, Minnesota",
-      "country": "USA",
-      "waitedSince": "2026-12-04T07:10:16.634Z",
       "waitedSinceSource": "confirmed",
       "status": "waiting"
     },
