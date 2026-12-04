@@ -1,5 +1,5 @@
 {
-  "commit": "a8c066765187fe1ae6113eb1b82fd8ce1d616a15",
+  "commit": null,
   "jobs": [
     {
       "company": "Corebridgefinancial",
@@ -3173,7 +3173,7 @@
       "country": "Unsure",
       "waitedSince": "2026-12-01T15:58:37.472Z",
       "waitedSinceSource": "confirmed",
-      "status": "waiting",
+      "status": "failed",
       "attempts": [
         {
           "id": "self:7d77aea9-f693-430a-b1eb-e894477c78bf",
@@ -3190,6 +3190,18 @@
         {
           "id": "self:15cecf58-651d-4a6e-88f0-c2f799968168",
           "at": "2026-12-04T19:17:22.129Z",
+          "round": 0,
+          "failure": {
+            "stage": "fetch",
+            "error": {
+              "code": 429,
+              "desc": "Too Many Requests"
+            }
+          }
+        },
+        {
+          "id": "self:2db5de3f-ae1e-47b3-980d-188bd8a28aef",
+          "at": "2026-12-04T21:45:35.775Z",
           "round": 0,
           "failure": {
             "stage": "fetch",
@@ -3448,6 +3460,46 @@
       "location": "Salt Lake City, UT",
       "country": "USA",
       "waitedSince": "2026-12-04T07:10:16.636Z",
+      "waitedSinceSource": "confirmed",
+      "status": "waiting"
+    },
+    {
+      "company": "Jobs.nvidia.com",
+      "role": "New Grad 2027: Developer Technology Engineer, Compute Compression and Data Processing (Master's)",
+      "link": "https://jobs.nvidia.com/careers/job/893399096562",
+      "location": "Santa Clara, CA",
+      "country": "USA",
+      "waitedSince": "2026-12-04T21:45:40.059Z",
+      "waitedSinceSource": "confirmed",
+      "status": "waiting"
+    },
+    {
+      "company": "Jobs.nvidia.com",
+      "role": "New Grad 2027: C++ Software Engineer, Chip Design Tools",
+      "link": "https://jobs.nvidia.com/careers/job/893399093853",
+      "location": "Santa Clara, CA",
+      "country": "USA",
+      "waitedSince": "2026-12-04T21:45:40.060Z",
+      "waitedSinceSource": "confirmed",
+      "status": "waiting"
+    },
+    {
+      "company": "Jobs.nvidia.com",
+      "role": "New Grad 2027: AI and Quant DevTech Engineer (Master's)",
+      "link": "https://jobs.nvidia.com/careers/job/893399093857",
+      "location": "Santa Clara, CA</br>New York, NY",
+      "country": "USA",
+      "waitedSince": "2026-12-04T21:45:40.060Z",
+      "waitedSinceSource": "confirmed",
+      "status": "waiting"
+    },
+    {
+      "company": "Visa",
+      "role": "Software Engineer - Oracle ERP - Junior level",
+      "link": "https://visa.wd5.myworkdayjobs.com/Visa/job/US---Austin-TX/SW-Engineer--Oracle-ERP_REF089448W",
+      "location": "Austin, TX",
+      "country": "USA",
+      "waitedSince": "2026-12-04T21:45:40.061Z",
       "waitedSinceSource": "confirmed",
       "status": "waiting"
     }

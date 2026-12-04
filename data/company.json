@@ -4486,6 +4486,7 @@
       "https://careers.amd.com/jobs/101944?icims=1",
       "https://careers.amd.com/jobs/102430?icims=1",
       "https://careers.amd.com/jobs/102663?icims=1",
+      "https://careers.amd.com/jobs/102726?icims=1",
       "https://careers.amd.com/jobs/103653?icims=1",
       "https://careers.amd.com/jobs/103655?icims=1",
       "https://careers.amd.com/jobs/103673?icims=1",
@@ -15971,6 +15972,7 @@
       "https://careers.cisco.com/global/en/job/2031788?ph_id=2031788",
       "https://careers.cisco.com/global/en/job/2031791?ph_id=2031791",
       "https://careers.cisco.com/global/en/job/2031813?ph_id=2031813",
+      "https://careers.cisco.com/global/en/job/2031848?ph_id=2031848",
       "https://careers.cisco.com/global/en/job/2031885?ph_id=2031885",
       "https://careers.cisco.com/global/en/job/2032018?ph_id=2032018",
       "https://careers.cisco.com/global/en/job/2032070?ph_id=2032070",
@@ -17675,6 +17677,16 @@
     ]
   },
   {
+    "name": "Chick-fil-A Supply",
+    "ats": "icims",
+    "identifier": "careers.chick-fil-a.com",
+    "domain": "https://careers.chick-fil-a.com",
+    "page": "https://careers.chick-fil-a.com/api/jobs",
+    "urls": [
+      "https://careers.chick-fil-a.com/jobs/20561?icims=1"
+    ]
+  },
+  {
     "name": "chickfila",
     "ats": "icims",
     "identifier": "chickfila",
@@ -18100,6 +18112,10 @@
       "https://jobs.citi.com/job/irving/digital-software-engineer-mobile-development/287/104000638656",
       "https://jobs.citi.com/job/irving/full-stack-developer/287/103780634560",
       "https://jobs.citi.com/job/irving/full-stack-developer/287/104143302320",
+      "https://jobs.citi.com/job/irving/low-latency-trading-infrastructure-engineer/287/104173334624",
+      "https://jobs.citi.com/job/irving/low-latency-trading-infrastructure-engineer/287/104173334768",
+      "https://jobs.citi.com/job/irving/low-latency-trading-infrastructure-engineer/287/104173334816",
+      "https://jobs.citi.com/job/irving/low-latency-trading-infrastructure-engineer/287/104173334864",
       "https://jobs.citi.com/job/irving/net-developer-full-stack-angular-microservices/287/104097347840",
       "https://jobs.citi.com/job/irving/net-developer-full-stack-angular-microservices/287/104097348208",
       "https://jobs.citi.com/job/irving/technology-cyber-security-full-time-analyst-irving-2027/287/102340898000",
@@ -29928,7 +29944,8 @@
       "https://careers-i3-corps.icims.com/jobs/5592/365-software-developer/job",
       "https://careers-i3-corps.icims.com/jobs/5687/devops-engineer/job",
       "https://careers-i3-corps.icims.com/jobs/5689/systems-integration-engineer/job",
-      "https://careers-i3-corps.icims.com/jobs/5753/software-developer-%e2%80%93-enterprise-platform-support/job"
+      "https://careers-i3-corps.icims.com/jobs/5753/software-developer-%e2%80%93-enterprise-platform-support/job",
+      "https://careers-i3-corps.icims.com/jobs/5819/software-engineering-internship/job"
     ]
   },
   {
@@ -30814,7 +30831,8 @@
       "https://i3-corps.jibeapply.com/jobs/5592?icims=1",
       "https://i3-corps.jibeapply.com/jobs/5687?icims=1",
       "https://i3-corps.jibeapply.com/jobs/5689?icims=1",
-      "https://i3-corps.jibeapply.com/jobs/5753?icims=1"
+      "https://i3-corps.jibeapply.com/jobs/5753?icims=1",
+      "https://i3-corps.jibeapply.com/jobs/5819?icims=1"
     ]
   },
   {
@@ -32768,7 +32786,10 @@
     "domain": "https://jobs.nvidia.com",
     "page": "",
     "urls": [
-      "https://jobs.nvidia.com/careers/job/893398824101"
+      "https://jobs.nvidia.com/careers/job/893398824101",
+      "https://jobs.nvidia.com/careers/job/893399093853",
+      "https://jobs.nvidia.com/careers/job/893399093857",
+      "https://jobs.nvidia.com/careers/job/893399096562"
     ]
   },
   {
@@ -38136,6 +38157,7 @@
       "https://www.metacareers.com/profile/job_details/1927852644809839",
       "https://www.metacareers.com/profile/job_details/1930510924778158",
       "https://www.metacareers.com/profile/job_details/1952991802037374",
+      "https://www.metacareers.com/profile/job_details/1954243639287507",
       "https://www.metacareers.com/profile/job_details/1954534635924920",
       "https://www.metacareers.com/profile/job_details/1967414873947303",
       "https://www.metacareers.com/profile/job_details/1977588726255706",
@@ -46303,7 +46325,8 @@
       "https://ibwujb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/11320",
       "https://ibwujb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/11321",
       "https://ibwujb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/11324",
-      "https://ibwujb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/11326"
+      "https://ibwujb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/11326",
+      "https://ibwujb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/11383"
     ]
   },
   {
@@ -48438,7 +48461,8 @@
     "page": "https://api.ashbyhq.com/posting-api/job-board/runsybil-jobs",
     "urls": [
       "https://jobs.ashbyhq.com/runsybil-jobs/4a9f7560-24d1-4728-a62d-b62ec99e9536",
-      "https://jobs.ashbyhq.com/runsybil-jobs/5ad8157f-8fe8-4f89-a941-0f0f00252630"
+      "https://jobs.ashbyhq.com/runsybil-jobs/5ad8157f-8fe8-4f89-a941-0f0f00252630",
+      "https://jobs.ashbyhq.com/runsybil-jobs/a8e5c9fc-8d43-4527-ac8a-49150da00584"
     ]
   },
   {
@@ -58179,6 +58203,7 @@
       "https://visa.wd5.myworkdayjobs.com/Visa/job/US---Austin-TX/Cybersecurity-Engineer_REF087764W-1",
       "https://visa.wd5.myworkdayjobs.com/Visa/job/US---Austin-TX/Cybersecurity-Engineer_REF090029W-1",
       "https://visa.wd5.myworkdayjobs.com/Visa/job/US---Austin-TX/ML-Engineer-Sr-Consultant_REF089579W",
+      "https://visa.wd5.myworkdayjobs.com/Visa/job/US---Austin-TX/SW-Engineer--Oracle-ERP_REF089448W",
       "https://visa.wd5.myworkdayjobs.com/Visa/job/US---Austin-TX/SW-Engineer--Software-Engineering---Specialist---Associate_REF088773W",
       "https://visa.wd5.myworkdayjobs.com/Visa/job/US---Austin-TX/Software-Development-Engineer--Product-Reliability-Engineering_REF081637W",
       "https://visa.wd5.myworkdayjobs.com/Visa/job/US---Austin-TX/Software-Engineer--Android---iOS-_REF088446W",
