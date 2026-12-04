@@ -1,5 +1,5 @@
 {
-  "commit": "7472b144b915d9370aad17e4cad96a889f37aed9",
+  "commit": null,
   "jobs": [
     {
       "company": "Corebridgefinancial",
@@ -3042,6 +3042,18 @@
               "desc": "Too Many Requests"
             }
           }
+        },
+        {
+          "id": "self:29487c26-ee6e-4ed4-a544-4040a2172d48",
+          "at": "2026-12-04T13:32:17.403Z",
+          "round": 0,
+          "failure": {
+            "stage": "fetch",
+            "error": {
+              "code": 429,
+              "desc": "Too Many Requests"
+            }
+          }
         }
       ]
     },
@@ -3066,6 +3078,18 @@
               "desc": "Too Many Requests"
             }
           }
+        },
+        {
+          "id": "self:2b24b66e-79ae-4110-ae09-8a5d22a55428",
+          "at": "2026-12-04T13:32:17.403Z",
+          "round": 0,
+          "failure": {
+            "stage": "fetch",
+            "error": {
+              "code": 429,
+              "desc": "Too Many Requests"
+            }
+          }
         }
       ]
     },
@@ -3077,17 +3101,21 @@
       "country": "USA",
       "waitedSince": "2026-12-01T04:22:00.198Z",
       "waitedSinceSource": "confirmed",
-      "status": "waiting"
-    },
-    {
-      "company": "Qualcomm",
-      "role": "#Software Security Engineer",
-      "link": "https://careers.qualcomm.com/careers/job/446722317858?domain=qualcomm.com&8fold_id=446722317858",
-      "location": "San Diego, California, United States of America",
-      "country": "USA",
-      "waitedSince": "2026-12-01T09:57:33.102Z",
-      "waitedSinceSource": "confirmed",
-      "status": "waiting"
+      "status": "waiting",
+      "attempts": [
+        {
+          "id": "self:ef77fc35-b49e-43f5-b2f8-db0fdb2f8e05",
+          "at": "2026-12-04T13:32:17.403Z",
+          "round": 0,
+          "failure": {
+            "stage": "fetch",
+            "error": {
+              "code": 429,
+              "desc": "Too Many Requests"
+            }
+          }
+        }
+      ]
     },
     {
       "company": "Capitalone",
@@ -3356,6 +3384,196 @@
       "location": "Salt Lake City, UT",
       "country": "USA",
       "waitedSince": "2026-12-04T07:10:16.636Z",
+      "waitedSinceSource": "confirmed",
+      "status": "waiting"
+    },
+    {
+      "company": "Citi",
+      "role": "Apps Dev Intmd Programmer Analyst -Officer",
+      "link": "https://jobs.citi.com/job/tampa/apps-dev-intmd-programmer-analyst-officer/287/104166902064",
+      "location": "Tampa, Florida, United States",
+      "country": "USA",
+      "waitedSince": "2026-12-04T13:33:54.899Z",
+      "waitedSinceSource": "confirmed",
+      "status": "waiting"
+    },
+    {
+      "company": "Citi",
+      "role": "Generative AI and Agentic AI Developer",
+      "link": "https://jobs.citi.com/job/gurgaon/generative-ai-and-agentic-ai-developer/287/104166896608",
+      "location": "Multiple Locations",
+      "country": "Unsure",
+      "waitedSince": "2026-12-04T13:33:54.899Z",
+      "waitedSinceSource": "confirmed",
+      "status": "waiting"
+    },
+    {
+      "company": "DeepMind",
+      "role": "Software Engineer, Monetization Engineering, DeepMind",
+      "link": "https://www.google.com/about/careers/applications/jobs/results/140817599481946822-software-engineer-monetization-engineering-deepmind?sort_by=date&page=2",
+      "location": "Mountain View, CA, USA; New York, NY, USA",
+      "country": "USA",
+      "waitedSince": "2026-12-04T13:33:54.899Z",
+      "waitedSinceSource": "confirmed",
+      "status": "waiting"
+    },
+    {
+      "company": "Google",
+      "role": "Platform Customer Engineer, Startups, Google Cloud",
+      "link": "https://www.google.com/about/careers/applications/jobs/results/90310983104242374-platform-customer-engineer-startups-google-cloud?sort_by=date&page=2",
+      "location": "Cambridge, MA, USA",
+      "country": "USA",
+      "waitedSince": "2026-12-04T13:33:54.899Z",
+      "waitedSinceSource": "confirmed",
+      "status": "waiting"
+    },
+    {
+      "company": "Google",
+      "role": "Design Verification Engineer, Google Cloud",
+      "link": "https://www.google.com/about/careers/applications/jobs/results/97027899638325958-design-verification-engineer-google-cloud?sort_by=date&page=4",
+      "location": "Sunnyvale, CA, USA",
+      "country": "USA",
+      "waitedSince": "2026-12-04T13:33:54.900Z",
+      "waitedSinceSource": "confirmed",
+      "status": "waiting"
+    },
+    {
+      "company": "Google",
+      "role": "Customer Engineer, Startups, Google Cloud",
+      "link": "https://www.google.com/about/careers/applications/jobs/results/72536553007522502-customer-engineer-startups-google-cloud?sort_by=date&page=5",
+      "location": "Sunnyvale, CA, USA",
+      "country": "USA",
+      "waitedSince": "2026-12-04T13:33:54.900Z",
+      "waitedSinceSource": "confirmed",
+      "status": "waiting"
+    },
+    {
+      "company": "Jobgether",
+      "role": "Oracle Platform Developer / Administrator",
+      "link": "https://jobs.lever.co/jobgether/5fd24bbb-f27e-4187-a8d4-754f9cdebc03",
+      "location": "US",
+      "country": "USA",
+      "waitedSince": "2026-12-04T13:33:54.900Z",
+      "waitedSinceSource": "confirmed",
+      "status": "waiting"
+    },
+    {
+      "company": "Jobgether",
+      "role": "SAP BTP AI & Joule Studio Developer",
+      "link": "https://jobs.lever.co/jobgether/496ed80e-61d6-4411-a7ba-ecec82560989",
+      "location": "US",
+      "country": "USA",
+      "waitedSince": "2026-12-04T13:33:54.901Z",
+      "waitedSinceSource": "confirmed",
+      "status": "waiting"
+    },
+    {
+      "company": "Jobgether",
+      "role": "Software Developer in Test (SDET)",
+      "link": "https://jobs.lever.co/jobgether/a0ec1e8e-b44f-429d-93ac-310d989e62b8",
+      "location": "US",
+      "country": "USA",
+      "waitedSince": "2026-12-04T13:33:54.901Z",
+      "waitedSinceSource": "confirmed",
+      "status": "waiting"
+    },
+    {
+      "company": "Lockheedmartin",
+      "role": "Systems Engineer Stf - E4",
+      "link": "https://lockheedmartin.eightfold.ai/careers/job/996477707639?domain=lockheedmartin.com&8fold_id=996477707639",
+      "location": "Littleton, CO",
+      "country": "USA",
+      "waitedSince": "2026-12-04T13:33:54.901Z",
+      "waitedSinceSource": "confirmed",
+      "status": "waiting"
+    },
+    {
+      "company": "Lockheedmartin",
+      "role": "Systems Engineer Stf - E4",
+      "link": "https://lockheedmartin.eightfold.ai/careers/job/996477707634?domain=lockheedmartin.com&8fold_id=996477707634",
+      "location": "Littleton, CO",
+      "country": "USA",
+      "waitedSince": "2026-12-04T13:33:54.902Z",
+      "waitedSinceSource": "confirmed",
+      "status": "waiting"
+    },
+    {
+      "company": "Lockheedmartin",
+      "role": "Systems Engineer Stf - E4",
+      "link": "https://lockheedmartin.eightfold.ai/careers/job/996477707638?domain=lockheedmartin.com&8fold_id=996477707638",
+      "location": "Littleton, CO",
+      "country": "USA",
+      "waitedSince": "2026-12-04T13:33:54.902Z",
+      "waitedSinceSource": "confirmed",
+      "status": "waiting"
+    },
+    {
+      "company": "MIT Lincoln Laboratory",
+      "role": "UX/Human Factors Engineer",
+      "link": "https://careers.ll.mit.edu/job/Lexington-UXHuman-Factors-Engineer-MA-02420/1448357300/",
+      "location": "Lexington, MA, US",
+      "country": "USA",
+      "waitedSince": "2026-12-04T13:33:54.902Z",
+      "waitedSinceSource": "confirmed",
+      "status": "waiting"
+    },
+    {
+      "company": "MIT Lincoln Laboratory",
+      "role": "Systems Analyst",
+      "link": "https://careers.ll.mit.edu/job/Lexington-Systems-Analyst-MA-02420/1448251200/",
+      "location": "Lexington, MA, US",
+      "country": "USA",
+      "waitedSince": "2026-12-04T13:33:54.903Z",
+      "waitedSinceSource": "confirmed",
+      "status": "waiting"
+    },
+    {
+      "company": "MIT Lincoln Laboratory",
+      "role": "Software Developer",
+      "link": "https://careers.ll.mit.edu/job/Lexington-Software-Developer-MA-02420/1448346200/",
+      "location": "Lexington, MA, US",
+      "country": "USA",
+      "waitedSince": "2026-12-04T13:33:54.903Z",
+      "waitedSinceSource": "confirmed",
+      "status": "waiting"
+    },
+    {
+      "company": "Netflix",
+      "role": "Software Engineer 6 - Ads Account Foundations",
+      "link": "https://explore.jobs.netflix.net/careers/job/790315922662",
+      "location": "Remote, United States",
+      "country": "USA",
+      "waitedSince": "2026-12-04T13:33:54.903Z",
+      "waitedSinceSource": "confirmed",
+      "status": "waiting"
+    },
+    {
+      "company": "Quo",
+      "role": "Frontend Engineer",
+      "link": "https://jobs.ashbyhq.com/quo/30949b7e-ae2c-43d7-b350-2a0034abfc01",
+      "location": "Remote - United States & Canada",
+      "country": "Unsure",
+      "waitedSince": "2026-12-04T13:33:54.904Z",
+      "waitedSinceSource": "confirmed",
+      "status": "waiting"
+    },
+    {
+      "company": "Riversideresearch",
+      "role": "Exploitation Scientist / Data Scientist",
+      "link": "https://careers-riversideresearch.icims.com/jobs/4761/exploitation-scientist---data-scientist/job",
+      "location": "Unsure",
+      "country": "Unsure",
+      "waitedSince": "2026-12-04T13:33:54.904Z",
+      "waitedSinceSource": "confirmed",
+      "status": "waiting"
+    },
+    {
+      "company": "United Launch Alliance",
+      "role": "Systems Engineer 4",
+      "link": "https://jobs.ulalaunch.com/job/Centennial-Systems-Engineer-4-CO-80112/1448243300/",
+      "location": "Centennial, CO, US, 80112",
+      "country": "USA",
+      "waitedSince": "2026-12-04T13:33:54.904Z",
       "waitedSinceSource": "confirmed",
       "status": "waiting"
     }
