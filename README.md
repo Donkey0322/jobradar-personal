@@ -89,7 +89,7 @@
 
 Each category page shows up to 300 of the latest opportunities.
 
-- [Entry Level](./job-postings/entry-level.md) — 1,487 opportunities
+- [Entry Level](./job-postings/entry-level.md) — 1,488 opportunities
 
 ## The List 🚴‍♂️
 
@@ -108,6 +108,13 @@ Each category page shows up to 300 of the latest opportunities.
     </tr>
   </thead>
   <tbody>
+    <tr>
+      <td width="180" align="left" valign="top">Hyundai Motor Company</td>
+      <td width="420" align="left" valign="top">Thermal Systems Engineer I</td>
+      <td width="180" align="left" valign="top">California City, CA</td>
+      <td width="120" align="left" valign="top"><a href="https://careers-americas.hyundai.com/hatci/job/California-City-Thermal-Systems-Engineer-I-CA-93505/1417921400/"><img height="28" alt="apply" src="https://img.shields.io/badge/Apply-f97316?style=for-the-badge&logoColor=white" /></a></td>
+      <td width="120" align="left" valign="top">Dec 4</td>
+    </tr>
     <tr>
       <td width="180" align="left" valign="top">Notability</td>
       <td width="420" align="left" valign="top">Engineer, Backend</td>
@@ -311,16 +318,9 @@ Each category page shows up to 300 of the latest opportunities.
       <td width="120" align="left" valign="top"><a href="https://careers.serco-na.com/us/en/job/36701?ph_id=36701"><img height="28" alt="apply" src="https://img.shields.io/badge/Apply-f97316?style=for-the-badge&logoColor=white" /></a></td>
       <td width="120" align="left" valign="top">Dec 3</td>
     </tr>
-    <tr>
-      <td width="180" align="left" valign="top">Coinbase</td>
-      <td width="420" align="left" valign="top">Software Engineer</td>
-      <td width="180" align="left" valign="top">USA</td>
-      <td width="120" align="left" valign="top"><a href="https://www.coinbase.com/careers/positions/8431792?gh_jid=8431792"><img height="28" alt="apply" src="https://img.shields.io/badge/Apply-f97316?style=for-the-badge&logoColor=white" /></a></td>
-      <td width="120" align="left" valign="top">Dec 3</td>
-    </tr>
   </tbody>
 </table>
-<p><sub>Showing 30 of 1,487 opportunities in this section.</sub></p>
+<p><sub>Showing 30 of 1,488 opportunities in this section.</sub></p>
 
 <!-- TABLE_END -->
 
@@ -339,7 +339,7 @@ Each category page shows up to 300 of the latest opportunities.
     <span style="color:#374151;">
       📦 Generated from <code>opportunities.ndjson</code>
       &nbsp;•&nbsp;
-      🕒 Last updated <code>2026-12-05T01:57:58.948Z</code>
+      🕒 Last updated <code>2026-12-05T03:15:59.028Z</code>
     </span>
   </p>
 </div>
