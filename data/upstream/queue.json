@@ -1,5 +1,5 @@
 {
-  "commit": null,
+  "commit": "985ee1b900f45b5d864d7e268044f55fd32a1061",
   "jobs": [
     {
       "company": "Corebridgefinancial",
@@ -3173,17 +3173,21 @@
       "country": "USA",
       "waitedSince": "2026-12-02T05:43:38.518Z",
       "waitedSinceSource": "confirmed",
-      "status": "waiting"
-    },
-    {
-      "company": "The MITRE Corporation",
-      "role": "PAE Fires Radar Systems Engineer",
-      "link": "https://careers.mitre.org/us/en/job/R118160?ph_id=R118160",
-      "location": "Huntsville, Alabama, United States of America",
-      "country": "USA",
-      "waitedSince": "2026-12-02T05:43:38.522Z",
-      "waitedSinceSource": "confirmed",
-      "status": "waiting"
+      "status": "waiting",
+      "attempts": [
+        {
+          "id": "self:945f97dd-4a05-4745-ad0a-2fe936f484ee",
+          "at": "2026-12-05T05:47:03.610Z",
+          "round": 0,
+          "failure": {
+            "stage": "fetch",
+            "error": {
+              "code": 429,
+              "desc": "Too Many Requests"
+            }
+          }
+        }
+      ]
     },
     {
       "company": "Eversource",
@@ -3193,7 +3197,21 @@
       "country": "Unsure",
       "waitedSince": "2026-12-02T05:43:38.525Z",
       "waitedSinceSource": "confirmed",
-      "status": "waiting"
+      "status": "waiting",
+      "attempts": [
+        {
+          "id": "self:a4b15960-80a6-45c4-be35-46f2a2922bbc",
+          "at": "2026-12-05T05:47:03.610Z",
+          "round": 0,
+          "failure": {
+            "stage": "fetch",
+            "error": {
+              "code": 429,
+              "desc": "Too Many Requests"
+            }
+          }
+        }
+      ]
     },
     {
       "company": "Eversource",
@@ -3203,7 +3221,21 @@
       "country": "Unsure",
       "waitedSince": "2026-12-02T05:43:38.525Z",
       "waitedSinceSource": "confirmed",
-      "status": "waiting"
+      "status": "waiting",
+      "attempts": [
+        {
+          "id": "self:77b26a19-d06a-49c2-9cbc-704ebc3c7e06",
+          "at": "2026-12-05T05:47:03.610Z",
+          "round": 0,
+          "failure": {
+            "stage": "fetch",
+            "error": {
+              "code": 429,
+              "desc": "Too Many Requests"
+            }
+          }
+        }
+      ]
     },
     {
       "company": "Ngc",
@@ -3213,7 +3245,21 @@
       "country": "USA",
       "waitedSince": "2026-12-02T05:43:38.556Z",
       "waitedSinceSource": "confirmed",
-      "status": "waiting"
+      "status": "waiting",
+      "attempts": [
+        {
+          "id": "self:68972f31-6df6-444e-83b4-a28be0c42936",
+          "at": "2026-12-05T05:47:03.610Z",
+          "round": 0,
+          "failure": {
+            "stage": "fetch",
+            "error": {
+              "code": 429,
+              "desc": "Too Many Requests"
+            }
+          }
+        }
+      ]
     },
     {
       "company": "Ngc",
@@ -3422,36 +3468,6 @@
       "location": "Austin, TX",
       "country": "USA",
       "waitedSince": "2026-12-04T21:45:40.061Z",
-      "waitedSinceSource": "confirmed",
-      "status": "waiting"
-    },
-    {
-      "company": "Mead & Hunt",
-      "role": "Junior Automation & AI Solutions Developer 🛂",
-      "link": "https://careers.meadhunt.com/jobs/7475?icims=1&lang=en-us",
-      "location": "Milwaukee, WI",
-      "country": "USA",
-      "waitedSince": "2026-12-05T03:15:16.564Z",
-      "waitedSinceSource": "confirmed",
-      "status": "waiting"
-    },
-    {
-      "company": "Global Lending Services",
-      "role": "Data Developer",
-      "link": "https://jobs.lever.co/glsllc/29f103bb-e60d-44dc-905d-d08b64b931a0",
-      "location": "Greenville, SC",
-      "country": "USA",
-      "waitedSince": "2026-12-05T03:15:16.565Z",
-      "waitedSinceSource": "confirmed",
-      "status": "waiting"
-    },
-    {
-      "company": "H-E-B",
-      "role": "Software Engineer 1",
-      "link": "https://recruiting-gateway-heb.icims.com/jobs/238089/job?mobile=true&needsRedirect=false",
-      "location": "Austin, TXSan Antonio, TX",
-      "country": "USA",
-      "waitedSince": "2026-12-05T03:15:16.566Z",
       "waitedSinceSource": "confirmed",
       "status": "waiting"
     }
