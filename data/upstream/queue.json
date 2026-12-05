@@ -1,5 +1,5 @@
 {
-  "commit": "030a32cf3fa5237d7a47ab6c7238a40760cf3b95",
+  "commit": "156dd4bc10be41eeb16f8af0d50fb02918df08d8",
   "jobs": [
     {
       "company": "Corebridgefinancial",
@@ -3317,7 +3317,7 @@
       "country": "USA",
       "waitedSince": "2026-12-02T05:43:38.556Z",
       "waitedSinceSource": "confirmed",
-      "status": "waiting",
+      "status": "failed",
       "attempts": [
         {
           "id": "self:e95c6005-7d9d-4425-856e-42d33756cf32",
@@ -3342,6 +3342,18 @@
               "desc": "Too Many Requests"
             }
           }
+        },
+        {
+          "id": "self:f91b049f-d538-4634-9821-16a8454aae3f",
+          "at": "2026-12-05T15:06:45.609Z",
+          "round": 0,
+          "failure": {
+            "stage": "fetch",
+            "error": {
+              "code": 429,
+              "desc": "Too Many Requests"
+            }
+          }
         }
       ]
     },
@@ -3353,7 +3365,21 @@
       "country": "USA",
       "waitedSince": "2026-12-02T05:43:38.557Z",
       "waitedSinceSource": "confirmed",
-      "status": "waiting"
+      "status": "waiting",
+      "attempts": [
+        {
+          "id": "self:d0f83b06-9c32-4f03-9a8c-b673707f68d8",
+          "at": "2026-12-05T15:06:45.609Z",
+          "round": 0,
+          "failure": {
+            "stage": "fetch",
+            "error": {
+              "code": 429,
+              "desc": "Too Many Requests"
+            }
+          }
+        }
+      ]
     },
     {
       "company": "Snc",
@@ -3363,7 +3389,21 @@
       "country": "Unsure",
       "waitedSince": "2026-12-02T05:43:38.567Z",
       "waitedSinceSource": "confirmed",
-      "status": "waiting"
+      "status": "waiting",
+      "attempts": [
+        {
+          "id": "self:adf5f0f9-7844-4f2f-a961-ea16260722df",
+          "at": "2026-12-05T15:06:45.609Z",
+          "round": 0,
+          "failure": {
+            "stage": "fetch",
+            "error": {
+              "code": 429,
+              "desc": "Too Many Requests"
+            }
+          }
+        }
+      ]
     },
     {
       "company": "Theirc",
@@ -3373,7 +3413,21 @@
       "country": "Unsure",
       "waitedSince": "2026-12-02T05:43:38.569Z",
       "waitedSinceSource": "confirmed",
-      "status": "waiting"
+      "status": "waiting",
+      "attempts": [
+        {
+          "id": "self:bd4e84f1-305c-43a9-90fc-fa883cf7c197",
+          "at": "2026-12-05T15:06:45.609Z",
+          "round": 0,
+          "failure": {
+            "stage": "fetch",
+            "error": {
+              "code": 429,
+              "desc": "Too Many Requests"
+            }
+          }
+        }
+      ]
     },
     {
       "company": "Upbound",
@@ -3383,7 +3437,21 @@
       "country": "Unsure",
       "waitedSince": "2026-12-02T05:43:38.571Z",
       "waitedSinceSource": "confirmed",
-      "status": "waiting"
+      "status": "waiting",
+      "attempts": [
+        {
+          "id": "self:baf4691e-0a95-4660-912a-02375236c9e2",
+          "at": "2026-12-05T15:06:45.609Z",
+          "round": 0,
+          "failure": {
+            "stage": "fetch",
+            "error": {
+              "code": 429,
+              "desc": "Too Many Requests"
+            }
+          }
+        }
+      ]
     },
     {
       "company": "Apply.workable.com",
