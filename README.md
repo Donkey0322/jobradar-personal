@@ -89,7 +89,7 @@
 
 Each category page shows up to 300 of the latest opportunities.
 
-- [Entry Level](./job-postings/entry-level.md) — 1,490 opportunities
+- [Entry Level](./job-postings/entry-level.md) — 1,491 opportunities
 
 ## The List 🚴‍♂️
 
@@ -108,6 +108,13 @@ Each category page shows up to 300 of the latest opportunities.
     </tr>
   </thead>
   <tbody>
+    <tr>
+      <td width="180" align="left" valign="top">Chathamfinancial</td>
+      <td width="420" align="left" valign="top">Application Support &amp; Software Analyst</td>
+      <td width="180" align="left" valign="top">Kennett Square, PA</td>
+      <td width="120" align="left" valign="top"><a href="https://chathamfinancial.wd501.myworkdayjobs.com/chathamfinancial/job/Kennett-Square/Application-Support---Software-Analyst_R-100372"><img height="28" alt="apply" src="https://img.shields.io/badge/Apply-f97316?style=for-the-badge&logoColor=white" /></a></td>
+      <td width="120" align="left" valign="top">Dec 5</td>
+    </tr>
     <tr>
       <td width="180" align="left" valign="top">Global Lending Services</td>
       <td width="420" align="left" valign="top">Data Developer</td>
@@ -311,16 +318,9 @@ Each category page shows up to 300 of the latest opportunities.
       <td width="120" align="left" valign="top"><a href="https://jobs.ashbyhq.com/aurora-operations-inc/dff3de6a-d620-46ce-88b6-347f433f370e"><img height="28" alt="apply" src="https://img.shields.io/badge/Apply-f97316?style=for-the-badge&logoColor=white" /></a></td>
       <td width="120" align="left" valign="top">Dec 3</td>
     </tr>
-    <tr>
-      <td width="180" align="left" valign="top">PNC</td>
-      <td width="420" align="left" valign="top">Portfolio Analytics &amp; Strategy Analyst - Data, Modeling &amp; Analytics</td>
-      <td width="180" align="left" valign="top">Pittsburgh, PA</td>
-      <td width="120" align="left" valign="top"><a href="https://careers.pnc.com/global/en/job/R240937?ph_id=R240937"><img height="28" alt="apply" src="https://img.shields.io/badge/Apply-f97316?style=for-the-badge&logoColor=white" /></a></td>
-      <td width="120" align="left" valign="top">Dec 3</td>
-    </tr>
   </tbody>
 </table>
-<p><sub>Showing 30 of 1,490 opportunities in this section.</sub></p>
+<p><sub>Showing 30 of 1,491 opportunities in this section.</sub></p>
 
 <!-- TABLE_END -->
 
@@ -339,7 +339,7 @@ Each category page shows up to 300 of the latest opportunities.
     <span style="color:#374151;">
       📦 Generated from <code>opportunities.ndjson</code>
       &nbsp;•&nbsp;
-      🕒 Last updated <code>2026-12-05T19:25:17.272Z</code>
+      🕒 Last updated <code>2026-12-05T21:41:04.389Z</code>
     </span>
   </p>
 </div>
