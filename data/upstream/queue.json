@@ -1,5 +1,5 @@
 {
-  "commit": "985ee1b900f45b5d864d7e268044f55fd32a1061",
+  "commit": null,
   "jobs": [
     {
       "company": "Corebridgefinancial",
@@ -3186,6 +3186,18 @@
               "desc": "Too Many Requests"
             }
           }
+        },
+        {
+          "id": "self:91d4f25a-ee2d-48e5-8955-34a9b66fec0f",
+          "at": "2026-12-05T07:33:09.156Z",
+          "round": 0,
+          "failure": {
+            "stage": "fetch",
+            "error": {
+              "code": 429,
+              "desc": "Too Many Requests"
+            }
+          }
         }
       ]
     },
@@ -3202,6 +3214,18 @@
         {
           "id": "self:a4b15960-80a6-45c4-be35-46f2a2922bbc",
           "at": "2026-12-05T05:47:03.610Z",
+          "round": 0,
+          "failure": {
+            "stage": "fetch",
+            "error": {
+              "code": 429,
+              "desc": "Too Many Requests"
+            }
+          }
+        },
+        {
+          "id": "self:27603403-21cc-4e0e-a845-1b56f3dab777",
+          "at": "2026-12-05T07:33:09.156Z",
           "round": 0,
           "failure": {
             "stage": "fetch",
@@ -3234,6 +3258,18 @@
               "desc": "Too Many Requests"
             }
           }
+        },
+        {
+          "id": "self:a5c0bcc0-fbd0-403c-8b70-065963fe052f",
+          "at": "2026-12-05T07:33:09.156Z",
+          "round": 0,
+          "failure": {
+            "stage": "fetch",
+            "error": {
+              "code": 429,
+              "desc": "Too Many Requests"
+            }
+          }
         }
       ]
     },
@@ -3258,6 +3294,18 @@
               "desc": "Too Many Requests"
             }
           }
+        },
+        {
+          "id": "self:2b522e3c-0c68-4696-bce8-fefa03814c4e",
+          "at": "2026-12-05T07:33:09.156Z",
+          "round": 0,
+          "failure": {
+            "stage": "fetch",
+            "error": {
+              "code": 429,
+              "desc": "Too Many Requests"
+            }
+          }
         }
       ]
     },
@@ -3269,7 +3317,21 @@
       "country": "USA",
       "waitedSince": "2026-12-02T05:43:38.556Z",
       "waitedSinceSource": "confirmed",
-      "status": "waiting"
+      "status": "waiting",
+      "attempts": [
+        {
+          "id": "self:e95c6005-7d9d-4425-856e-42d33756cf32",
+          "at": "2026-12-05T07:33:09.156Z",
+          "round": 0,
+          "failure": {
+            "stage": "fetch",
+            "error": {
+              "code": 429,
+              "desc": "Too Many Requests"
+            }
+          }
+        }
+      ]
     },
     {
       "company": "Ngc",
@@ -3468,6 +3530,266 @@
       "location": "Austin, TX",
       "country": "USA",
       "waitedSince": "2026-12-04T21:45:40.061Z",
+      "waitedSinceSource": "confirmed",
+      "status": "waiting"
+    },
+    {
+      "company": "Anduril Industries",
+      "role": "Fluids Systems Engineer, Space",
+      "link": "https://boards.greenhouse.io/andurilindustries/jobs/5236389007?gh_jid=5236389007",
+      "location": "Costa Mesa, California, United States",
+      "country": "USA",
+      "waitedSince": "2026-12-05T07:34:55.094Z",
+      "waitedSinceSource": "confirmed",
+      "status": "waiting"
+    },
+    {
+      "company": "Anduril Industries",
+      "role": "Fluids Systems Engineer, Space Emerging Talent",
+      "link": "https://boards.greenhouse.io/andurilindustries/jobs/5317205007?gh_jid=5317205007",
+      "location": "Costa Mesa, California, United States",
+      "country": "USA",
+      "waitedSince": "2026-12-05T07:34:55.094Z",
+      "waitedSinceSource": "confirmed",
+      "status": "waiting"
+    },
+    {
+      "company": "Anduril Industries",
+      "role": "Master Data, Production Analyst",
+      "link": "https://boards.greenhouse.io/andurilindustries/jobs/5317803007?gh_jid=5317803007",
+      "location": "Costa Mesa, California, United States",
+      "country": "USA",
+      "waitedSince": "2026-12-05T07:34:55.094Z",
+      "waitedSinceSource": "confirmed",
+      "status": "waiting"
+    },
+    {
+      "company": "Apple",
+      "role": "Systems Software Engineer, Vision Products Team",
+      "link": "https://jobs.apple.com/en-us/details/200698017-3956/systems-software-engineer-vision-products-team?team=SFTWR",
+      "location": "Sunnyvale",
+      "country": "USA",
+      "waitedSince": "2026-12-05T07:34:55.095Z",
+      "waitedSinceSource": "confirmed",
+      "status": "waiting"
+    },
+    {
+      "company": "Apple",
+      "role": "Software Engineer, Applied ML Connected Experiences, Sensing & Connectivity",
+      "link": "https://jobs.apple.com/en-us/details/200697971-3543/software-engineer-applied-ml-connected-experiences-sensing-connectivity?team=SFTWR",
+      "location": "San Diego",
+      "country": "USA",
+      "waitedSince": "2026-12-05T07:34:55.095Z",
+      "waitedSinceSource": "confirmed",
+      "status": "waiting"
+    },
+    {
+      "company": "Apple",
+      "role": "Incubation Software Engineer - Proactive",
+      "link": "https://jobs.apple.com/en-us/details/200698026-0836/incubation-software-engineer-proactive?team=SFTWR",
+      "location": "Cupertino",
+      "country": "USA",
+      "waitedSince": "2026-12-05T07:34:55.095Z",
+      "waitedSinceSource": "confirmed",
+      "status": "waiting"
+    },
+    {
+      "company": "Capitalone",
+      "role": "Data Engineer 4, Auto Data Platforms",
+      "link": "https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/Plano-TX/Data-Engineer-4--Auto-Data-Platforms_R1005583-1",
+      "location": "Plano, TX",
+      "country": "USA",
+      "waitedSince": "2026-12-05T07:34:55.095Z",
+      "waitedSinceSource": "confirmed",
+      "status": "waiting"
+    },
+    {
+      "company": "Capitalone",
+      "role": "Full Stack Engineer 5, Debit (Global Payment Network)",
+      "link": "https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/Riverwoods-IL/Full-Stack-Engineer-5--Debit--Global-Payment-Network-_R1006881-1",
+      "location": "3 Locations",
+      "country": "Unsure",
+      "waitedSince": "2026-12-05T07:34:55.096Z",
+      "waitedSinceSource": "confirmed",
+      "status": "waiting"
+    },
+    {
+      "company": "Capitalone",
+      "role": "Full-stack Engineer 4",
+      "link": "https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/Plano-TX/Full-stack-Engineer-4_R1006933-2",
+      "location": "Plano, TX",
+      "country": "USA",
+      "waitedSince": "2026-12-05T07:34:55.096Z",
+      "waitedSinceSource": "confirmed",
+      "status": "waiting"
+    },
+    {
+      "company": "Cisco",
+      "role": "Information Security Engineer – Atlassian Cloud",
+      "link": "https://careers.cisco.com/global/en/job/2032662?ph_id=2032662",
+      "location": "Richfield, Ohio, United States of America",
+      "country": "USA",
+      "waitedSince": "2026-12-05T07:34:55.096Z",
+      "waitedSinceSource": "confirmed",
+      "status": "waiting"
+    },
+    {
+      "company": "DoorDash USA",
+      "role": "Software Engineer, Compute",
+      "link": "https://job-boards.greenhouse.io/doordashusa/jobs/8448683",
+      "location": "San Francisco, CA; Seattle, WA",
+      "country": "USA",
+      "waitedSince": "2026-12-05T07:34:55.096Z",
+      "waitedSinceSource": "confirmed",
+      "status": "waiting"
+    },
+    {
+      "company": "L3harris",
+      "role": "Specialist, Software Engineering (C/C++)",
+      "link": "https://careers.l3harris.com/job/herndon/specialist-software-engineering-c-c/4832/104196599728",
+      "location": "Herndon, VA",
+      "country": "USA",
+      "waitedSince": "2026-12-05T07:34:55.096Z",
+      "waitedSinceSource": "confirmed",
+      "status": "waiting"
+    },
+    {
+      "company": "L3Harris",
+      "role": "Specialist, Software Engineering (C/C++)",
+      "link": "https://jobs.l3harris.com/job/Herndon-Specialist%2C-Software-Engineering-%28CC%2B%2B%29-VA-20171/1456200200/",
+      "location": "Herndon, VA, US, 20171",
+      "country": "USA",
+      "waitedSince": "2026-12-05T07:34:55.097Z",
+      "waitedSinceSource": "confirmed",
+      "status": "waiting"
+    },
+    {
+      "company": "Netflix",
+      "role": "Distributed Systems Engineer (L5) - Traffic & Capacity",
+      "link": "https://explore.jobs.netflix.net/careers/job/790319460010",
+      "location": "Seattle,Washington,United States of America",
+      "country": "USA",
+      "waitedSince": "2026-12-05T07:34:55.097Z",
+      "waitedSinceSource": "confirmed",
+      "status": "waiting"
+    },
+    {
+      "company": "Noblis",
+      "role": "Software Load Plan Developer",
+      "link": "https://careers.noblis.org/jobs/28149?icims=1",
+      "location": "Newport, Rhode Island; Groton, Connecticut",
+      "country": "USA",
+      "waitedSince": "2026-12-05T07:34:55.097Z",
+      "waitedSinceSource": "confirmed",
+      "status": "waiting"
+    },
+    {
+      "company": "Paypal",
+      "role": "Software Engineer, Backend Python",
+      "link": "https://paypal.eightfold.ai/careers/job/274923559018?domain=paypal.com&8fold_id=274923559018",
+      "location": "Austin, Texas, United States of America, New York City, New York, United States of America",
+      "country": "USA",
+      "waitedSince": "2026-12-05T07:34:55.097Z",
+      "waitedSinceSource": "confirmed",
+      "status": "waiting"
+    },
+    {
+      "company": "Paypal",
+      "role": "Sr Software Engineer, Backend Python",
+      "link": "https://paypal.eightfold.ai/careers/job/274923559040?domain=paypal.com&8fold_id=274923559040",
+      "location": "Austin, Texas, United States of America, New York City, New York, United States of America",
+      "country": "USA",
+      "waitedSince": "2026-12-05T07:34:55.097Z",
+      "waitedSinceSource": "confirmed",
+      "status": "waiting"
+    },
+    {
+      "company": "Paypal",
+      "role": "Software Engineer, Backend Python",
+      "link": "https://paypal.eightfold.ai/careers/job/274923559065?domain=paypal.com&8fold_id=274923559065",
+      "location": "Austin, Texas, United States of America",
+      "country": "USA",
+      "waitedSince": "2026-12-05T07:34:55.098Z",
+      "waitedSinceSource": "confirmed",
+      "status": "waiting"
+    },
+    {
+      "company": "Salesforce",
+      "role": "Software Engineering LMTS",
+      "link": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/California---San-Francisco/Software-Engineering-LMTS_JR370010",
+      "location": "2 Locations",
+      "country": "Unsure",
+      "waitedSince": "2026-12-05T07:34:55.098Z",
+      "waitedSinceSource": "confirmed",
+      "status": "waiting"
+    },
+    {
+      "company": "Salesforce",
+      "role": "Software Engineering PMTS",
+      "link": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/Washington---Bellevue/Software-Engineering-PMTS_JR369665",
+      "location": "2 Locations",
+      "country": "Unsure",
+      "waitedSince": "2026-12-05T07:34:55.098Z",
+      "waitedSinceSource": "confirmed",
+      "status": "waiting"
+    },
+    {
+      "company": "Salesforce",
+      "role": "Software Engineering MTS",
+      "link": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/California---San-Francisco/Software-Engineering-MTS_JR370331",
+      "location": "California - San Francisco",
+      "country": "USA",
+      "waitedSince": "2026-12-05T07:34:55.099Z",
+      "waitedSinceSource": "confirmed",
+      "status": "waiting"
+    },
+    {
+      "company": "Salesforce",
+      "role": "Software Engineer: Customer Centric Engineering",
+      "link": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/California---San-Francisco/Software-Engineer--Customer-Centric-Engineering_JR368681",
+      "location": "4 Locations",
+      "country": "Unsure",
+      "waitedSince": "2026-12-05T07:34:55.099Z",
+      "waitedSinceSource": "confirmed",
+      "status": "waiting"
+    },
+    {
+      "company": "Starfish-space-inc",
+      "role": "Experienced Software Engineer",
+      "link": "https://jobs.ashbyhq.com/starfish-space-inc/fb0c28e5-abd5-462e-918c-5224f87695bc",
+      "location": "Tukwila, Washington",
+      "country": "USA",
+      "waitedSince": "2026-12-05T07:34:55.099Z",
+      "waitedSinceSource": "confirmed",
+      "status": "waiting"
+    },
+    {
+      "company": "Tandemdiabetes",
+      "role": "Software Test Engineer I (Systems Test)",
+      "link": "https://tandemdiabetes.wd12.myworkdayjobs.com/tandemdiabetes/job/California---High-Bluff/Software-Test-Engineer-I--Systems-Test-_JR101675-1",
+      "location": "California - High Bluff",
+      "country": "USA",
+      "waitedSince": "2026-12-05T07:34:55.100Z",
+      "waitedSinceSource": "confirmed",
+      "status": "waiting"
+    },
+    {
+      "company": "Unitedhealthgroup",
+      "role": "Software Engineer",
+      "link": "https://careers.unitedhealthgroup.com/job/basking-ridge/software-engineer/34088/104194522160",
+      "location": "Basking Ridge, New Jersey",
+      "country": "USA",
+      "waitedSince": "2026-12-05T07:34:55.100Z",
+      "waitedSinceSource": "confirmed",
+      "status": "waiting"
+    },
+    {
+      "company": "Warp",
+      "role": "Software Engineer, Enterprise Security",
+      "link": "https://job-boards.greenhouse.io/warp/jobs/6163780004",
+      "location": "Remote within US & Canada",
+      "country": "Unsure",
+      "waitedSince": "2026-12-05T07:34:55.100Z",
       "waitedSinceSource": "confirmed",
       "status": "waiting"
     }
