@@ -3378,6 +3378,18 @@
               "desc": "Too Many Requests"
             }
           }
+        },
+        {
+          "id": "self:28283529-00fc-4022-8e7a-e2cf07c198c6",
+          "at": "2026-12-05T19:22:57.205Z",
+          "round": 0,
+          "failure": {
+            "stage": "fetch",
+            "error": {
+              "code": 429,
+              "desc": "Too Many Requests"
+            }
+          }
         }
       ]
     },
@@ -3394,6 +3406,18 @@
         {
           "id": "self:adf5f0f9-7844-4f2f-a961-ea16260722df",
           "at": "2026-12-05T15:06:45.609Z",
+          "round": 0,
+          "failure": {
+            "stage": "fetch",
+            "error": {
+              "code": 429,
+              "desc": "Too Many Requests"
+            }
+          }
+        },
+        {
+          "id": "self:b933e9f3-cd09-45a7-a217-ad2078f1a714",
+          "at": "2026-12-05T19:22:57.205Z",
           "round": 0,
           "failure": {
             "stage": "fetch",
@@ -3426,22 +3450,10 @@
               "desc": "Too Many Requests"
             }
           }
-        }
-      ]
-    },
-    {
-      "company": "Upbound",
-      "role": "AI & Analytics Engineer",
-      "link": "https://upbound.wd501.myworkdayjobs.com/Upbound/job/Headquarters---Field-Support-Center/AI---Analytics-Engineer_R-100887",
-      "location": "Headquarters - Field Support Center",
-      "country": "Unsure",
-      "waitedSince": "2026-12-02T05:43:38.571Z",
-      "waitedSinceSource": "confirmed",
-      "status": "waiting",
-      "attempts": [
+        },
         {
-          "id": "self:baf4691e-0a95-4660-912a-02375236c9e2",
-          "at": "2026-12-05T15:06:45.609Z",
+          "id": "self:adc9db77-0cd0-4c72-bda0-8cad7d449fc7",
+          "at": "2026-12-05T19:22:57.205Z",
           "round": 0,
           "failure": {
             "stage": "fetch",
