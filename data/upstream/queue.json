@@ -1,5 +1,5 @@
 {
-  "commit": "ab54218d87c1b5ee21cffcb5a66a287328b91d11",
+  "commit": null,
   "jobs": [
     {
       "company": "Corebridgefinancial",
@@ -3422,6 +3422,36 @@
       "location": "Austin, TX",
       "country": "USA",
       "waitedSince": "2026-12-04T21:45:40.061Z",
+      "waitedSinceSource": "confirmed",
+      "status": "waiting"
+    },
+    {
+      "company": "Mead & Hunt",
+      "role": "Junior Automation & AI Solutions Developer 🛂",
+      "link": "https://careers.meadhunt.com/jobs/7475?icims=1&lang=en-us",
+      "location": "Milwaukee, WI",
+      "country": "USA",
+      "waitedSince": "2026-12-05T03:15:16.564Z",
+      "waitedSinceSource": "confirmed",
+      "status": "waiting"
+    },
+    {
+      "company": "Global Lending Services",
+      "role": "Data Developer",
+      "link": "https://jobs.lever.co/glsllc/29f103bb-e60d-44dc-905d-d08b64b931a0",
+      "location": "Greenville, SC",
+      "country": "USA",
+      "waitedSince": "2026-12-05T03:15:16.565Z",
+      "waitedSinceSource": "confirmed",
+      "status": "waiting"
+    },
+    {
+      "company": "H-E-B",
+      "role": "Software Engineer 1",
+      "link": "https://recruiting-gateway-heb.icims.com/jobs/238089/job?mobile=true&needsRedirect=false",
+      "location": "Austin, TXSan Antonio, TX",
+      "country": "USA",
+      "waitedSince": "2026-12-05T03:15:16.566Z",
       "waitedSinceSource": "confirmed",
       "status": "waiting"
     }
