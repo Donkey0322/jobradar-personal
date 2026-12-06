@@ -1,5 +1,5 @@
 {
-  "commit": "ed760bfa34ba43691b89d5dedcb33ce3d4f1e0be",
+  "commit": "8d568c165a0044f38dc41099100b4229258a9b0e",
   "jobs": [
     {
       "company": "Corebridgefinancial",
@@ -3534,7 +3534,7 @@
       "country": "USA",
       "waitedSince": "2026-12-02T21:28:22.612Z",
       "waitedSinceSource": "confirmed",
-      "status": "waiting",
+      "status": "failed",
       "attempts": [
         {
           "id": "self:de09c62d-96d6-41fa-a149-65d763fbe87b",
@@ -3545,6 +3545,19 @@
             "error": {
               "code": 429,
               "desc": "Too Many Requests"
+            }
+          }
+        },
+        {
+          "id": "self:76db94d0-bef2-4389-840e-f02b2b9a222f",
+          "at": "2026-12-06T01:46:32.369Z",
+          "round": 0,
+          "failure": {
+            "stage": "fetch",
+            "error": {
+              "code": 404,
+              "desc": "No data in response",
+              "failure": "closed"
             }
           }
         }
