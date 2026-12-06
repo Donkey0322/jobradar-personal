@@ -3584,6 +3584,18 @@
               "desc": "Too Many Requests"
             }
           }
+        },
+        {
+          "id": "self:774a0aef-afdf-4456-9ad6-a2841e84fc5b",
+          "at": "2026-12-06T21:35:30.231Z",
+          "round": 0,
+          "failure": {
+            "stage": "fetch",
+            "error": {
+              "code": 429,
+              "desc": "Too Many Requests"
+            }
+          }
         }
       ]
     },
