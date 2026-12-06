@@ -3571,7 +3571,21 @@
       "country": "USA",
       "waitedSince": "2026-12-03T16:11:58.961Z",
       "waitedSinceSource": "confirmed",
-      "status": "waiting"
+      "status": "waiting",
+      "attempts": [
+        {
+          "id": "self:84e5f333-07c5-4f49-8d9c-ce10a23253e1",
+          "at": "2026-12-06T19:22:38.796Z",
+          "round": 0,
+          "failure": {
+            "stage": "fetch",
+            "error": {
+              "code": 429,
+              "desc": "Too Many Requests"
+            }
+          }
+        }
+      ]
     },
     {
       "company": "DataVisor",
@@ -3581,7 +3595,22 @@
       "country": "USA",
       "waitedSince": "2026-12-03T16:11:58.961Z",
       "waitedSinceSource": "confirmed",
-      "status": "waiting"
+      "status": "failed",
+      "attempts": [
+        {
+          "id": "self:cf46471c-893c-460f-8b4c-712f6af6ce2c",
+          "at": "2026-12-06T19:22:38.796Z",
+          "round": 0,
+          "failure": {
+            "stage": "fetch",
+            "error": {
+              "code": 404,
+              "desc": "No data in response",
+              "failure": "closed"
+            }
+          }
+        }
+      ]
     },
     {
       "company": "Apply.workable.com",
