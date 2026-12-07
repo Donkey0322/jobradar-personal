@@ -3682,6 +3682,18 @@
               "desc": "Too Many Requests"
             }
           }
+        },
+        {
+          "id": "self:1ec25e51-8bb1-481e-8dd5-51e074c64f03",
+          "at": "2026-12-07T02:52:06.676Z",
+          "round": 0,
+          "failure": {
+            "stage": "fetch",
+            "error": {
+              "code": 429,
+              "desc": "Too Many Requests"
+            }
+          }
         }
       ]
     },
@@ -3698,6 +3710,18 @@
         {
           "id": "self:a608b4c3-4396-493d-a623-391f787bbe5c",
           "at": "2026-12-07T01:57:29.861Z",
+          "round": 0,
+          "failure": {
+            "stage": "fetch",
+            "error": {
+              "code": 429,
+              "desc": "Too Many Requests"
+            }
+          }
+        },
+        {
+          "id": "self:1b11c3ef-ac3e-4453-a463-8aea1da6021b",
+          "at": "2026-12-07T02:52:06.676Z",
           "round": 0,
           "failure": {
             "stage": "fetch",
@@ -3730,6 +3754,18 @@
               "desc": "Too Many Requests"
             }
           }
+        },
+        {
+          "id": "self:667a2c6d-8b1b-4875-97fb-839faa86a0cd",
+          "at": "2026-12-07T02:52:06.676Z",
+          "round": 0,
+          "failure": {
+            "stage": "fetch",
+            "error": {
+              "code": 429,
+              "desc": "Too Many Requests"
+            }
+          }
         }
       ]
     },
@@ -3741,17 +3777,21 @@
       "country": "USA",
       "waitedSince": "2026-12-04T01:01:27.929Z",
       "waitedSinceSource": "confirmed",
-      "status": "waiting"
-    },
-    {
-      "company": "Crowe",
-      "role": "AI Platform Engineer",
-      "link": "https://careers.crowe.com/us/en/job/R-52743?ph_id=R-52743",
-      "location": "Chicago, Illinois, United States of America",
-      "country": "USA",
-      "waitedSince": "2026-12-04T01:01:27.936Z",
-      "waitedSinceSource": "confirmed",
-      "status": "waiting"
+      "status": "waiting",
+      "attempts": [
+        {
+          "id": "self:5b095c3a-7fca-4fa9-ab0c-973c1f753322",
+          "at": "2026-12-07T02:52:06.676Z",
+          "round": 0,
+          "failure": {
+            "stage": "fetch",
+            "error": {
+              "code": 429,
+              "desc": "Too Many Requests"
+            }
+          }
+        }
+      ]
     },
     {
       "company": "The MITRE Corporation",
