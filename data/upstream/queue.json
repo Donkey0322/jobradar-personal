@@ -1,5 +1,5 @@
 {
-  "commit": "8d568c165a0044f38dc41099100b4229258a9b0e",
+  "commit": null,
   "jobs": [
     {
       "company": "Corebridgefinancial",
@@ -3851,6 +3851,18 @@
               "desc": "Too Many Requests"
             }
           }
+        },
+        {
+          "id": "self:a63de6c3-99c6-41e4-bd77-a7467d63b834",
+          "at": "2026-12-07T18:17:53.177Z",
+          "round": 0,
+          "failure": {
+            "stage": "fetch",
+            "error": {
+              "code": 429,
+              "desc": "Too Many Requests"
+            }
+          }
         }
       ]
     },
@@ -3867,6 +3879,18 @@
         {
           "id": "self:e9e022a7-4d2a-4833-8292-eb74fba80130",
           "at": "2026-12-07T11:42:59.539Z",
+          "round": 0,
+          "failure": {
+            "stage": "fetch",
+            "error": {
+              "code": 429,
+              "desc": "Too Many Requests"
+            }
+          }
+        },
+        {
+          "id": "self:2e17e6ec-7486-4d11-b553-465fe8625b00",
+          "at": "2026-12-07T18:17:53.177Z",
           "round": 0,
           "failure": {
             "stage": "fetch",
@@ -3899,6 +3923,18 @@
               "desc": "Too Many Requests"
             }
           }
+        },
+        {
+          "id": "self:b8402529-3bf8-4e1e-8bed-a6f7ad9f00eb",
+          "at": "2026-12-07T18:17:53.177Z",
+          "round": 0,
+          "failure": {
+            "stage": "fetch",
+            "error": {
+              "code": 429,
+              "desc": "Too Many Requests"
+            }
+          }
         }
       ]
     },
@@ -3909,6 +3945,16 @@
       "location": "Austin, TX",
       "country": "USA",
       "waitedSince": "2026-12-04T21:45:40.061Z",
+      "waitedSinceSource": "confirmed",
+      "status": "waiting"
+    },
+    {
+      "company": "CACI",
+      "role": "Early Career Spacecraft Data Services Web Software Developer",
+      "link": "https://caci.wd1.myworkdayjobs.com/external/job/Houston-TX-US/Early-Career-NASA-Spacecraft-Data-Services-Web-Software-Developer_335816",
+      "location": "Houston, TX",
+      "country": "USA",
+      "waitedSince": "2026-12-07T18:17:57.415Z",
       "waitedSinceSource": "confirmed",
       "status": "waiting"
     }
