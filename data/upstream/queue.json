@@ -3669,7 +3669,7 @@
       "country": "USA",
       "waitedSince": "2026-12-04T01:01:27.926Z",
       "waitedSinceSource": "confirmed",
-      "status": "waiting",
+      "status": "failed",
       "attempts": [
         {
           "id": "self:a31e2c79-456b-4e48-b498-b3193d90e711",
@@ -3694,6 +3694,18 @@
               "desc": "Too Many Requests"
             }
           }
+        },
+        {
+          "id": "self:afa1d86b-a709-4046-be00-f8e9edd345ba",
+          "at": "2026-12-07T05:54:13.005Z",
+          "round": 0,
+          "failure": {
+            "stage": "fetch",
+            "error": {
+              "code": 429,
+              "desc": "Too Many Requests"
+            }
+          }
         }
       ]
     },
@@ -3705,7 +3717,7 @@
       "country": "USA",
       "waitedSince": "2026-12-04T01:01:27.926Z",
       "waitedSinceSource": "confirmed",
-      "status": "waiting",
+      "status": "failed",
       "attempts": [
         {
           "id": "self:a608b4c3-4396-493d-a623-391f787bbe5c",
@@ -3730,6 +3742,18 @@
               "desc": "Too Many Requests"
             }
           }
+        },
+        {
+          "id": "self:ce659d42-8969-4fb5-ade4-4fe8a4426bc9",
+          "at": "2026-12-07T05:54:13.005Z",
+          "round": 0,
+          "failure": {
+            "stage": "fetch",
+            "error": {
+              "code": 429,
+              "desc": "Too Many Requests"
+            }
+          }
         }
       ]
     },
@@ -3741,7 +3765,7 @@
       "country": "USA",
       "waitedSince": "2026-12-04T01:01:27.928Z",
       "waitedSinceSource": "confirmed",
-      "status": "waiting",
+      "status": "failed",
       "attempts": [
         {
           "id": "self:e4217575-7d45-4354-a1a1-4ce8255690a1",
@@ -3766,22 +3790,10 @@
               "desc": "Too Many Requests"
             }
           }
-        }
-      ]
-    },
-    {
-      "company": "Caci",
-      "role": "DHS HSI – Data Analyst",
-      "link": "https://caci.wd1.myworkdayjobs.com/External/job/Washington-DC-US/DHS-HSI---Data-Analyst_335588",
-      "location": "Washington, DC, US",
-      "country": "USA",
-      "waitedSince": "2026-12-04T01:01:27.929Z",
-      "waitedSinceSource": "confirmed",
-      "status": "waiting",
-      "attempts": [
+        },
         {
-          "id": "self:5b095c3a-7fca-4fa9-ab0c-973c1f753322",
-          "at": "2026-12-07T02:52:06.676Z",
+          "id": "self:3f9abc5a-12b4-42b8-a6fc-f4271aed599a",
+          "at": "2026-12-07T05:54:13.005Z",
           "round": 0,
           "failure": {
             "stage": "fetch",
@@ -3801,7 +3813,22 @@
       "country": "USA",
       "waitedSince": "2026-12-04T01:01:27.938Z",
       "waitedSinceSource": "confirmed",
-      "status": "waiting"
+      "status": "failed",
+      "attempts": [
+        {
+          "id": "self:e1912243-aae1-41ed-b2af-2867dc43de1a",
+          "at": "2026-12-07T05:54:13.005Z",
+          "round": 0,
+          "failure": {
+            "stage": "fetch",
+            "error": {
+              "code": 404,
+              "desc": "No data in response",
+              "failure": "closed"
+            }
+          }
+        }
+      ]
     },
     {
       "company": "Jj",
