@@ -3831,16 +3831,6 @@
       ]
     },
     {
-      "company": "Jj",
-      "role": "Sr AI Engineer",
-      "link": "https://jj.wd5.myworkdayjobs.com/JJ/job/Titusville-New-Jersey-United-States-of-America/Sr-AI-Engineer_R-114625-1",
-      "location": "2 Locations",
-      "country": "Unsure",
-      "waitedSince": "2026-12-04T01:01:27.959Z",
-      "waitedSinceSource": "confirmed",
-      "status": "waiting"
-    },
-    {
       "company": "Cai",
       "role": "Data Engineer",
       "link": "https://cai.wd5.myworkdayjobs.com/computer_aid/job/PA-CLIENT-STATE/Data-Engineer_R9079",
@@ -3848,7 +3838,21 @@
       "country": "USA",
       "waitedSince": "2026-12-04T07:10:16.630Z",
       "waitedSinceSource": "confirmed",
-      "status": "waiting"
+      "status": "waiting",
+      "attempts": [
+        {
+          "id": "self:6f4562d4-3353-4235-8740-1396d8c6565f",
+          "at": "2026-12-07T11:42:59.539Z",
+          "round": 0,
+          "failure": {
+            "stage": "fetch",
+            "error": {
+              "code": 429,
+              "desc": "Too Many Requests"
+            }
+          }
+        }
+      ]
     },
     {
       "company": "Wgu",
@@ -3858,7 +3862,21 @@
       "country": "USA",
       "waitedSince": "2026-12-04T07:10:16.635Z",
       "waitedSinceSource": "confirmed",
-      "status": "waiting"
+      "status": "waiting",
+      "attempts": [
+        {
+          "id": "self:e9e022a7-4d2a-4833-8292-eb74fba80130",
+          "at": "2026-12-07T11:42:59.539Z",
+          "round": 0,
+          "failure": {
+            "stage": "fetch",
+            "error": {
+              "code": 429,
+              "desc": "Too Many Requests"
+            }
+          }
+        }
+      ]
     },
     {
       "company": "Wgu",
@@ -3868,7 +3886,21 @@
       "country": "USA",
       "waitedSince": "2026-12-04T07:10:16.636Z",
       "waitedSinceSource": "confirmed",
-      "status": "waiting"
+      "status": "waiting",
+      "attempts": [
+        {
+          "id": "self:ecba4b17-bdd0-4e35-b118-01c17b3ac271",
+          "at": "2026-12-07T11:42:59.539Z",
+          "round": 0,
+          "failure": {
+            "stage": "fetch",
+            "error": {
+              "code": 429,
+              "desc": "Too Many Requests"
+            }
+          }
+        }
+      ]
     },
     {
       "company": "Visa",
