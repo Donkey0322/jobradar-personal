@@ -3571,7 +3571,7 @@
       "country": "USA",
       "waitedSince": "2026-12-03T16:11:58.961Z",
       "waitedSinceSource": "confirmed",
-      "status": "waiting",
+      "status": "failed",
       "attempts": [
         {
           "id": "self:84e5f333-07c5-4f49-8d9c-ce10a23253e1",
@@ -3588,6 +3588,18 @@
         {
           "id": "self:774a0aef-afdf-4456-9ad6-a2841e84fc5b",
           "at": "2026-12-06T21:35:30.231Z",
+          "round": 0,
+          "failure": {
+            "stage": "fetch",
+            "error": {
+              "code": 429,
+              "desc": "Too Many Requests"
+            }
+          }
+        },
+        {
+          "id": "self:8694bf23-067c-4794-8260-6296966512ee",
+          "at": "2026-12-07T01:57:29.861Z",
           "round": 0,
           "failure": {
             "stage": "fetch",
@@ -3632,7 +3644,22 @@
       "country": "Remote",
       "waitedSince": "2026-12-03T23:26:49.297Z",
       "waitedSinceSource": "confirmed",
-      "status": "waiting"
+      "status": "failed",
+      "attempts": [
+        {
+          "id": "self:94c0d29f-8cf9-4187-813e-8dc7b2d72241",
+          "at": "2026-12-07T01:57:29.861Z",
+          "round": 0,
+          "failure": {
+            "stage": "fetch",
+            "error": {
+              "code": 404,
+              "desc": "No data in response",
+              "failure": "closed"
+            }
+          }
+        }
+      ]
     },
     {
       "company": "Caci",
@@ -3642,7 +3669,21 @@
       "country": "USA",
       "waitedSince": "2026-12-04T01:01:27.926Z",
       "waitedSinceSource": "confirmed",
-      "status": "waiting"
+      "status": "waiting",
+      "attempts": [
+        {
+          "id": "self:a31e2c79-456b-4e48-b498-b3193d90e711",
+          "at": "2026-12-07T01:57:29.861Z",
+          "round": 0,
+          "failure": {
+            "stage": "fetch",
+            "error": {
+              "code": 429,
+              "desc": "Too Many Requests"
+            }
+          }
+        }
+      ]
     },
     {
       "company": "Caci",
@@ -3652,7 +3693,21 @@
       "country": "USA",
       "waitedSince": "2026-12-04T01:01:27.926Z",
       "waitedSinceSource": "confirmed",
-      "status": "waiting"
+      "status": "waiting",
+      "attempts": [
+        {
+          "id": "self:a608b4c3-4396-493d-a623-391f787bbe5c",
+          "at": "2026-12-07T01:57:29.861Z",
+          "round": 0,
+          "failure": {
+            "stage": "fetch",
+            "error": {
+              "code": 429,
+              "desc": "Too Many Requests"
+            }
+          }
+        }
+      ]
     },
     {
       "company": "Caci",
@@ -3662,7 +3717,21 @@
       "country": "USA",
       "waitedSince": "2026-12-04T01:01:27.928Z",
       "waitedSinceSource": "confirmed",
-      "status": "waiting"
+      "status": "waiting",
+      "attempts": [
+        {
+          "id": "self:e4217575-7d45-4354-a1a1-4ce8255690a1",
+          "at": "2026-12-07T01:57:29.861Z",
+          "round": 0,
+          "failure": {
+            "stage": "fetch",
+            "error": {
+              "code": 429,
+              "desc": "Too Many Requests"
+            }
+          }
+        }
+      ]
     },
     {
       "company": "Caci",
