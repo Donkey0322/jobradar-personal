@@ -1,1 +1,37 @@
-[]
+[
+  {
+    "name": "batches/c1bq39fsif26ds4sg4obf0ene46wddlnfbil",
+    "submittedAt": "2026-12-08T07:09:01.436Z",
+    "phase": "screen",
+    "jobs": [
+      {
+        "company": "DRW",
+        "role": "Software Engineer (Commodities Data Engineering)",
+        "link": "https://job-boards.greenhouse.io/drweng/jobs/8461535",
+        "location": "Singapore",
+        "country": "Singapore"
+      },
+      {
+        "company": "Micron",
+        "role": "AUTOMATION AI ENGINEER",
+        "link": "https://micron.eightfold.ai/careers/job/45934922?domain=micron.com&8fold_id=45934922",
+        "location": "Taichung City, Taichung City, Taiwan",
+        "country": "Taiwan"
+      },
+      {
+        "company": "Micron",
+        "role": "IT System Engineer (Server and Virtualization)",
+        "link": "https://micron.eightfold.ai/careers/job/45934958?domain=micron.com&8fold_id=45934958",
+        "location": "Miaoli County, Miaoli County, Taiwan",
+        "country": "Taiwan"
+      },
+      {
+        "company": "Zurich Insurance Company Ltd.",
+        "role": "Associate AI Engineer",
+        "link": "https://www.careers.zurich.com/job/Singapore-Associate-AI-Engineer/1379500257/",
+        "location": "Singapore, SG",
+        "country": "Singapore"
+      }
+    ]
+  }
+]
