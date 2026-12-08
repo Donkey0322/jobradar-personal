@@ -1,5 +1,5 @@
 {
-  "commit": "3b55528828b6ca64185841611f2ef12a76933367",
+  "commit": null,
   "jobs": [
     {
       "company": "Corebridgefinancial",
@@ -3995,6 +3995,18 @@
               "desc": "Too Many Requests"
             }
           }
+        },
+        {
+          "id": "self:69058b4d-8493-4cc8-ad07-ef2f1505abab",
+          "at": "2026-12-08T03:17:15.628Z",
+          "round": 0,
+          "failure": {
+            "stage": "fetch",
+            "error": {
+              "code": 429,
+              "desc": "Too Many Requests"
+            }
+          }
         }
       ]
     },
@@ -4055,6 +4067,46 @@
       "location": "Glasgow, UK (ZUK118)",
       "country": "Unsure",
       "waitedSince": "2026-12-07T20:46:26.119Z",
+      "waitedSinceSource": "confirmed",
+      "status": "waiting"
+    },
+    {
+      "company": "Paypal",
+      "role": "Software Engineer - Android",
+      "link": "https://paypal.eightfold.ai/careers/job/274923558935",
+      "location": "San Jose, CA</br>New York, NY",
+      "country": "USA",
+      "waitedSince": "2026-12-08T03:17:20.411Z",
+      "waitedSinceSource": "confirmed",
+      "status": "waiting"
+    },
+    {
+      "company": "Purestorage",
+      "role": "Software Engineer - Hyperscale CI and Testfleet Support",
+      "link": "https://job-boards.greenhouse.io/purestorage/jobs/8442717",
+      "location": "Santa Clara, CA",
+      "country": "USA",
+      "waitedSince": "2026-12-08T03:17:20.411Z",
+      "waitedSinceSource": "confirmed",
+      "status": "waiting"
+    },
+    {
+      "company": "Armstrong World Industries",
+      "role": "Junior Data Analyst",
+      "link": "https://jobs.armstrong.com/job/Lancaster-Junior-Data-Analyst-Job-PA-17603/1456600300/?ats=successfactors",
+      "location": "Lancaster, PA",
+      "country": "USA",
+      "waitedSince": "2026-12-08T03:17:20.412Z",
+      "waitedSinceSource": "confirmed",
+      "status": "waiting"
+    },
+    {
+      "company": "Affirm",
+      "role": "Software Engineer 1 - Backend - Edge Traffic",
+      "link": "https://job-boards.greenhouse.io/affirm/jobs/8208526003",
+      "location": "Remote in Canada",
+      "country": "Canada",
+      "waitedSince": "2026-12-08T03:17:20.412Z",
       "waitedSinceSource": "confirmed",
       "status": "waiting"
     }
