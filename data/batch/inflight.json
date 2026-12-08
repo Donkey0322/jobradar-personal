@@ -1,1 +1,30 @@
-[]
+[
+  {
+    "name": "batches/wx9bcaxvopk90dvzk9xodfpllo9qqzjjxvu9",
+    "submittedAt": "2026-12-08T10:52:52.129Z",
+    "phase": "screen",
+    "jobs": [
+      {
+        "company": "American Express",
+        "role": "Analyst - Data Science",
+        "link": "https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26017682",
+        "location": "Singapore",
+        "country": "Singapore"
+      },
+      {
+        "company": "Google",
+        "role": "Product Quality Engineer, Glasses System, XR",
+        "link": "https://www.google.com/about/careers/applications/jobs/results/104434270092567238-product-quality-engineer-glasses-system-xr?sort_by=date&page=1",
+        "location": "New Taipei, Banqiao District, New Taipei City, Taiwan",
+        "country": "Taiwan"
+      },
+      {
+        "company": "Zurich Insurance Company Ltd.",
+        "role": "Full Stack Engineer",
+        "link": "https://www.careers.zurich.com/job/Singapore-Full-Stack-Engineer/1379521957/",
+        "location": "Singapore, SG",
+        "country": "Singapore"
+      }
+    ]
+  }
+]
