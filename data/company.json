@@ -4498,6 +4498,7 @@
       "https://amazon.jobs/en/jobs/10623227",
       "https://amazon.jobs/en/jobs/10623229",
       "https://amazon.jobs/en/jobs/10623232",
+      "https://amazon.jobs/en/jobs/10623252",
       "https://amazon.jobs/en/jobs/10623362",
       "https://amazon.jobs/en/jobs/10623719",
       "https://amazon.jobs/en/jobs/2893777",
@@ -5017,7 +5018,8 @@
     "page": "https://boards-api.greenhouse.io/v1/boards/amperesand/jobs",
     "urls": [
       "https://job-boards.greenhouse.io/amperesand/jobs/4409254009",
-      "https://job-boards.greenhouse.io/amperesand/jobs/4465899009"
+      "https://job-boards.greenhouse.io/amperesand/jobs/4465899009",
+      "https://job-boards.greenhouse.io/amperesand/jobs/4541145009"
     ]
   },
   {
@@ -7211,7 +7213,8 @@
       "https://jobs.apple.com/en-us/details/200698235-3543/software-engineer-production-systems?team=SFTWR",
       "https://jobs.apple.com/en-us/details/200698281-0836/systems-power-engineer?team=SFTWR",
       "https://jobs.apple.com/en-us/details/200698281-3543/systems-power-engineer?team=SFTWR",
-      "https://jobs.apple.com/en-us/details/200698329-1292/privacy-preserving-machine-learning-researcher?team=MLAI"
+      "https://jobs.apple.com/en-us/details/200698329-1292/privacy-preserving-machine-learning-researcher?team=MLAI",
+      "https://jobs.apple.com/en-us/details/200698377-0836/machine-learning-engineer-proactive?team=MLAI"
     ]
   },
   {
@@ -12092,6 +12095,7 @@
       "https://bostonscientific.eightfold.ai/careers/job/563602813286451?domain=bostonscientific.com&8fold_id=563602813286451",
       "https://bostonscientific.eightfold.ai/careers/job/563602813407938?domain=bostonscientific.com&8fold_id=563602813407938",
       "https://bostonscientific.eightfold.ai/careers/job/563602813518238?domain=bostonscientific.com&8fold_id=563602813518238",
+      "https://bostonscientific.eightfold.ai/careers/job/563602813542891?domain=bostonscientific.com&8fold_id=563602813542891",
       "https://bostonscientific.eightfold.ai/careers/job/563602813547675?domain=bostonscientific.com&8fold_id=563602813547675",
       "https://bostonscientific.eightfold.ai/careers/job/563602813563514?domain=bostonscientific.com&8fold_id=563602813563514",
       "https://bostonscientific.eightfold.ai/careers/job/563602813567960?domain=bostonscientific.com&8fold_id=563602813567960",
@@ -13462,6 +13466,7 @@
       "https://searchcareers.caci.com/careers/job/1443154952681?domain=caci.com&8fold_id=1443154952681",
       "https://searchcareers.caci.com/careers/job/1443154953690?domain=caci.com&8fold_id=1443154953690",
       "https://searchcareers.caci.com/careers/job/1443154955753?domain=caci.com&8fold_id=1443154955753",
+      "https://searchcareers.caci.com/careers/job/1443154978814?domain=caci.com&8fold_id=1443154978814",
       "https://searchcareers.caci.com/careers/job/1443154980298?domain=caci.com&8fold_id=1443154980298"
     ]
   },
@@ -15250,7 +15255,9 @@
       "https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/Plano-TX/Full-stack-Engineer-5_R1001722-1",
       "https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/Plano-TX/Full-stack-Engineer-5_R1005338-1",
       "https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/Plano-TX/Full-stack-Software-Engineer-5--Data-Insights-Platform--Global-Payment-Network-_R1005041-1",
+      "https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/Plano-TX/Machine-Learning-Engineer-4_R1006322-1",
       "https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/Plano-TX/Mobile-Engineer-4_R1001486-1",
+      "https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/Plano-TX/Mobile-Engineer-4_R1007241-1",
       "https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/Richmond-VA/Data-Engineer-4---ERM-Transformation_R1003771-1",
       "https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/Richmond-VA/Data-Engineer-4---Intelligent-Foundations-and-Experiences--IFX-_R1003010-1",
       "https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/Richmond-VA/Data-Engineer-4--Python--AWS-_R1001519-1",
@@ -16027,6 +16034,7 @@
       "https://careers.cisco.com/global/en/job/2027201?ph_id=2027201",
       "https://careers.cisco.com/global/en/job/2027270?ph_id=2027270",
       "https://careers.cisco.com/global/en/job/2027309?ph_id=2027309",
+      "https://careers.cisco.com/global/en/job/2027347?ph_id=2027347",
       "https://careers.cisco.com/global/en/job/2027383?ph_id=2027383",
       "https://careers.cisco.com/global/en/job/2027392?ph_id=2027392",
       "https://careers.cisco.com/global/en/job/2027393?ph_id=2027393",
@@ -16433,6 +16441,7 @@
     "page": "",
     "urls": [
       "https://careers.hpe.com/us/en/job/1217876",
+      "https://careers.hpe.com/us/en/job/1218395",
       "https://careers.hpe.com/us/en/job/1218679"
     ]
   },
@@ -23225,6 +23234,16 @@
     ]
   },
   {
+    "name": "enterpriseplatform.dell.com",
+    "ats": "none",
+    "identifier": "enterpriseplatform.dell.com",
+    "domain": "https://enterpriseplatform.dell.com",
+    "page": "",
+    "urls": [
+      "https://enterpriseplatform.dell.com/hcmUI/CandidateExperience/en/sites/careers/job/297772"
+    ]
+  },
+  {
     "name": "entrust",
     "ats": "workday",
     "identifier": "entrust-entrustcareers",
@@ -25445,6 +25464,7 @@
       "https://efds.fa.em5.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/74662",
       "https://efds.fa.em5.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/74670",
       "https://efds.fa.em5.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/74730",
+      "https://efds.fa.em5.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/74739",
       "https://efds.fa.em5.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/74750",
       "https://efds.fa.em5.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/74889"
     ]
@@ -25687,7 +25707,8 @@
       "https://edel.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/25124",
       "https://edel.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/25130",
       "https://edel.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/25134",
-      "https://edel.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/25170"
+      "https://edel.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/25170",
+      "https://edel.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/25226"
     ]
   },
   {
@@ -25713,6 +25734,7 @@
       "https://ejta.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/11194",
       "https://ejta.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/11317",
       "https://ejta.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/11490",
+      "https://ejta.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/11547",
       "https://ejta.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/9861"
     ]
   },
@@ -26459,6 +26481,7 @@
       "https://careers-gdms.icims.com/jobs/77948/devops-engineer/job",
       "https://careers-gdms.icims.com/jobs/78080/systems-safety-engineer/job",
       "https://careers-gdms.icims.com/jobs/78113/data-engineering-and-analytics-intern/job",
+      "https://careers-gdms.icims.com/jobs/78114/servicenow-sre-engineer-intern/job",
       "https://careers-gdms.icims.com/jobs/78483/systems-engineer/job",
       "https://careers-gdms.icims.com/jobs/79357/space-force---enterprise-services-system-engineer/job",
       "https://careers-gdms.icims.com/jobs/79391/space-force---enterprise-services-system-engineer/job",
@@ -30541,7 +30564,8 @@
       "https://careers-i3-corps.icims.com/jobs/5687/devops-engineer/job",
       "https://careers-i3-corps.icims.com/jobs/5689/systems-integration-engineer/job",
       "https://careers-i3-corps.icims.com/jobs/5753/software-developer-%e2%80%93-enterprise-platform-support/job",
-      "https://careers-i3-corps.icims.com/jobs/5819/software-engineering-internship/job"
+      "https://careers-i3-corps.icims.com/jobs/5819/software-engineering-internship/job",
+      "https://careers-i3-corps.icims.com/jobs/5852/devops-engineer/job"
     ]
   },
   {
@@ -31229,6 +31253,7 @@
     "urls": [
       "https://idtus.pinpointhq.com/en/postings/1b7cfa64-36f0-45f7-8c53-7889aac425a4",
       "https://idtus.pinpointhq.com/en/postings/2e5dba8e-2428-403b-9a13-9af1e1ddb28d",
+      "https://idtus.pinpointhq.com/en/postings/2fa23021-c1b0-454c-9db3-23a6312a8ff4",
       "https://idtus.pinpointhq.com/en/postings/3ffe3459-d01a-4ccc-8005-c6d00f2ce6cc",
       "https://idtus.pinpointhq.com/en/postings/54b8d7c2-b726-4114-8f26-e8d8a5d96d2a",
       "https://idtus.pinpointhq.com/en/postings/5f1743ef-c7d6-4a67-9951-60917bb1db46",
@@ -31246,6 +31271,8 @@
       "https://idtus.pinpointhq.com/en/postings/cd69d5eb-22ff-4906-8039-f55ce9d78b8e",
       "https://idtus.pinpointhq.com/en/postings/e6cc0887-3696-404a-8295-ac95d776dfb8",
       "https://idtus.pinpointhq.com/en/postings/ed1a2fe2-8ab7-43c1-864a-07eda2bd0bb2",
+      "https://idtus.pinpointhq.com/en/postings/f2e5c34f-0544-477e-9424-ba1f6062a6c0",
+      "https://idtus.pinpointhq.com/en/postings/fd4036d0-0fe6-48d7-bdc5-fae2764ed960",
       "https://idtus.pinpointhq.com/en/postings/fe670886-2819-491e-91ee-1f1ab39eda18"
     ]
   },
@@ -31440,7 +31467,8 @@
       "https://i3-corps.jibeapply.com/jobs/5687?icims=1",
       "https://i3-corps.jibeapply.com/jobs/5689?icims=1",
       "https://i3-corps.jibeapply.com/jobs/5753?icims=1",
-      "https://i3-corps.jibeapply.com/jobs/5819?icims=1"
+      "https://i3-corps.jibeapply.com/jobs/5819?icims=1",
+      "https://i3-corps.jibeapply.com/jobs/5852?icims=1"
     ]
   },
   {
@@ -32427,13 +32455,18 @@
       "https://jobs.lever.co/jobgether/059ac9ec-d276-4887-8fbc-8a8a6be66876",
       "https://jobs.lever.co/jobgether/05e97bc5-755c-47f4-9b38-d06958e344ef",
       "https://jobs.lever.co/jobgether/0668b213-a604-4ee8-b881-edd1accb82fa",
+      "https://jobs.lever.co/jobgether/06e83a09-48d6-4dd1-afbe-57621c44af83",
       "https://jobs.lever.co/jobgether/0749dd84-5da1-41d8-b1b9-b4f74cbad349",
+      "https://jobs.lever.co/jobgether/0856e781-dde4-4bc4-9691-1837c9b666b4",
+      "https://jobs.lever.co/jobgether/085ad14f-925f-4cf5-a903-c5f909beb434",
+      "https://jobs.lever.co/jobgether/08758f82-23e9-4f6b-a170-5fd9f6e8c921",
       "https://jobs.lever.co/jobgether/087d8ddb-2d81-4555-8a45-e3ffb54f296c",
       "https://jobs.lever.co/jobgether/08a2cb86-b5f9-4619-891f-253de96afdbb",
       "https://jobs.lever.co/jobgether/09299a3a-4093-4969-9003-f79b67c58fda",
       "https://jobs.lever.co/jobgether/099f8189-c513-40fd-a3e7-5715edfc0fbc",
       "https://jobs.lever.co/jobgether/09f73014-3c7a-4789-a1d5-5c6dc8f2d362",
       "https://jobs.lever.co/jobgether/0a0720ea-1097-4866-9141-0f57e47816be",
+      "https://jobs.lever.co/jobgether/0a9d6d22-7202-4ba6-9c62-710702f99e64",
       "https://jobs.lever.co/jobgether/0aaa8522-8f80-46bb-bc59-d15e2b9be2ee",
       "https://jobs.lever.co/jobgether/0b35dabf-c081-4921-a8f7-7d3f4b923ac3",
       "https://jobs.lever.co/jobgether/0c116902-8063-41ae-a8aa-f2a5da81f567",
@@ -32473,6 +32506,7 @@
       "https://jobs.lever.co/jobgether/1801641e-8b06-4361-b3ea-874a5608840c",
       "https://jobs.lever.co/jobgether/18254eae-fbc6-4020-9690-55a32c71c0ee",
       "https://jobs.lever.co/jobgether/1868903f-c34d-4316-8532-5318bd21d6e0",
+      "https://jobs.lever.co/jobgether/1930a0eb-3809-4a84-a60f-f2f97cac7225",
       "https://jobs.lever.co/jobgether/1995038e-8c04-45c9-ae89-1191d812443e",
       "https://jobs.lever.co/jobgether/1aa6e168-76a3-486a-8617-e9063170552d",
       "https://jobs.lever.co/jobgether/1b797359-e890-4636-b0fe-c15a5546fbb1",
@@ -32519,6 +32553,7 @@
       "https://jobs.lever.co/jobgether/2d56e014-6401-4923-935e-a453ffa904f4",
       "https://jobs.lever.co/jobgether/2da484f1-e88c-4fd1-914a-68f4692e9ec1",
       "https://jobs.lever.co/jobgether/2ff3bfda-3acd-408e-86c8-c463fe721324",
+      "https://jobs.lever.co/jobgether/3092c3ac-53d9-44cd-bc25-3ce62b9222f7",
       "https://jobs.lever.co/jobgether/31496ef2-04a9-4d85-bd53-fbf77fda9c68",
       "https://jobs.lever.co/jobgether/31b62f9b-9abd-4464-b02a-e89305f70be3",
       "https://jobs.lever.co/jobgether/328e186d-dd12-4b51-9962-85645a0f4656",
@@ -32552,6 +32587,7 @@
       "https://jobs.lever.co/jobgether/40986f22-0503-4f64-86df-b6f475c7b8c6",
       "https://jobs.lever.co/jobgether/40ceed66-4e08-44d0-89ef-5c1b47b67031",
       "https://jobs.lever.co/jobgether/41c2eaaf-fd24-4d0f-9938-9b97d6cb238c",
+      "https://jobs.lever.co/jobgether/42693b8e-867c-4086-8e83-0b30ebc2c126",
       "https://jobs.lever.co/jobgether/43371bfd-7256-48f1-a8a5-6bd255e3cb83",
       "https://jobs.lever.co/jobgether/436d5343-abfd-4a51-aa4c-fb0555345282",
       "https://jobs.lever.co/jobgether/440fe220-84d5-4fa0-b23a-5d2df7e50d4a",
@@ -32604,17 +32640,20 @@
       "https://jobs.lever.co/jobgether/54a82356-2820-433c-8435-b81a4aaa69ed",
       "https://jobs.lever.co/jobgether/54defbb9-947e-420f-bbb4-429b814ce88f",
       "https://jobs.lever.co/jobgether/5591258d-2d53-43f4-8914-6f28778ccb78",
+      "https://jobs.lever.co/jobgether/55ae66e6-aae1-4604-a351-6c5ef0d9c1a0",
       "https://jobs.lever.co/jobgether/56f9c3db-261f-4a65-b899-08010f62ac3e",
       "https://jobs.lever.co/jobgether/56fe5aa3-86f5-4fff-bc7f-876c7606cac1",
       "https://jobs.lever.co/jobgether/5754dcae-a75b-419c-98ff-5dac0312f6a1",
       "https://jobs.lever.co/jobgether/578d6be3-8385-45be-b956-12efec293a1e",
       "https://jobs.lever.co/jobgether/57903ec7-c882-4610-bd44-063a1a4ddcd0",
+      "https://jobs.lever.co/jobgether/579d8586-fd79-4203-bd5e-315eaee3de05",
       "https://jobs.lever.co/jobgether/58aa3ec8-a671-472a-9558-9aaceb692eb4",
       "https://jobs.lever.co/jobgether/58acf205-db49-4d2d-b8ea-1182658d78f8",
       "https://jobs.lever.co/jobgether/590566ec-96a0-4092-b823-e3647124eec8",
       "https://jobs.lever.co/jobgether/59597e04-b7ec-4fd7-8c9e-711e51c03954",
       "https://jobs.lever.co/jobgether/5a00ad53-7619-4e3f-a671-8be64e2dfffc",
       "https://jobs.lever.co/jobgether/5a9aa72b-579f-43a6-8131-5764a0feb7da",
+      "https://jobs.lever.co/jobgether/5cd93d29-fc5a-4a92-b974-cafbcfda6009",
       "https://jobs.lever.co/jobgether/5d5dffb8-7b7d-47e2-bdbb-c7b14eabe104",
       "https://jobs.lever.co/jobgether/5e8d2346-af88-482f-96ac-caffc66310fe",
       "https://jobs.lever.co/jobgether/5e914b06-39ef-407d-9eb5-cd4e1ba3ebd0",
@@ -32626,6 +32665,7 @@
       "https://jobs.lever.co/jobgether/6145990b-92f6-415a-af15-8817507f7156",
       "https://jobs.lever.co/jobgether/617cdc8e-0730-46bf-ae95-f11bdaa6aba4",
       "https://jobs.lever.co/jobgether/619bf20e-3f58-45d6-be2a-f13f9ad036d9",
+      "https://jobs.lever.co/jobgether/61af81bf-57a8-4eb9-9993-ad3ce02c61b8",
       "https://jobs.lever.co/jobgether/61e88bb8-bd3a-4a23-b808-e8de39012432",
       "https://jobs.lever.co/jobgether/6252fca9-c6ba-43bc-a269-cfbc66b82781",
       "https://jobs.lever.co/jobgether/6300547b-b25c-414b-abaa-bfde1d9838a8",
@@ -32634,6 +32674,7 @@
       "https://jobs.lever.co/jobgether/63b02571-41b5-47d0-8222-527c53bcf085",
       "https://jobs.lever.co/jobgether/63b09dbe-0030-4726-959d-7d5f3e98be72",
       "https://jobs.lever.co/jobgether/63c43d33-aec6-400e-90ea-230713c18f3e",
+      "https://jobs.lever.co/jobgether/63d10c2c-8c1d-4ef7-bd1c-86f93860e31e",
       "https://jobs.lever.co/jobgether/63d7968c-51a3-43cc-8c9a-ee53c623d16a",
       "https://jobs.lever.co/jobgether/63ff2759-3f42-44f7-a13f-fc5cb42b0aef",
       "https://jobs.lever.co/jobgether/676c0539-2b2a-489b-9d98-b965261086c1",
@@ -32660,6 +32701,7 @@
       "https://jobs.lever.co/jobgether/6f569c82-7513-40eb-bea4-f7ee4e8ed7ce",
       "https://jobs.lever.co/jobgether/6f9f954e-a824-45ee-affc-005ead00f1fe",
       "https://jobs.lever.co/jobgether/702391c6-bedf-4885-86e4-87d5b9d841b4",
+      "https://jobs.lever.co/jobgether/702a4400-ae7e-4c0f-9f73-1635e6d9e175",
       "https://jobs.lever.co/jobgether/70e5c6c0-8bc5-488b-9c33-f9513f18b757",
       "https://jobs.lever.co/jobgether/712ac162-245e-4999-b74e-e4cf4a07b20a",
       "https://jobs.lever.co/jobgether/720ab8e2-a6d9-4e08-bef9-35beea2ef3c1",
@@ -32688,6 +32730,7 @@
       "https://jobs.lever.co/jobgether/7c198798-3831-4f07-8d1b-0a0094d33ca1",
       "https://jobs.lever.co/jobgether/7d7aae14-b608-463f-82c1-8eda7918b8cd",
       "https://jobs.lever.co/jobgether/7dcdafde-c5f6-47f2-9cbd-713543e963f2",
+      "https://jobs.lever.co/jobgether/7dda570e-77c4-4cfc-b65f-68fca3e8fc66",
       "https://jobs.lever.co/jobgether/7dea7057-71b7-49af-9965-8b192183186f",
       "https://jobs.lever.co/jobgether/7e19031e-8072-48a6-8b78-ad870d1c5366",
       "https://jobs.lever.co/jobgether/7e4a7e8f-9525-4bc7-8562-2f63fbb727a4",
@@ -32729,6 +32772,7 @@
       "https://jobs.lever.co/jobgether/8a29d1c3-9cd3-463b-827a-f5ecac20c6cd",
       "https://jobs.lever.co/jobgether/8a34ea91-8091-4808-bafc-33aaaddf1e7c",
       "https://jobs.lever.co/jobgether/8b390c00-083f-43ec-baf6-e7778064d2a4",
+      "https://jobs.lever.co/jobgether/8c392e06-ee30-4a26-8f6e-4ba6478cc608",
       "https://jobs.lever.co/jobgether/8c610aaa-f9dc-476b-95c6-816325bf9674",
       "https://jobs.lever.co/jobgether/8c6f90da-01b8-4921-a47e-883a4be1546e",
       "https://jobs.lever.co/jobgether/8cbad800-511a-4c74-9c2e-8608ee517226",
@@ -32789,6 +32833,7 @@
       "https://jobs.lever.co/jobgether/a7d16466-c1ff-490a-8177-9d82db2334ee",
       "https://jobs.lever.co/jobgether/a95a2c5c-3882-4853-b22e-4901327110cf",
       "https://jobs.lever.co/jobgether/aa675cfc-4549-4734-97fc-f90cd7751d79",
+      "https://jobs.lever.co/jobgether/aa81ef34-9527-4599-9a0e-61638d6c28f2",
       "https://jobs.lever.co/jobgether/ac1eeffc-4e71-473a-97a6-fa0ffe34a73b",
       "https://jobs.lever.co/jobgether/ad27c894-a7a9-4d0a-ad1e-50178d0ac7e1",
       "https://jobs.lever.co/jobgether/ad5608f2-e411-41d9-ad96-ffbf57a4e27e",
@@ -32834,6 +32879,7 @@
       "https://jobs.lever.co/jobgether/bc25028a-b47a-479b-b709-76991d441a7f",
       "https://jobs.lever.co/jobgether/bc3ccc67-5ba8-4ebb-8ee6-daab5c28cedc",
       "https://jobs.lever.co/jobgether/bc94d662-1bfc-487a-b290-cf849cec6bd9",
+      "https://jobs.lever.co/jobgether/bce22713-5507-4e1f-a837-5da0c3c1a7b5",
       "https://jobs.lever.co/jobgether/bd44118f-6c44-414f-a31a-fd8a89dce683",
       "https://jobs.lever.co/jobgether/bdaf8fd1-7771-4c3a-b103-09ff6fb68528",
       "https://jobs.lever.co/jobgether/bdf8fd6c-f0d0-432f-8f5a-7c7cd49359c8",
@@ -32859,6 +32905,7 @@
       "https://jobs.lever.co/jobgether/c529c40c-3031-4c30-b114-269453d9842c",
       "https://jobs.lever.co/jobgether/c6061570-2bc9-42bc-8daa-92407abafe68",
       "https://jobs.lever.co/jobgether/c607a938-e08b-4289-85db-8b161b108f0b",
+      "https://jobs.lever.co/jobgether/c6d5d850-b74c-48f3-b567-7b31ca94163d",
       "https://jobs.lever.co/jobgether/c773992c-52f5-4041-9351-f73fcc85f077",
       "https://jobs.lever.co/jobgether/c78b88f5-79f8-4b10-b8d7-81ec8ea90be1",
       "https://jobs.lever.co/jobgether/c8f36859-6431-44ba-9ba7-7f8f07e4bebd",
@@ -32901,6 +32948,7 @@
       "https://jobs.lever.co/jobgether/d80834b0-d450-4ff4-9160-3adbfe2e6c8e",
       "https://jobs.lever.co/jobgether/d879cfdc-eb9a-4c7a-938b-83ec3ab5fe87",
       "https://jobs.lever.co/jobgether/d886ef2e-efc7-4c46-8437-5c76f1062e78",
+      "https://jobs.lever.co/jobgether/d8af9a58-fdd3-4fd3-9280-235b1f574d69",
       "https://jobs.lever.co/jobgether/d8afb8da-c0a4-422e-a3aa-d37fe50fce70",
       "https://jobs.lever.co/jobgether/d8cad81e-dd26-4eed-a0d8-8af9daf2507e",
       "https://jobs.lever.co/jobgether/d9874536-97b7-4b73-b6ff-c8928699b360",
@@ -32928,6 +32976,7 @@
       "https://jobs.lever.co/jobgether/e19d2f74-5597-4521-986d-4e8546e19c51",
       "https://jobs.lever.co/jobgether/e27089e0-e3f4-44d5-91a9-0479aa34d8ee",
       "https://jobs.lever.co/jobgether/e2fdca95-4112-434a-bd00-260d2da6c43e",
+      "https://jobs.lever.co/jobgether/e324d3ac-fdb9-40a3-b74b-f42472be0d60",
       "https://jobs.lever.co/jobgether/e32a6d38-16e6-41fe-9709-0599ff619d33",
       "https://jobs.lever.co/jobgether/e36890ea-1dc3-4127-b051-094da0329047",
       "https://jobs.lever.co/jobgether/e4a99769-1ec4-4e8c-837b-1061525887dd",
@@ -32950,6 +32999,7 @@
       "https://jobs.lever.co/jobgether/eb8043ae-9cfe-4939-987e-4d4434c2d6a4",
       "https://jobs.lever.co/jobgether/ec08ab99-df9f-4856-8012-639a31721d53",
       "https://jobs.lever.co/jobgether/ec0cfdc9-6fbf-4fd3-a87c-db28b799a705",
+      "https://jobs.lever.co/jobgether/ec55da77-4705-468d-b6c9-4608e4e840db",
       "https://jobs.lever.co/jobgether/ec97bf7b-ce6c-4a9b-85a8-df10307422d6",
       "https://jobs.lever.co/jobgether/ed45e0d7-7502-43a4-83d2-5384259349c7",
       "https://jobs.lever.co/jobgether/edbb77d8-3725-4b27-8032-21d993a70d85",
@@ -33652,6 +33702,7 @@
       "https://careers.jhuapl.edu/jobs/61273?icims=1",
       "https://careers.jhuapl.edu/jobs/61275?icims=1",
       "https://careers.jhuapl.edu/jobs/61276?icims=1",
+      "https://careers.jhuapl.edu/jobs/61407?icims=1",
       "https://careers.jhuapl.edu/jobs/61434?icims=1"
     ]
   },
@@ -34825,6 +34876,7 @@
       "https://careers.l3harris.com/job/mason/systems-engineer-intern/4832/104184785392",
       "https://careers.l3harris.com/job/melbourne/associate-software-engineering/4832/98077137424",
       "https://careers.l3harris.com/job/melbourne/engineering-leadership-development-program-software-engineer-various-locations/4832/100148576352",
+      "https://careers.l3harris.com/job/melbourne/intern-software-cloud-engineer/4832/104353715344",
       "https://careers.l3harris.com/job/melbourne/scientist-systems-engineering/4832/102227108512",
       "https://careers.l3harris.com/job/melbourne/software-engineer-intern/4832/103762541408",
       "https://careers.l3harris.com/job/melbourne/software-engineering-intern-melbourne-fl/4832/100436629008",
@@ -37293,6 +37345,7 @@
       "https://lucidmotors.com/careers/search/5213971007?gh_jid=5213971007",
       "https://lucidmotors.com/careers/search/5242880007?gh_jid=5242880007",
       "https://lucidmotors.com/careers/search/5254390007?gh_jid=5254390007",
+      "https://lucidmotors.com/careers/search/5290776007?gh_jid=5290776007",
       "https://lucidmotors.com/careers/search/5290911007?gh_jid=5290911007",
       "https://lucidmotors.com/careers/search/5290925007?gh_jid=5290925007",
       "https://lucidmotors.com/careers/search/5290941007?gh_jid=5290941007",
@@ -37952,6 +38005,7 @@
       "https://marmon.wd501.myworkdayjobs.com/Marmon_Careers/job/Carol-Stream-IL/Data-Scientist_JR0000044708",
       "https://marmon.wd501.myworkdayjobs.com/Marmon_Careers/job/Carol-Stream-IL/Infrastructure-Engineer--Automation---AI-_JR0000045726",
       "https://marmon.wd501.myworkdayjobs.com/Marmon_Careers/job/Carol-Stream-IL/LN-System-Developer_JR0000035626",
+      "https://marmon.wd501.myworkdayjobs.com/Marmon_Careers/job/Chicago-IL/AI-Development-Intern--Data-Services-Intern_JR0000047460-1",
       "https://marmon.wd501.myworkdayjobs.com/Marmon_Careers/job/McAllen-TX/Infrastructure-Engineer--Automation---AI-_JR0000045725",
       "https://marmon.wd501.myworkdayjobs.com/Marmon_Careers/job/Remote---United-States-of-America/Data---AI-Solutions-Developer_JR0000046702",
       "https://marmon.wd501.myworkdayjobs.com/en-US/Marmon_Careers/job/Milwaukee-WI/Digital-Production-Engineering-Intern-OR-Student-Co-Op_JR0000037451-2"
@@ -38425,14 +38479,17 @@
       "https://careers.medpace.com/jobs/12907?icims=1",
       "https://careers.medpace.com/jobs/12908?icims=1",
       "https://careers.medpace.com/jobs/12909?icims=1",
+      "https://careers.medpace.com/jobs/12921?icims=1",
       "https://careers.medpace.com/jobs/12922?icims=1",
+      "https://careers.medpace.com/jobs/12923?icims=1",
       "https://careers.medpace.com/jobs/12953?icims=1",
       "https://careers.medpace.com/jobs/12986?icims=1",
       "https://careers.medpace.com/jobs/13002?icims=1",
       "https://careers.medpace.com/jobs/13028?icims=1",
       "https://careers.medpace.com/jobs/13078?icims=1",
       "https://careers.medpace.com/jobs/13127?icims=1",
-      "https://careers.medpace.com/jobs/13128?icims=1"
+      "https://careers.medpace.com/jobs/13128?icims=1",
+      "https://careers.medpace.com/jobs/14082?icims=1"
     ]
   },
   {
@@ -38909,6 +38966,7 @@
       "https://www.metacareers.com/profile/job_details/1677981003713152",
       "https://www.metacareers.com/profile/job_details/1678014973457946",
       "https://www.metacareers.com/profile/job_details/1679623290523766",
+      "https://www.metacareers.com/profile/job_details/1683780993156127",
       "https://www.metacareers.com/profile/job_details/1685587459881453",
       "https://www.metacareers.com/profile/job_details/1691589682565164",
       "https://www.metacareers.com/profile/job_details/1692628531801921",
@@ -38918,6 +38976,7 @@
       "https://www.metacareers.com/profile/job_details/1707885460952119",
       "https://www.metacareers.com/profile/job_details/1710830543977644",
       "https://www.metacareers.com/profile/job_details/1714201770266311",
+      "https://www.metacareers.com/profile/job_details/1716372963526911",
       "https://www.metacareers.com/profile/job_details/1716715563447639",
       "https://www.metacareers.com/profile/job_details/1718053493021436",
       "https://www.metacareers.com/profile/job_details/1721414708926696",
@@ -39808,7 +39867,9 @@
       "https://apply.careers.microsoft.com/careers/job/1970393557114664?domain=microsoft.com&8fold_id=1970393557114664",
       "https://apply.careers.microsoft.com/careers/job/1970393557114700?domain=microsoft.com&8fold_id=1970393557114700",
       "https://apply.careers.microsoft.com/careers/job/1970393557114913",
-      "https://apply.careers.microsoft.com/careers/job/1970393557114914"
+      "https://apply.careers.microsoft.com/careers/job/1970393557114914",
+      "https://apply.careers.microsoft.com/careers/job/1970393557130677?domain=microsoft.com&8fold_id=1970393557130677",
+      "https://apply.careers.microsoft.com/careers/job/1970393557130791?domain=microsoft.com&8fold_id=1970393557130791"
     ]
   },
   {
@@ -39845,7 +39906,8 @@
       "https://job-boards.greenhouse.io/minitab/jobs/8200698003",
       "https://job-boards.greenhouse.io/minitab/jobs/8200708003",
       "https://job-boards.greenhouse.io/minitab/jobs/8203700003",
-      "https://job-boards.greenhouse.io/minitab/jobs/8222281003"
+      "https://job-boards.greenhouse.io/minitab/jobs/8222281003",
+      "https://job-boards.greenhouse.io/minitab/jobs/8225823003"
     ]
   },
   {
@@ -39908,6 +39970,7 @@
       "https://careers.ll.mit.edu/job/Lexington-Cybersecurity-Research-Scientist-Engineer-Secure-Systems-MA-02420/1452795600/",
       "https://careers.ll.mit.edu/job/Lexington-Cybersecurity-Researcher-Engineer-Secure-Systems-MA-02420/1452795800/",
       "https://careers.ll.mit.edu/job/Lexington-Data-Analyst-MA-02420/1452537000/",
+      "https://careers.ll.mit.edu/job/Lexington-Data-Scientist-Data-Analyst-MA-02420/1456757800/",
       "https://careers.ll.mit.edu/job/Lexington-Data-Scientist-Systems-Analyst-MA-02420/1450392900/",
       "https://careers.ll.mit.edu/job/Lexington-Information-System-Security-Engineer-MA-02420/1450251800/",
       "https://careers.ll.mit.edu/job/Lexington-Laser-and-Electro-Optic-Systems-Engineer-MA-02420/1454579300/",
@@ -42229,6 +42292,7 @@
     "page": "https://nike.wd1.myworkdayjobs.com/wday/cxs/nike/nke/jobs",
     "urls": [
       "https://nike.wd1.myworkdayjobs.com/nke/job/Beaverton-Oregon/NIKE--Inc-Innovation-Underfoot-Systems-Engineer-Graduate-Internship_R-94431",
+      "https://nike.wd1.myworkdayjobs.com/nke/job/Beaverton-Oregon/Software-Engineer-I_R-97294",
       "https://nike.wd1.myworkdayjobs.com/nke/job/Beaverton-Oregon/Software-Engineer_R-96465",
       "https://nike.wd1.myworkdayjobs.com/nke/job/Karnataka-India/Information-Security-Platform-Engineer--ITC_R-96899-1",
       "https://nike.wd1.myworkdayjobs.com/nke/job/Karnataka-India/Software-Engineer-I--ITC_R-89081",
@@ -43311,7 +43375,8 @@
       "https://www.okta.com/company/careers/opportunity/7658254?gh_jid=7658254",
       "https://www.okta.com/company/careers/opportunity/7727730?gh_jid=7727730",
       "https://www.okta.com/company/careers/opportunity/8300397?gh_jid=8300397",
-      "https://www.okta.com/company/careers/opportunity/8328599?gh_jid=8328599"
+      "https://www.okta.com/company/careers/opportunity/8328599?gh_jid=8328599",
+      "https://www.okta.com/company/careers/opportunity/8464073?gh_jid=8464073"
     ]
   },
   {
@@ -44735,6 +44800,16 @@
     ]
   },
   {
+    "name": "pathward",
+    "ats": "greenhouse",
+    "identifier": "pathward",
+    "domain": "https://job-boards.greenhouse.io",
+    "page": "https://boards-api.greenhouse.io/v1/boards/pathward/jobs",
+    "urls": [
+      "https://job-boards.greenhouse.io/pathward/jobs/6275418004"
+    ]
+  },
+  {
     "name": "patientpoint",
     "ats": "greenhouse",
     "identifier": "patientpoint",
@@ -45255,6 +45330,7 @@
       "https://careers-peraton.icims.com/jobs/182392/mobile-device-design-systems-engineer/job",
       "https://careers-peraton.icims.com/jobs/182525/g8-defense-travel-system-%28dts%29-analyst---active-secret---vicenza%2c-italy/job",
       "https://careers-peraton.icims.com/jobs/182597/software-engineering%2c-associate---herndon%2c-va/job",
+      "https://careers-peraton.icims.com/jobs/182623/cyber-security-engineer/job",
       "https://careers-peraton.icims.com/jobs/182626/systems-engineer---sme/job"
     ]
   },
@@ -45296,8 +45372,11 @@
     "domain": "https://jobs.ashbyhq.com",
     "page": "https://api.ashbyhq.com/posting-api/job-board/persona.ai",
     "urls": [
+      "https://jobs.ashbyhq.com/persona.ai/1835440e-bd08-4c06-a0f5-4865017c7376",
       "https://jobs.ashbyhq.com/persona.ai/215079e9-cd30-4eb0-abce-01011a0eee29",
-      "https://jobs.ashbyhq.com/persona.ai/bf7d9341-e4cd-4bd9-be47-dc420dcd09b2"
+      "https://jobs.ashbyhq.com/persona.ai/6dfbf2fb-1154-445b-8fde-258f513be83a",
+      "https://jobs.ashbyhq.com/persona.ai/bf7d9341-e4cd-4bd9-be47-dc420dcd09b2",
+      "https://jobs.ashbyhq.com/persona.ai/ded9b440-0dbf-4cd8-948c-d85120dea6d0"
     ]
   },
   {
@@ -46644,6 +46723,7 @@
       "https://careers.qualcomm.com/careers/job/446722334606?domain=qualcomm.com&8fold_id=446722334606",
       "https://careers.qualcomm.com/careers/job/446722432013?domain=qualcomm.com&8fold_id=446722432013",
       "https://careers.qualcomm.com/careers/job/446722440630?domain=qualcomm.com&8fold_id=446722440630",
+      "https://careers.qualcomm.com/careers/job/446722445757?domain=qualcomm.com&8fold_id=446722445757",
       "https://careers.qualcomm.com/careers/job/446722449905?domain=qualcomm.com&8fold_id=446722449905",
       "https://careers.qualcomm.com/careers/job/446722464423?domain=qualcomm.com&8fold_id=446722464423",
       "https://careers.qualcomm.com/careers/job/446722501173?domain=qualcomm.com&8fold_id=446722501173",
@@ -46980,6 +47060,16 @@
     "domain": "https://quantumsignalai.applytojob.com",
     "page": "https://quantumsignalai.applytojob.com/apply/jobs",
     "urls": []
+  },
+  {
+    "name": "quantumspacellc",
+    "ats": "greenhouse",
+    "identifier": "quantumspacellc",
+    "domain": "https://job-boards.greenhouse.io",
+    "page": "https://boards-api.greenhouse.io/v1/boards/quantumspacellc/jobs",
+    "urls": [
+      "https://job-boards.greenhouse.io/quantumspacellc/jobs/4538878009"
+    ]
   },
   {
     "name": "QuantumWorkplace",
@@ -47477,6 +47567,7 @@
       "https://recruiting2.ultipro.com/MIL1017/JobBoard/f54234e9-dfde-b183-fd20-4fbdb19cba7a/OpportunityDetail?opportunityId=7eb5c04b-2e0c-4485-a005-aacb831a23ba",
       "https://recruiting2.ultipro.com/MIL1017/JobBoard/f54234e9-dfde-b183-fd20-4fbdb19cba7a/OpportunityDetail?opportunityId=d159c041-eb0e-4505-913f-aa006818d620",
       "https://recruiting2.ultipro.com/MIL1017/JobBoard/f54234e9-dfde-b183-fd20-4fbdb19cba7a/OpportunityDetail?opportunityId=dc55a112-5c5a-45ca-aad6-945833ab4143",
+      "https://recruiting2.ultipro.com/PUB1006PUBL/JobBoard/ab2dad24-7911-4792-a444-fc8e7f128834/OpportunityDetail?opportunityId=862c32fa-32ef-4785-b454-0bd70a996338",
       "https://recruiting2.ultipro.com/SHA1012SHRO/JobBoard/bd133796-9230-4370-9ed3-1ee1ae84a55f/OpportunityDetail?opportunityId=80459315-0532-4935-8ce0-7c056677e4ef",
       "https://recruiting2.ultipro.com/aud1001audv/JobBoard/b1e2129f-5d09-48e8-b7ff-4e900458d8a9/OpportunityDetail?opportunityId=00243c22-9228-4aab-8146-9699c52b1fa0",
       "https://recruiting2.ultipro.com/cal1001cala/JobBoard/46b96419-fba6-4dd0-a5fa-715bdfcf845b/OpportunityDetail?opportunityId=f8490955-c876-418d-9722-254f4c7306d9",
@@ -47749,7 +47840,8 @@
       "https://boards.greenhouse.io/relativity/jobs/8924159002?gh_jid=8924159002",
       "https://boards.greenhouse.io/relativity/jobs/8949325002?gh_jid=8949325002",
       "https://boards.greenhouse.io/relativity/jobs/8954148002?gh_jid=8954148002",
-      "https://boards.greenhouse.io/relativity/jobs/8969954002?gh_jid=8969954002"
+      "https://boards.greenhouse.io/relativity/jobs/8969954002?gh_jid=8969954002",
+      "https://boards.greenhouse.io/relativity/jobs/8975125002?gh_jid=8975125002"
     ]
   },
   {
@@ -51681,7 +51773,8 @@
     "urls": [
       "https://job-boards.greenhouse.io/smartsheetjobads/jobs/8443526",
       "https://job-boards.greenhouse.io/smartsheetjobads/jobs/8460665",
-      "https://job-boards.greenhouse.io/smartsheetjobads/jobs/8460760"
+      "https://job-boards.greenhouse.io/smartsheetjobads/jobs/8460760",
+      "https://job-boards.greenhouse.io/smartsheetjobads/jobs/8464329"
     ]
   },
   {
@@ -56664,7 +56757,8 @@
       "https://lifeattiktok.com/search/7712360286937843973",
       "https://lifeattiktok.com/search/7712474541516687621",
       "https://lifeattiktok.com/search/7712474642816764213",
-      "https://lifeattiktok.com/search/7714180602812221701"
+      "https://lifeattiktok.com/search/7714180602812221701",
+      "https://lifeattiktok.com/search/7715583830782019893"
     ]
   },
   {
@@ -57286,6 +57380,8 @@
       "https://trinzic.wd115.myworkdayjobs.com/Trinzic_Careers/job/Lexington-Massachusetts/Communication-Systems-Engineer_R3001779",
       "https://trinzic.wd115.myworkdayjobs.com/Trinzic_Careers/job/Lexington-Massachusetts/Network-Software-Developer_R3001783",
       "https://trinzic.wd115.myworkdayjobs.com/Trinzic_Careers/job/Lexington-Massachusetts/Software-Engineer_R2128727",
+      "https://trinzic.wd115.myworkdayjobs.com/Trinzic_Careers/job/Lexington-Park-Maryland/MQ-25-Mission-Systems-Engineer_R3002111",
+      "https://trinzic.wd115.myworkdayjobs.com/Trinzic_Careers/job/Lexington-Park-Maryland/MQ-25-Platform-Systems-Engineer_R3002109",
       "https://trinzic.wd115.myworkdayjobs.com/Trinzic_Careers/job/Lexington-Park-Maryland/Radar-Systems-Engineer_R3001820-1",
       "https://trinzic.wd115.myworkdayjobs.com/Trinzic_Careers/job/Maryland/Information-System-Security-Engineer--ISSE-_R2127412",
       "https://trinzic.wd115.myworkdayjobs.com/Trinzic_Careers/job/Melbourne-Florida/Computer-Systems-Administrator---Spectrum-Management-Analyst_R3001413",
@@ -58714,6 +58810,7 @@
     "page": "https://api.lever.co/v0/postings/veeva?mode=json",
     "urls": [
       "https://jobs.lever.co/veeva/0d88dc70-1023-4ee5-a7fe-67eb0b5cb848",
+      "https://jobs.lever.co/veeva/1716a82a-2aed-4473-8bc1-76fd683cd8b3",
       "https://jobs.lever.co/veeva/35dd31bf-c0ee-4366-b9c9-88a9f41e4cf5",
       "https://jobs.lever.co/veeva/47279623-8cbf-42f9-8f41-461c25af2edf",
       "https://jobs.lever.co/veeva/4738ae75-9f7b-4082-b129-69fb82f6d7b2",
@@ -60050,7 +60147,8 @@
       "https://careers.withwaymo.com/jobs?gh_jid=8407651",
       "https://careers.withwaymo.com/jobs?gh_jid=8435392",
       "https://careers.withwaymo.com/jobs?gh_jid=8458009",
-      "https://careers.withwaymo.com/jobs?gh_jid=8458106"
+      "https://careers.withwaymo.com/jobs?gh_jid=8458106",
+      "https://careers.withwaymo.com/jobs?gh_jid=8464008"
     ]
   },
   {
