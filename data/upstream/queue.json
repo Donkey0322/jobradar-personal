@@ -1,5 +1,5 @@
 {
-  "commit": null,
+  "commit": "961a95a58e526faa86667c1089dfaf52e532d249",
   "jobs": [
     {
       "company": "Corebridgefinancial",
@@ -4153,52 +4153,12 @@
       "status": "waiting"
     },
     {
-      "company": "Pathward",
-      "role": "Software Engineer I",
-      "link": "https://job-boards.greenhouse.io/pathward/jobs/6275418004",
-      "location": "Remote",
-      "country": "Remote",
-      "waitedSince": "2026-12-09T00:27:49.941Z",
-      "waitedSinceSource": "confirmed",
-      "status": "waiting"
-    },
-    {
-      "company": "Careers.hpe.com",
-      "role": "Cloud Engineer",
-      "link": "https://careers.hpe.com/us/en/job/1218395",
-      "location": "Sunnyvale, CA",
-      "country": "USA",
-      "waitedSince": "2026-12-09T00:27:49.942Z",
-      "waitedSinceSource": "confirmed",
-      "status": "waiting"
-    },
-    {
       "company": "Dell Technologies",
       "role": "New Grad 2027: ISG Software Engineer 1",
       "link": "https://enterpriseplatform.dell.com/hcmUI/CandidateExperience/en/sites/careers/job/297772",
       "location": "Hopkinton, MA",
       "country": "USA",
       "waitedSince": "2026-12-09T00:27:49.942Z",
-      "waitedSinceSource": "confirmed",
-      "status": "waiting"
-    },
-    {
-      "company": "Grant PUD",
-      "role": "Software Developer Engineer 1",
-      "link": "https://recruiting2.ultipro.com/PUB1006PUBL/JobBoard/ab2dad24-7911-4792-a444-fc8e7f128834/OpportunityDetail?opportunityId=862c32fa-32ef-4785-b454-0bd70a996338",
-      "location": "Ephrata, WA",
-      "country": "USA",
-      "waitedSince": "2026-12-09T00:27:49.942Z",
-      "waitedSinceSource": "confirmed",
-      "status": "waiting"
-    },
-    {
-      "company": "Quantum Space",
-      "role": "Flight Software Engineer 1",
-      "link": "https://job-boards.greenhouse.io/quantumspacellc/jobs/4538878009",
-      "location": "Rockville, MDHawthorne, CATulsa, OK",
-      "country": "USA",
-      "waitedSince": "2026-12-09T00:27:49.943Z",
       "waitedSinceSource": "confirmed",
       "status": "waiting"
     }
