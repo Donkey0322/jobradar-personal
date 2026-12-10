@@ -1,1 +1,23 @@
-[]
+[
+  {
+    "name": "batches/gpdibamyoynxn11jur7te9rqaamgj6gkpqgg",
+    "submittedAt": "2026-12-10T14:22:14.498Z",
+    "phase": "screen",
+    "jobs": [
+      {
+        "company": "Apple",
+        "role": "Backend Software Engineer (Java)",
+        "link": "https://jobs.apple.com/en-us/details/200698985-3278/backend-software-engineer-java?team=SFTWR",
+        "location": "Singapore",
+        "country": "Singapore"
+      },
+      {
+        "company": "Microsoft",
+        "role": "Software Engineering IC3",
+        "link": "https://apply.careers.microsoft.com/careers/job/1970393557076996?domain=microsoft.com&8fold_id=1970393557076996",
+        "location": "United States, Virginia, Reston",
+        "country": "Singapore"
+      }
+    ]
+  }
+]
