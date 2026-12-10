@@ -1,5 +1,5 @@
 {
-  "commit": "f8a0376a05f2719224ed6f38d324add88d992c1d",
+  "commit": null,
   "jobs": [
     {
       "company": "Corebridgefinancial",
@@ -4239,6 +4239,56 @@
       "location": "McLean, Virginia",
       "country": "USA",
       "waitedSince": "2026-12-09T23:24:38.566Z",
+      "waitedSinceSource": "confirmed",
+      "status": "waiting"
+    },
+    {
+      "company": "Tools for Humanity",
+      "role": "Software Engineering Fellow",
+      "link": "https://jobs.ashbyhq.com/Tools%20for%20Humanity/5e076db5-ef04-46d2-a586-dc7675485808",
+      "location": "San Francisco, CA",
+      "country": "USA",
+      "waitedSince": "2026-12-10T04:50:29.259Z",
+      "waitedSinceSource": "confirmed",
+      "status": "waiting"
+    },
+    {
+      "company": "Sinclair",
+      "role": "Associate Engineer - Software Development",
+      "link": "https://edyy.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2002/job/17757",
+      "location": "Seattle, WA",
+      "country": "USA",
+      "waitedSince": "2026-12-10T04:50:29.259Z",
+      "waitedSinceSource": "confirmed",
+      "status": "waiting"
+    },
+    {
+      "company": "Intel",
+      "role": "Software Application Development Engineer",
+      "link": "https://intel.wd1.myworkdayjobs.com/en-us/external/job/US-Oregon-Hillsboro/Software-Application-Development-Engineer_JR0289887",
+      "location": "Hillsboro, OR",
+      "country": "USA",
+      "waitedSince": "2026-12-10T04:50:29.260Z",
+      "waitedSinceSource": "confirmed",
+      "status": "waiting"
+    },
+    {
+      "company": "Apply.workable.com",
+      "role": "Junior Backend Software Engineer",
+      "link": "https://apply.workable.com/hirehawk/j/75F5135280",
+      "location": "Remote",
+      "country": "Remote",
+      "waitedSince": "2026-12-10T04:50:29.260Z",
+      "waitedSinceSource": "confirmed",
+      "status": "waiting"
+    },
+    {
+      "company": "Oracle",
+      "role": "Application Software Engineer 1",
+      "link": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/351466",
+      "location": "United States",
+      "country": "USA",
+      "waitedSince": "2026-12-10T04:50:29.260Z",
       "waitedSinceSource": "confirmed",
       "status": "waiting"
     }
