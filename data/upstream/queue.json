@@ -1,5 +1,5 @@
 {
-  "commit": "ee64e4d28ff14a962aa031925a0eff26f838cec0",
+  "commit": null,
   "jobs": [
     {
       "company": "Corebridgefinancial",
@@ -4192,26 +4192,6 @@
       ]
     },
     {
-      "company": "The MITRE Corporation",
-      "role": "Associate Model Based Systems Engineer",
-      "link": "https://careers.mitre.org/us/en/job/R116951?ph_id=R116951",
-      "location": "McLean, Virginia, United States of America",
-      "country": "USA",
-      "waitedSince": "2026-12-09T05:38:47.986Z",
-      "waitedSinceSource": "confirmed",
-      "status": "waiting"
-    },
-    {
-      "company": "The MITRE Corporation",
-      "role": "Space Systems Engineer and Technical Advisor",
-      "link": "https://careers.mitre.org/us/en/job/R118188?ph_id=R118188",
-      "location": "McLean, Virginia, United States of America",
-      "country": "USA",
-      "waitedSince": "2026-12-09T05:38:47.986Z",
-      "waitedSinceSource": "confirmed",
-      "status": "waiting"
-    },
-    {
       "company": "Corpay",
       "role": "Data Engineer",
       "link": "https://corpay.wd103.myworkdayjobs.com/ext_001/job/Berlin---IVP/Data-Engineer_R10270",
@@ -4219,7 +4199,21 @@
       "country": "Unsure",
       "waitedSince": "2026-12-09T05:38:47.989Z",
       "waitedSinceSource": "confirmed",
-      "status": "waiting"
+      "status": "waiting",
+      "attempts": [
+        {
+          "id": "self:bf4deb5e-1465-4867-b9ca-8d3303c493c0",
+          "at": "2026-12-12T06:52:38.804Z",
+          "round": 0,
+          "failure": {
+            "stage": "fetch",
+            "error": {
+              "code": 429,
+              "desc": "Too Many Requests"
+            }
+          }
+        }
+      ]
     },
     {
       "company": "Fiserv",
@@ -4438,6 +4432,76 @@
       "location": "",
       "country": "Unsure",
       "waitedSince": "2026-12-12T01:28:18.844Z",
+      "waitedSinceSource": "confirmed",
+      "status": "waiting"
+    },
+    {
+      "company": "DMC Engineering",
+      "role": "Entry Level Software Engineer - University of Dayton",
+      "link": "https://job-boards.greenhouse.io/dmcengineering_campus/jobs/5509058008",
+      "location": "Seattle, WAChicago, IL",
+      "country": "USA",
+      "waitedSince": "2026-12-12T06:52:46.740Z",
+      "waitedSinceSource": "confirmed",
+      "status": "waiting"
+    },
+    {
+      "company": "DMC Engineering",
+      "role": "Entry Level Software Engineer",
+      "link": "https://job-boards.greenhouse.io/dmcengineering_campus/jobs/5509055008",
+      "location": "Seattle, WAChicago, IL",
+      "country": "USA",
+      "waitedSince": "2026-12-12T06:52:46.740Z",
+      "waitedSinceSource": "confirmed",
+      "status": "waiting"
+    },
+    {
+      "company": "DMC Engineering",
+      "role": "Entry Level Software Engineer",
+      "link": "https://job-boards.greenhouse.io/dmcengineering_campus/jobs/5509047008",
+      "location": "Seattle, WAChicago, IL",
+      "country": "USA",
+      "waitedSince": "2026-12-12T06:52:46.740Z",
+      "waitedSinceSource": "confirmed",
+      "status": "waiting"
+    },
+    {
+      "company": "DMC Engineering",
+      "role": "Entry Level Software Engineer",
+      "link": "https://job-boards.greenhouse.io/dmcengineering_campus/jobs/5509035008",
+      "location": "Seattle, WAChicago, IL",
+      "country": "USA",
+      "waitedSince": "2026-12-12T06:52:46.741Z",
+      "waitedSinceSource": "confirmed",
+      "status": "waiting"
+    },
+    {
+      "company": "DMC Engineering",
+      "role": "Entry Level Software Engineer - NC State Spring 2027",
+      "link": "https://job-boards.greenhouse.io/dmcengineering_campus/jobs/5509001008",
+      "location": "United States",
+      "country": "USA",
+      "waitedSince": "2026-12-12T06:52:46.741Z",
+      "waitedSinceSource": "confirmed",
+      "status": "waiting"
+    },
+    {
+      "company": "DMC Engineering",
+      "role": "Entry Level Software Engineer - Mines Spring 2027",
+      "link": "https://job-boards.greenhouse.io/dmcengineering_campus/jobs/5508984008",
+      "location": "Seattle, WAChicago, IL",
+      "country": "USA",
+      "waitedSince": "2026-12-12T06:52:46.741Z",
+      "waitedSinceSource": "confirmed",
+      "status": "waiting"
+    },
+    {
+      "company": "Zotec Partners",
+      "role": "Software Engineer 1",
+      "link": "https://zotecpartners.applytojob.com/apply/Yj3d5IlEsm/Software-Engineer-I",
+      "location": "Carmel, IN",
+      "country": "USA",
+      "waitedSince": "2026-12-12T06:52:46.741Z",
       "waitedSinceSource": "confirmed",
       "status": "waiting"
     }
